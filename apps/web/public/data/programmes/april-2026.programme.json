@@ -1,0 +1,772 @@
+{
+  "programmeId": "kettlebell-year-programme",
+  "programmeName": "Kettlebell Year Programme",
+  "programmeType": "Kettlebell and bodyweight training",
+  "equipment": [
+    "Kettlebell",
+    "Bodyweight",
+    "Jump Rope"
+  ],
+  "phases": [
+    {
+      "phaseId": "april-2026",
+      "phaseName": "April 2026",
+      "notes": "Interval-heavy phase with continuous 40/20 work in Weeks 1-2 and Tabata-heavy conditioning in Weeks 3-4.",
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "label": "Weeks 1-2",
+          "days": [
+            {
+              "dayId": "april-2026-week-1-2-day-1",
+              "dayName": "April 2026 Week 1-2 Day 1",
+              "estimatedMinutes": 38,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "April 2026 Week 1-2 Day 1 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=B_RsBDYUUsg"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Main Circuit", "durationText": "30 min", "durationMinutes": 30 },
+                { "label": "Rest Between Rounds", "durationText": "~2-3 min", "durationMinutes": 2.5 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~38 min", "durationMinutes": 38 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, hamstrings, and thoracic spine."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on shoulders, chest, hips, and hamstrings."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "april-2026-week-1-2-day-1-main",
+                  "name": "Full Body Strength and Conditioning",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 1800,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-deadlift", "name": "Kettlebell Deadlift", "order": 1, "side": "bilateral" },
+                    { "exerciseId": "dead-clean-double-hands", "name": "Dead Clean", "order": 2, "side": "bilateral" },
+                    { "exerciseId": "goblet-squat", "name": "Goblet Squat", "order": 3, "side": "bilateral" },
+                    { "exerciseId": "single-arm-row", "name": "Row", "order": 4, "side": "right" },
+                    { "exerciseId": "single-arm-row", "name": "Row", "order": 5, "side": "left" },
+                    { "exerciseId": "push-up", "name": "Push-Up", "order": 6, "side": "bilateral" },
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 7, "side": "bilateral" },
+                    { "exerciseId": "alternating-lunge", "name": "Back Lunge", "order": 8, "side": "alternating" },
+                    { "exerciseId": "clean-to-waiter-press", "name": "Clean to Waiter Press", "order": 9, "side": "right" },
+                    { "exerciseId": "clean-to-waiter-press", "name": "Clean to Waiter Press", "order": 10, "side": "left" }
+                  ],
+                  "notes": "Source notes describe 3 rounds of 10 exercises at 40 seconds on and 20 seconds off.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Default work and rest: 40 seconds on, 20 seconds off.",
+                "Adjust by reducing reps or extending rest as kettlebell load increases."
+              ],
+              "coachingNotes": [
+                "Keep output consistent across all three rounds instead of burning out early.",
+                "Swings should stay explosive but controlled.",
+                "Use the waiter press to train shoulder stability rather than speed."
+              ]
+            },
+            {
+              "dayId": "april-2026-week-1-2-day-2",
+              "dayName": "April 2026 Week 1-2 Day 2",
+              "estimatedMinutes": 38,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "April 2026 Week 1-2 Day 2 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=p8gd9PHXf1o"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Main Circuit", "durationText": "30 min", "durationMinutes": 30 },
+                { "label": "Rest Between Rounds", "durationText": "~2-3 min", "durationMinutes": 2.5 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~38 min", "durationMinutes": 38 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, glutes, core, and shoulders."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on hips, glutes, and trunk rotation."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "april-2026-week-1-2-day-2-main",
+                  "name": "Lower Body and Core Circuit",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 1800,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "bulgarian-split-squat", "name": "Bulgarian Split Squat", "order": 1, "side": "right" },
+                    { "exerciseId": "bulgarian-split-squat", "name": "Bulgarian Split Squat", "order": 2, "side": "left" },
+                    { "exerciseId": "butterfly-sit-up", "name": "Butterfly Sit-Up", "order": 3, "side": "bilateral" },
+                    { "exerciseId": "clean-to-squat", "name": "Alternating Dead Clean to Squat", "order": 4, "side": "alternating", "notes": "Source notes call for an alternating clean-to-squat pattern." },
+                    { "exerciseId": "leg-extension-to-hip-lift", "name": "Leg Extension to Leg Lift", "order": 5, "side": "bilateral" },
+                    { "exerciseId": "staggered-deadlift", "name": "Staggered Deadlift", "order": 6, "side": "right" },
+                    { "exerciseId": "staggered-deadlift", "name": "Staggered Deadlift", "order": 7, "side": "left" },
+                    { "exerciseId": "bike-crunch-controlled", "name": "Bike Crunch", "order": 8, "side": "bilateral" },
+                    { "exerciseId": "swing-to-squat", "name": "Swing to Squat", "order": 9, "side": "bilateral" },
+                    { "exerciseId": "plank", "name": "Plank", "order": 10, "side": "bilateral" }
+                  ],
+                  "notes": "Three continuous 40/20 rounds with unilateral lower-body work and core emphasis.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort.",
+                "Use a lighter bell or shorter work intervals if unilateral balance breaks down.",
+                "Slow the tempo instead of chasing more reps on the core movements."
+              ],
+              "coachingNotes": [
+                "This day leans harder into lower-body and core fatigue than Day 1.",
+                "Stay controlled in the Bulgarian split squat instead of bouncing through the bottom.",
+                "Brace hard through the plank and keep the hinge clean on staggered deadlifts."
+              ]
+            },
+            {
+              "dayId": "april-2026-week-1-2-day-3",
+              "dayName": "April 2026 Week 1-2 Day 3",
+              "estimatedMinutes": 38,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "April 2026 Week 1-2 Day 3 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=tVPW7PBsaBk"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Main Circuit", "durationText": "30 min", "durationMinutes": 30 },
+                { "label": "Rest Between Rounds", "durationText": "~2-3 min", "durationMinutes": 2.5 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~38 min", "durationMinutes": 38 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on shoulders, core, hips, and thoracic rotation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on shoulders, chest, hips, and core."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "april-2026-week-1-2-day-3-main",
+                  "name": "Upper Body and Core Conditioning Circuit",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 1800,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean to Push Press", "order": 1, "side": "right" },
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean to Push Press", "order": 2, "side": "left" },
+                    { "exerciseId": "scissor-crunch", "name": "Scissor Crunch", "order": 3, "side": "bilateral" },
+                    { "exerciseId": "push-up-to-climber", "name": "Push-Up to Climber", "order": 4, "side": "alternating" },
+                    { "exerciseId": "single-arm-row", "name": "Row", "order": 5, "side": "right" },
+                    { "exerciseId": "single-arm-row", "name": "Row", "order": 6, "side": "left" },
+                    { "exerciseId": "plank-jacks", "name": "Plank Jacks", "order": 7, "side": "bilateral" },
+                    { "exerciseId": "walkout-push-up", "name": "Walkout Push-Up", "order": 8, "side": "bilateral" },
+                    { "exerciseId": "single-arm-swing", "name": "Hand-to-Hand Swing", "order": 9, "side": "alternating" },
+                    { "exerciseId": "mountain-climber-twist", "name": "Mountain Climber Twist", "order": 10, "side": "alternating" }
+                  ],
+                  "notes": "High-conditioning 40/20 block combining press, pull, core, and swing patterns.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort.",
+                "Reduce pace or work time if shoulder fatigue starts to break form.",
+                "Use a standard swing instead of a hand-to-hand swing if the exchange gets sloppy."
+              ],
+              "coachingNotes": [
+                "This is the most conditioning-heavy day in Weeks 1-2.",
+                "Keep rows stable through the hips and trunk.",
+                "Stay smooth on the clean to push press and avoid rushing the overhead finish."
+              ]
+            },
+            {
+              "dayId": "april-2026-week-1-2-day-4",
+              "dayName": "April 2026 Week 1-2 Day 4",
+              "estimatedMinutes": 39,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "April 2026 Week 1-2 Day 4 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=2fXfEAJpEtM"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Part 1", "durationText": "~12 min", "durationMinutes": 12 },
+                { "label": "Rest", "durationText": "~2-3 min", "durationMinutes": 2.5 },
+                { "label": "Part 2", "durationText": "~12 min", "durationMinutes": 12 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~39 min", "durationMinutes": 39 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, calves, and coordination for skipping."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on calves, hip flexors, shoulders, and spine."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "april-2026-week-1-2-day-4-part-1",
+                  "name": "Strength, Core, and Cardio",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 720,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 75,
+                  "exercises": [
+                    { "exerciseId": "walkout-push-up", "name": "Walkout Push-Up", "order": 1, "side": "bilateral" },
+                    { "exerciseId": "swing-to-squat", "name": "Swing to Squat", "order": 2, "side": "bilateral" },
+                    { "exerciseId": "horn-row", "name": "Horn Row", "order": 3, "side": "bilateral" },
+                    { "exerciseId": "plank", "name": "Plank", "order": 4, "side": "bilateral" },
+                    { "exerciseId": "skipping", "name": "Skipping", "order": 5, "side": "bilateral", "notes": "Jumping jacks or mountain climbers are the scale options." }
+                  ],
+                  "notes": "Three 40/20 rounds with steady skipping used as the cardio reset.",
+                  "optional": false
+                },
+                {
+                  "id": "april-2026-week-1-2-day-4-part-2",
+                  "name": "Conditioning, Pull, and Push",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 720,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "burpee", "name": "Burpee", "order": 1, "side": "bilateral" },
+                    { "exerciseId": "alternating-row", "name": "Alternating Row", "order": 2, "side": "alternating" },
+                    { "exerciseId": "push-up-to-kb-pull-through", "name": "Push-Up to Pull Through", "order": 3, "side": "alternating" },
+                    { "exerciseId": "single-arm-swing", "name": "Hand-to-Hand Swing", "order": 4, "side": "alternating" },
+                    { "exerciseId": "skipping", "name": "Skipping", "order": 5, "side": "bilateral", "notes": "Jumping jacks or mountain climbers are the scale options." }
+                  ],
+                  "notes": "Steady pace instead of sprinting through the burpees and skipping work.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort.",
+                "Default work and rest: 40 seconds on, 20 seconds off. Scale to 30/30 if needed.",
+                "Adjust by slowing the skipping rhythm, reducing work time, or extending the break between parts."
+              ],
+              "coachingNotes": [
+                "Use skipping as a controlled breathing reset rather than a sprint.",
+                "Keep the pull-through braced to train anti-rotation instead of twisting the hips.",
+                "Burpees should be steady and repeatable."
+              ]
+            }
+          ]
+        },
+        {
+          "weekNumber": 3,
+          "label": "Weeks 3-4",
+          "days": [
+            {
+              "dayId": "april-2026-week-3-4-day-1",
+              "dayName": "April 2026 Week 3-4 Day 1",
+              "estimatedMinutes": 60,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "April 2026 Week 3-4 Day 1 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=g1ms05r7Uqc"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-6 min", "durationMinutes": 5.5 },
+                { "label": "Tabata 1", "durationText": "4 min", "durationMinutes": 4 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1.5 },
+                { "label": "Tabata 2", "durationText": "4 min", "durationMinutes": 4 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1.5 },
+                { "label": "Tabata 3", "durationText": "4 min", "durationMinutes": 4 },
+                { "label": "Core (3 rounds)", "durationText": "~12-15 min", "durationMinutes": 13.5 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~60-62 min", "durationMinutes": 61 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, core, and coordination."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on hips, glutes, shoulders, and core."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "april-2026-week-3-4-day-1-tabata-1",
+                  "name": "Power and Conditioning Tabata",
+                  "type": "tabata",
+                  "rounds": 8,
+                  "durationSeconds": 240,
+                  "workSeconds": 20,
+                  "restSeconds": 10,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "side": "bilateral" },
+                    { "exerciseId": "burpee", "name": "Burpee", "order": 2, "side": "bilateral" }
+                  ],
+                  "notes": "Alternate swings and burpees every round.",
+                  "optional": false
+                },
+                {
+                  "id": "april-2026-week-3-4-day-1-tabata-2",
+                  "name": "Clean and Walkout Tabata",
+                  "type": "tabata",
+                  "rounds": 8,
+                  "durationSeconds": 240,
+                  "workSeconds": 20,
+                  "restSeconds": 10,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "alternating-dead-clean", "name": "Alternating Clean", "order": 1, "side": "alternating" },
+                    { "exerciseId": "walkout-push-up", "name": "Walkout", "order": 2, "side": "bilateral", "notes": "Use the walkout without the push-up for this Tabata block." }
+                  ],
+                  "notes": "Use the walkout variation without the push-up.",
+                  "optional": false
+                },
+                {
+                  "id": "april-2026-week-3-4-day-1-tabata-3",
+                  "name": "Squat and Push Tabata",
+                  "type": "tabata",
+                  "rounds": 8,
+                  "durationSeconds": 240,
+                  "workSeconds": 20,
+                  "restSeconds": 10,
+                  "exercises": [
+                    { "exerciseId": "goblet-squat", "name": "Goblet Squat", "order": 1, "side": "bilateral" },
+                    { "exerciseId": "push-up", "name": "Push-Up", "order": 2, "side": "bilateral" }
+                  ],
+                  "notes": "Stay upright in the squat and hold a strong plank through every push-up.",
+                  "optional": false
+                },
+                {
+                  "id": "april-2026-week-3-4-day-1-core",
+                  "name": "Core Stability Block",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restBetweenRoundsSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "dead-bug-to-pullover", "name": "Dead Bug to Pullover", "order": 1, "side": "bilateral" },
+                    { "exerciseId": "bike-crunch-controlled", "name": "Bike Crunch", "order": 2, "side": "bilateral" },
+                    { "exerciseId": "plank-to-pull-through", "name": "Plank to Pull Through", "order": 3, "side": "alternating" },
+                    { "exerciseId": "suitcase-offset-march", "name": "Suitcase Offset March", "order": 4, "side": "right" },
+                    { "exerciseId": "suitcase-offset-march", "name": "Suitcase Offset March", "order": 5, "side": "left" }
+                  ],
+                  "notes": "Move with control and use the between-round rest to reset before the next core set.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort.",
+                "Reduce reps or pace and take a little extra time between Tabata blocks if breathing does not recover cleanly.",
+                "Keep the core block controlled rather than turning it into another sprint."
+              ],
+              "coachingNotes": [
+                "This day shifts the phase into short intense bursts with core stability under fatigue.",
+                "Use the rest between Tabata blocks to bring breathing back down before starting again.",
+                "Smooth transitions matter more than all-out speed."
+              ]
+            },
+            {
+              "dayId": "april-2026-week-3-4-day-2",
+              "dayName": "April 2026 Week 3-4 Day 2",
+              "estimatedMinutes": 60,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "April 2026 Week 3-4 Day 2 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=Yi4aEmDdPLY"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-6 min", "durationMinutes": 5.5 },
+                { "label": "Tabata 1", "durationText": "4 min", "durationMinutes": 4 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1.5 },
+                { "label": "Tabata 2", "durationText": "4 min", "durationMinutes": 4 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1.5 },
+                { "label": "Tabata 3", "durationText": "4 min", "durationMinutes": 4 },
+                { "label": "Strength Block", "durationText": "~12-15 min", "durationMinutes": 13.5 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~60-62 min", "durationMinutes": 61 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on hips, shoulders, glutes, and core."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "april-2026-week-3-4-day-2-tabata-1",
+                  "name": "Snatch and Squat Tabata",
+                  "type": "tabata",
+                  "rounds": 8,
+                  "durationSeconds": 240,
+                  "workSeconds": 20,
+                  "restSeconds": 10,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-snatch", "name": "Snatch", "order": 1, "side": "right" },
+                    { "exerciseId": "kettlebell-snatch", "name": "Snatch", "order": 2, "side": "left" },
+                    { "exerciseId": "rack-squat", "name": "Rack Squat", "order": 3, "side": "bilateral" },
+                    { "exerciseId": "rack-squat", "name": "Rack Squat", "order": 4, "side": "bilateral" }
+                  ],
+                  "notes": "Rotate through the four-position sequence twice across the eight rounds.",
+                  "optional": false
+                },
+                {
+                  "id": "april-2026-week-3-4-day-2-tabata-2",
+                  "name": "Hinge and Power Tabata",
+                  "type": "tabata",
+                  "rounds": 8,
+                  "durationSeconds": 240,
+                  "workSeconds": 20,
+                  "restSeconds": 10,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "side": "bilateral" },
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 2, "side": "bilateral" },
+                    { "exerciseId": "thruster-double-hand", "name": "Thruster", "order": 3, "side": "bilateral" },
+                    { "exerciseId": "thruster-double-hand", "name": "Thruster", "order": 4, "side": "bilateral" }
+                  ],
+                  "notes": "Two swing rounds followed by two thruster rounds, repeated twice.",
+                  "optional": false
+                },
+                {
+                  "id": "april-2026-week-3-4-day-2-tabata-3",
+                  "name": "Push and Clean Tabata",
+                  "type": "tabata",
+                  "rounds": 8,
+                  "durationSeconds": 240,
+                  "workSeconds": 20,
+                  "restSeconds": 10,
+                  "exercises": [
+                    { "exerciseId": "offset-push-up", "name": "Offset Push-Up", "order": 1, "side": "right" },
+                    { "exerciseId": "offset-push-up", "name": "Offset Push-Up", "order": 2, "side": "left" },
+                    { "exerciseId": "single-arm-clean", "name": "Clean", "order": 3, "side": "right" },
+                    { "exerciseId": "single-arm-clean", "name": "Clean", "order": 4, "side": "left" }
+                  ],
+                  "notes": "Strong plank on the push-ups and clean efficient transitions on the cleans.",
+                  "optional": false
+                },
+                {
+                  "id": "april-2026-week-3-4-day-2-strength",
+                  "name": "Strength and Stability Block",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restBetweenRoundsSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-halo", "name": "Halo", "order": 1, "side": "bilateral" },
+                    { "exerciseId": "butterfly-sit-up", "name": "Butterfly Sit-Up", "order": 2, "side": "bilateral" },
+                    { "exerciseId": "leg-extension-to-hip-lift", "name": "Leg Extension", "order": 3, "side": "bilateral" },
+                    { "exerciseId": "farmer-carry", "name": "Offset Farmer Walk", "order": 4, "side": "right", "notes": "Stay tall with the bell loaded on one side." },
+                    { "exerciseId": "farmer-carry", "name": "Offset Farmer Walk", "order": 5, "side": "left", "notes": "Stay tall with the bell loaded on one side." }
+                  ],
+                  "notes": "Deliberate strength and carry work after the Tabata power blocks.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort.",
+                "Reduce speed or use a lighter bell on the snatches and thrusters if power output fades.",
+                "Stay patient on the carries and keep posture before adding pace."
+              ],
+              "coachingNotes": [
+                "This session leans more toward power than Day 1.",
+                "Snatches should finish with a clean lockout instead of over-pulling overhead.",
+                "The strength block is there to restore control after the higher-speed Tabatas."
+              ]
+            },
+            {
+              "dayId": "april-2026-week-3-4-day-3",
+              "dayName": "April 2026 Week 3-4 Day 3",
+              "estimatedMinutes": 59,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "April 2026 Week 3-4 Day 3 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=29A5rn3bk64"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-6 min", "durationMinutes": 5.5 },
+                { "label": "Tabata 1", "durationText": "4 min", "durationMinutes": 4 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1.5 },
+                { "label": "Tabata 2", "durationText": "4 min", "durationMinutes": 4 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1.5 },
+                { "label": "Tabata 3", "durationText": "4 min", "durationMinutes": 4 },
+                { "label": "Strength Block", "durationText": "~12-15 min", "durationMinutes": 13.5 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~59 min", "durationMinutes": 59 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, back, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on hamstrings, glutes, shoulders, and chest."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "april-2026-week-3-4-day-3-tabata-1",
+                  "name": "Pull and Squat Power Tabata",
+                  "type": "tabata",
+                  "rounds": 8,
+                  "durationSeconds": 240,
+                  "workSeconds": 20,
+                  "restSeconds": 10,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "clean-to-squat", "name": "Dead Clean to Squat", "order": 1, "side": "bilateral" },
+                    { "exerciseId": "ballistic-row", "name": "Ballistic Row", "order": 2, "side": "bilateral" }
+                  ],
+                  "notes": "Alternate the clean-to-squat and row every round.",
+                  "optional": false
+                },
+                {
+                  "id": "april-2026-week-3-4-day-3-tabata-2",
+                  "name": "Hinge and Push Stability Tabata",
+                  "type": "tabata",
+                  "rounds": 8,
+                  "durationSeconds": 240,
+                  "workSeconds": 20,
+                  "restSeconds": 10,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "single-arm-swing", "name": "Hand-to-Hand Swing", "order": 1, "side": "alternating" },
+                    { "exerciseId": "t-push-up", "name": "T Push-Up", "order": 2, "side": "alternating" }
+                  ],
+                  "notes": "Stay explosive on the swing and deliberate on the rotation in the push-up.",
+                  "optional": false
+                },
+                {
+                  "id": "april-2026-week-3-4-day-3-tabata-3",
+                  "name": "Press Conditioning Tabata",
+                  "type": "tabata",
+                  "rounds": 8,
+                  "durationSeconds": 240,
+                  "workSeconds": 20,
+                  "restSeconds": 10,
+                  "exercises": [
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean to Push Press", "order": 1, "side": "right" },
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean to Push Press", "order": 2, "side": "left" }
+                  ],
+                  "notes": "Alternate arms each round.",
+                  "optional": false
+                },
+                {
+                  "id": "april-2026-week-3-4-day-3-strength",
+                  "name": "Pull, Press, and Hinge Block",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restBetweenRoundsSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "single-arm-row", "name": "Row", "order": 1, "side": "right" },
+                    { "exerciseId": "single-arm-row", "name": "Row", "order": 2, "side": "left" },
+                    { "exerciseId": "crush-chest-press", "name": "Floor Press", "order": 3, "side": "right", "notes": "Use the single-kettlebell floor press variation." },
+                    { "exerciseId": "crush-chest-press", "name": "Floor Press", "order": 4, "side": "left", "notes": "Use the single-kettlebell floor press variation." },
+                    { "exerciseId": "kettlebell-romanian-deadlift", "name": "Romanian Deadlift", "order": 5, "side": "bilateral" }
+                  ],
+                  "notes": "Controlled strength work after the Tabata sets to finish with pulling, pressing, and hinge volume.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort.",
+                "Use a standard row if the ballistic row variation becomes sloppy.",
+                "Reduce pace on the T push-up and floor press so shoulder control stays intact."
+              ],
+              "coachingNotes": [
+                "Expect grip and shoulder fatigue to build across the three Tabata blocks.",
+                "Keep the clean-to-squat and clean-to-press transitions smooth.",
+                "RDLs should stay crisp and hinge-dominant with no spinal rounding."
+              ]
+            },
+            {
+              "dayId": "april-2026-week-3-4-day-4",
+              "dayName": "April 2026 Week 3-4 Day 4",
+              "estimatedMinutes": 39,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "April 2026 Week 3-4 Day 4 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=WDtuSU7PLjo"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-6 min", "durationMinutes": 5.5 },
+                { "label": "Part 1", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1.5 },
+                { "label": "Part 2", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1.5 },
+                { "label": "Part 3", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~39 min", "durationMinutes": 39 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on shoulders, hips, calves, and skipping coordination."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on shoulders, hip flexors, calves, and spine."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "april-2026-week-3-4-day-4-part-1",
+                  "name": "Clean and Press Conditioning",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 360,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean to Push Press", "order": 1, "side": "right" },
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean to Push Press", "order": 2, "side": "left" },
+                    { "exerciseId": "skipping", "name": "Skipping", "order": 3, "side": "bilateral", "notes": "Jumping jacks or mountain climbers are the cardio alternatives." }
+                  ],
+                  "notes": "Skipping acts as the breathing reset between overhead efforts.",
+                  "optional": false
+                },
+                {
+                  "id": "april-2026-week-3-4-day-4-part-2",
+                  "name": "Cluster Power Block",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 360,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "clean-squat-press", "name": "Cluster", "order": 1, "side": "right" },
+                    { "exerciseId": "clean-squat-press", "name": "Cluster", "order": 2, "side": "left" },
+                    { "exerciseId": "skipping", "name": "Skipping", "order": 3, "side": "bilateral", "notes": "Jumping jacks or mountain climbers are the cardio alternatives." }
+                  ],
+                  "notes": "Cluster means clean, squat, then press as one smooth sequence.",
+                  "optional": false
+                },
+                {
+                  "id": "april-2026-week-3-4-day-4-part-3",
+                  "name": "Conditioning and Push Finish",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 360,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "burpee", "name": "Burpee", "order": 1, "side": "bilateral" },
+                    { "exerciseId": "walkout-push-up", "name": "Walkout Push-Up", "order": 2, "side": "bilateral" },
+                    { "exerciseId": "skipping", "name": "Skipping", "order": 3, "side": "bilateral", "notes": "Jumping jacks or mountain climbers are the cardio alternatives." }
+                  ],
+                  "notes": "Steady burpees and controlled walkouts finish the day.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort.",
+                "Default work and rest: 40 seconds on, 20 seconds off. Scale to 30/30 if needed.",
+                "Use the skipping segments as a controlled cardio reset rather than pushing them to max effort."
+              ],
+              "coachingNotes": [
+                "This is a power and conditioning hybrid day.",
+                "Move through the cluster smoothly rather than rushing out of the squat to the press.",
+                "Maintain form even when shoulder fatigue builds across the pressing work."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

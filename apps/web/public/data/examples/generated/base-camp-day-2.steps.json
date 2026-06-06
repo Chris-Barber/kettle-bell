@@ -1,0 +1,371 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 300,
+    "dayId": "base-camp-day-2",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, hamstrings, shoulders, and thoracic spine."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-double-hands",
+    "name": "Dead Clean (Double Hands)",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-double-hands",
+    "name": "Dead Clean (Double Hands)",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-double-hands",
+    "name": "Dead Clean (Double Hands)",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "base-camp-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "base-camp-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "base-camp-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "thruster-double-hand",
+    "name": "Thruster (Double Hand)",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "thruster-double-hand",
+    "name": "Thruster (Double Hand)",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "base-camp-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "thruster-double-hand",
+    "name": "Thruster (Double Hand)",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "base-camp-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "base-camp-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch (Controlled)",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch (Controlled)",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "base-camp-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch (Controlled)",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "base-camp-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "base-camp-day-2",
+    "notes": [
+      "Daily stretch and mobility.",
+      "Focus on hips, hip flexors, glutes, abs, shoulders, and spine."
+    ]
+  }
+]

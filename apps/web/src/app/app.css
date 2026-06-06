@@ -1,0 +1,113 @@
+.shell {
+	min-height: 100dvh;
+	display: flex;
+	flex-direction: column;
+}
+
+.shell__header {
+	position: sticky;
+	top: 0;
+	z-index: 10;
+	display: grid;
+	gap: 0.75rem;
+	padding: 0.75rem 1rem;
+	background: color-mix(in srgb, var(--surface-strong) 94%, transparent);
+	backdrop-filter: blur(16px);
+	border-bottom: 1px solid var(--border-soft);
+}
+
+.shell__brand-copy {
+	display: grid;
+	gap: 0.25rem;
+}
+
+.shell__brand {
+	font-family: var(--font-display);
+	font-size: 1rem;
+	font-weight: 900;
+	letter-spacing: 0;
+	color: var(--text-strong);
+	text-transform: uppercase;
+}
+
+.shell__tagline {
+	display: none;
+	font-size: 0.82rem;
+	color: var(--text-muted);
+}
+
+.shell__nav {
+	display: grid;
+	grid-template-columns: repeat(2, minmax(0, 1fr));
+	gap: 0.4rem;
+	padding: 0.25rem;
+	border: 1px solid var(--border-soft);
+	border-radius: 0.5rem;
+	background: rgba(255, 255, 255, 0.035);
+}
+
+.shell__nav-link {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 2.25rem;
+	border-radius: 0.38rem;
+	border: 1px solid transparent;
+	background: transparent;
+	color: var(--text-muted);
+	font-weight: 800;
+	font-size: 0.86rem;
+}
+
+.shell__nav-link--active {
+	color: #1a1208;
+	background: linear-gradient(135deg, var(--accent), var(--accent-2));
+	border-color: transparent;
+	box-shadow: var(--shadow-soft);
+}
+
+.shell__main {
+	width: min(100%, 64rem);
+	margin: 0 auto;
+	padding: 0.85rem 1rem 4rem;
+	display: grid;
+	gap: 0.85rem;
+}
+
+.status-banner {
+	display: grid;
+	gap: 0.25rem;
+	padding: 0.9rem 1rem;
+	border-radius: 0.5rem;
+	border: 1px solid var(--border-soft);
+	background: var(--surface-card);
+}
+
+.status-banner--loading {
+	border-color: color-mix(in srgb, var(--accent) 35%, transparent);
+}
+
+.status-banner--error {
+	border-color: color-mix(in srgb, var(--danger) 55%, transparent);
+	background: color-mix(in srgb, var(--danger) 8%, var(--surface-card));
+}
+
+@media (min-width: 48rem) {
+	.shell__header {
+		grid-template-columns: minmax(0, 1fr) auto;
+		align-items: center;
+		padding-inline: 1.5rem;
+	}
+
+	.shell__tagline {
+		display: block;
+	}
+
+	.shell__nav {
+		grid-template-columns: repeat(2, auto);
+	}
+
+	.shell__main {
+		padding-inline: 1.5rem;
+	}
+}

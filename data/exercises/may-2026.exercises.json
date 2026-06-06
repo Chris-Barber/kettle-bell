@@ -1,0 +1,338 @@
+[
+  {
+    "exerciseId": "air-squat",
+    "name": "Air Squat",
+    "aliases": [
+      "Bodyweight Squat"
+    ],
+    "movementPatterns": [
+      "squat"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Stay upright and reach full depth under control.",
+      "Keep pressure through the full foot instead of rocking onto the toes."
+    ],
+    "commonMistakes": [
+      "Cutting the squat short to move faster.",
+      "Letting the chest collapse at the bottom."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "bicep-curl",
+    "name": "Bicep Curl",
+    "aliases": [],
+    "movementPatterns": [
+      "curl"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "biceps",
+      "forearms"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Keep the elbows close and curl without swinging the torso.",
+      "Lower the bell under control instead of dropping through the eccentric."
+    ],
+    "commonMistakes": [
+      "Leaning back to finish the curl.",
+      "Turning the rep into a front raise."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [
+      {
+        "name": "Squat curl"
+      }
+    ]
+  },
+  {
+    "exerciseId": "chest-to-floor-push-up",
+    "name": "Chest-to-Floor Push-Up",
+    "aliases": [
+      "Hand Release Push-Up"
+    ],
+    "movementPatterns": [
+      "push-up"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "chest",
+      "shoulders",
+      "triceps",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Take the chest all the way to the floor and rebuild a strong plank each rep.",
+      "Press away without letting the hips sag or pike."
+    ],
+    "commonMistakes": [
+      "Bouncing off the floor.",
+      "Losing trunk tension at the bottom."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "double-hand-bent-over-row",
+    "name": "Double-Hand Bent Over Row",
+    "aliases": [],
+    "movementPatterns": [
+      "row",
+      "hinge"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "upper-back",
+      "lats",
+      "posterior-chain",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Stay hinged and pull the kettlebell without standing up between reps.",
+      "Keep the torso quiet and the shoulders away from the ears."
+    ],
+    "commonMistakes": [
+      "Shrugging to finish the row.",
+      "Standing tall between repetitions."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "kneeling-thruster",
+    "name": "Kneeling Thruster",
+    "aliases": [],
+    "movementPatterns": [
+      "press",
+      "core"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "shoulders",
+      "triceps",
+      "core",
+      "glutes"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Stay tall through the kneeling stance and brace before driving the bell overhead.",
+      "Use the hips and trunk together without arching into the lockout."
+    ],
+    "commonMistakes": [
+      "Leaning back to finish the press.",
+      "Letting the rib cage flare as fatigue builds."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "mountain-climber",
+    "name": "Mountain Climber",
+    "aliases": [],
+    "movementPatterns": [
+      "conditioning",
+      "core"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "core",
+      "shoulders",
+      "hip-flexors"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Keep the shoulders stacked over the hands and drive the knees without bouncing the hips around.",
+      "Move quickly only if you can hold a solid plank."
+    ],
+    "commonMistakes": [
+      "Piking the hips to make the reps easier.",
+      "Shortening the knee drive until it becomes a shuffle."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "row-to-clean",
+    "name": "Row to Clean",
+    "aliases": [],
+    "movementPatterns": [
+      "row",
+      "clean"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "upper-back",
+      "shoulders",
+      "core",
+      "posterior-chain"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Finish the row under control before transitioning into the clean.",
+      "Keep the bell close to the body throughout both halves of the combo."
+    ],
+    "commonMistakes": [
+      "Using torso rotation to force the row.",
+      "Crashing the clean into the rack after the row."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "sprawl-to-deadlift",
+    "name": "Sprawl to Deadlift",
+    "aliases": [],
+    "movementPatterns": [
+      "sprawl",
+      "hinge"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "legs",
+      "posterior-chain",
+      "core",
+      "cardio"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Move from the sprawl into the hinge without rounding the back.",
+      "Stand the deadlift up cleanly before dropping into the next rep."
+    ],
+    "commonMistakes": [
+      "Treating the deadlift as a rushed pickup from the floor.",
+      "Letting the trunk collapse during the transition."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "swing-to-high-pull",
+    "name": "Swing to High Pull",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "ballistic",
+      "pull"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "posterior-chain",
+      "upper-back",
+      "shoulders",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Drive the bell with the hips first and let the high pull finish from that momentum.",
+      "Keep the elbows high and outside without turning it into an upright row."
+    ],
+    "commonMistakes": [
+      "Muscling the bell up with the arms.",
+      "Over-extending through the lower back at the top."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "turkish-get-up",
+    "name": "Turkish Get-Up",
+    "aliases": [
+      "TGU"
+    ],
+    "movementPatterns": [
+      "get-up",
+      "shoulder-stability",
+      "core"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "shoulders",
+      "core",
+      "hips",
+      "legs"
+    ],
+    "difficulty": "advanced",
+    "coachingCues": [
+      "Move deliberately through each transition and keep the bell stacked over the shoulder.",
+      "Use the eyes, hand, hips, and knee positions to stay organized from floor to standing."
+    ],
+    "commonMistakes": [
+      "Rushing the transitions between positions.",
+      "Letting the shoulder lose alignment overhead."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  }
+]

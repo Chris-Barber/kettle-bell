@@ -1,0 +1,235 @@
+[
+  {
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "aliases": [
+      "KB Swing"
+    ],
+    "movementPatterns": [
+      "hinge",
+      "power"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "posterior-chain",
+      "shoulders",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Drive through the hips.",
+      "Keep the bell close to the body.",
+      "Finish tall without leaning back."
+    ],
+    "commonMistakes": [
+      "Squatting the hinge.",
+      "Lifting with the arms instead of projecting with the hips."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [
+      {
+        "name": "Two-Hand Swing",
+        "notes": "Default starting variation."
+      },
+      {
+        "name": "One-Hand Swing"
+      }
+    ]
+  },
+  {
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "aliases": [
+      "Press-Up"
+    ],
+    "movementPatterns": [
+      "horizontal-push"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "chest",
+      "shoulders",
+      "triceps",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Keep a straight line from head to heel.",
+      "Lower under control.",
+      "Press the floor away."
+    ],
+    "commonMistakes": [
+      "Sagging through the midline.",
+      "Flaring the elbows excessively."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [
+      {
+        "name": "Incline Push-Up"
+      },
+      {
+        "name": "Tempo Push-Up"
+      }
+    ]
+  },
+  {
+    "exerciseId": "row-deadlift-right",
+    "name": "Row + Deadlift Right",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "horizontal-pull"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "posterior-chain",
+      "back",
+      "grip"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Stay square through the torso.",
+      "Brace before initiating the pull."
+    ],
+    "commonMistakes": [
+      "Rotating to finish the row.",
+      "Losing hinge position during the deadlift."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [
+      {
+        "name": "Supported Row + Deadlift Right"
+      }
+    ]
+  },
+  {
+    "exerciseId": "row-deadlift-left",
+    "name": "Row + Deadlift Left",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "horizontal-pull"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "posterior-chain",
+      "back",
+      "grip"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Stay square through the torso.",
+      "Brace before initiating the pull."
+    ],
+    "commonMistakes": [
+      "Rotating to finish the row.",
+      "Losing hinge position during the deadlift."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [
+      {
+        "name": "Supported Row + Deadlift Left"
+      }
+    ]
+  },
+  {
+    "exerciseId": "alternating-dead-clean-to-push-press",
+    "name": "Alternating Dead Clean to Push Press",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "vertical-push",
+      "power"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "shoulders",
+      "legs",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Clean close to the body.",
+      "Use leg drive to finish overhead smoothly."
+    ],
+    "commonMistakes": [
+      "Catching the bell too far from the rack.",
+      "Pressing without stable trunk tension."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [
+      {
+        "name": "Single-Side Dead Clean to Push Press"
+      }
+    ]
+  },
+  {
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "aliases": [],
+    "movementPatterns": [
+      "squat"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "legs",
+      "core",
+      "upper-back"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Keep the bell close to the sternum.",
+      "Sit between the hips.",
+      "Drive the floor away on the way up."
+    ],
+    "commonMistakes": [
+      "Collapsing the chest.",
+      "Letting the knees cave inward."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [
+      {
+        "name": "Paused Goblet Squat"
+      },
+      {
+        "name": "Tempo Goblet Squat"
+      }
+    ]
+  }
+]

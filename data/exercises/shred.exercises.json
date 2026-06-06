@@ -1,0 +1,357 @@
+[
+  {
+    "exerciseId": "offset-push-up",
+    "name": "Offset Push-Up",
+    "aliases": [],
+    "movementPatterns": [
+      "horizontal-push",
+      "anti-rotation"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "chest",
+      "shoulders",
+      "triceps",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Stay tight through the core.",
+      "Avoid hip rotation as the offset side changes."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "single-arm-clean",
+    "name": "Single-Arm Clean",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "clean",
+      "power"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "posterior-chain",
+      "shoulders",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the bell path tight.",
+      "Receive the bell smoothly in the rack."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "clean-to-waiter-press",
+    "name": "Clean to Waiter Press",
+    "aliases": [
+      "Clean to Waiter Press"
+    ],
+    "movementPatterns": [
+      "clean",
+      "vertical-push",
+      "shoulder-stability"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "shoulders",
+      "triceps",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Press slowly and under control.",
+      "Let shoulder stability set the pace."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "row-staggered-deadlift",
+    "name": "Row + Staggered Deadlift",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "horizontal-pull"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "back",
+      "posterior-chain",
+      "grip"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Stay stable through the stance.",
+      "Keep the hinge while you row and reset."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "alternating-lunge",
+    "name": "Alternating Lunge",
+    "aliases": [],
+    "movementPatterns": [
+      "lunge"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Move smoothly rather than rushing.",
+      "Alternate sides under control."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Dead Clean to Push Press",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "clean",
+      "vertical-push",
+      "power"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "shoulders",
+      "legs",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Alternate arms naturally to stay balanced.",
+      "Keep each clean and press smooth rather than rushed."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "plank",
+    "name": "Plank",
+    "aliases": [],
+    "movementPatterns": [
+      "plank",
+      "anti-extension"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "core",
+      "shoulders"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Keep the position quiet with no hip sag.",
+      "Breathe without holding tension in the face and neck."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "aliases": [],
+    "movementPatterns": [
+      "horizontal-pull"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "back",
+      "grip",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Brace in the split stance.",
+      "Row without twisting the torso."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "deep-squat-to-bicep-curl",
+    "name": "Deep Squat to Bicep Curl",
+    "aliases": [],
+    "movementPatterns": [
+      "squat",
+      "curl"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "legs",
+      "biceps",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Stay tall in the squat.",
+      "Curl smoothly without losing trunk position."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "walking-plank",
+    "name": "Walking Plank",
+    "aliases": [],
+    "movementPatterns": [
+      "plank",
+      "anti-rotation"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "core",
+      "shoulders",
+      "chest"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Move slowly and deliberately.",
+      "Keep stability ahead of speed."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "single-arm-row",
+    "name": "Single-Arm Row",
+    "aliases": [],
+    "movementPatterns": [
+      "horizontal-pull"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "back",
+      "grip",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Keep the pull crisp even late in the session.",
+      "Do not let the torso twist."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "switch-clean-to-push-press",
+    "name": "Switch Clean to Push Press",
+    "aliases": [
+      "Switch Clean to Press"
+    ],
+    "movementPatterns": [
+      "hinge",
+      "clean",
+      "vertical-push",
+      "power"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "shoulders",
+      "legs",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Prioritise smooth hand changes over speed.",
+      "Stay technically clean as fatigue builds."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  }
+]

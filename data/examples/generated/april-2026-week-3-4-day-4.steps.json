@@ -1,0 +1,398 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 300,
+    "dayId": "april-2026-week-3-4-day-4",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on shoulders, hips, calves, and skipping coordination."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 2
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "april-2026-week-3-4-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-squat-press",
+    "name": "Cluster",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-squat-press",
+    "name": "Cluster",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-squat-press",
+    "name": "Cluster",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-squat-press",
+    "name": "Cluster",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 2
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "april-2026-week-3-4-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "burpee",
+    "name": "Burpee",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-4-part-3",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-3",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-4-part-3",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-3",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-4-part-3",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-3",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "burpee",
+    "name": "Burpee",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-4-part-3",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-3",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-4-part-3",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-3",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-4-part-3",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-4-part-3",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-3-4-day-4",
+    "round": 2
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 300,
+    "dayId": "april-2026-week-3-4-day-4",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on shoulders, hip flexors, calves, and spine."
+    ]
+  }
+]

@@ -1,0 +1,490 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "may-2026-week-1-2-day-4",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, quads, glutes, shoulders, and core."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-4-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "mountain-climber",
+    "name": "Mountain Climber",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-4-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-4-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "mountain-climber",
+    "name": "Mountain Climber",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-4-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-4-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "mountain-climber",
+    "name": "Mountain Climber",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-4-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "may-2026-week-1-2-day-4-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "back-lunge",
+    "name": "Back Lunge",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-4-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "back-lunge",
+    "name": "Back Lunge",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-4-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "back-lunge",
+    "name": "Back Lunge",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-4-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "back-lunge",
+    "name": "Back Lunge",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-4-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "back-lunge",
+    "name": "Back Lunge",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-4-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "back-lunge",
+    "name": "Back Lunge",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-4-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "may-2026-week-1-2-day-4-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-4-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "burpee",
+    "name": "Burpee",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-4-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-4-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "burpee",
+    "name": "Burpee",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-4-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-4-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "burpee",
+    "name": "Burpee",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-4-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "may-2026-week-1-2-day-4-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bicep-curl",
+    "name": "Bicep Curl",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-4-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skull-crusher",
+    "name": "Skull Crusher",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-4-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bicep-curl",
+    "name": "Bicep Curl",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-4-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skull-crusher",
+    "name": "Skull Crusher",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-4-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bicep-curl",
+    "name": "Bicep Curl",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-4-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-4-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skull-crusher",
+    "name": "Skull Crusher",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-4-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "may-2026-week-1-2-day-4",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on hips, quads, glutes, arms, and shoulders."
+    ]
+  }
+]

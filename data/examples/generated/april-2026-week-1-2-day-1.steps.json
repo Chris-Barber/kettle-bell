@@ -1,0 +1,622 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 300,
+    "dayId": "april-2026-week-1-2-day-1",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, hamstrings, and thoracic spine."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-deadlift",
+    "name": "Kettlebell Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-double-hands",
+    "name": "Dead Clean",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-row",
+    "name": "Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-row",
+    "name": "Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-lunge",
+    "name": "Back Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-waiter-press",
+    "name": "Clean to Waiter Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-waiter-press",
+    "name": "Clean to Waiter Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-deadlift",
+    "name": "Kettlebell Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-double-hands",
+    "name": "Dead Clean",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-row",
+    "name": "Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-row",
+    "name": "Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-lunge",
+    "name": "Back Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-waiter-press",
+    "name": "Clean to Waiter Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-waiter-press",
+    "name": "Clean to Waiter Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-deadlift",
+    "name": "Kettlebell Deadlift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-double-hands",
+    "name": "Dead Clean",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-row",
+    "name": "Row",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-row",
+    "name": "Row",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-lunge",
+    "name": "Back Lunge",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-waiter-press",
+    "name": "Clean to Waiter Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-waiter-press",
+    "name": "Clean to Waiter Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-1-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-1",
+    "round": 3
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 300,
+    "dayId": "april-2026-week-1-2-day-1",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on shoulders, chest, hips, and hamstrings."
+    ]
+  }
+]

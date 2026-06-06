@@ -1,0 +1,375 @@
+[
+  {
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "aliases": [],
+    "movementPatterns": [
+      "split-squat"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the front foot rooted and control the descent.",
+      "Stay tall through the torso instead of folding over the front thigh."
+    ],
+    "commonMistakes": [
+      "Letting the front knee cave inward.",
+      "Bouncing out of the bottom instead of staying controlled."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "staggered-deadlift",
+    "name": "Staggered Deadlift",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "posterior-chain",
+      "glutes",
+      "hamstrings",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Shift most of the load into the front leg while keeping both feet connected.",
+      "Hinge from the hips and keep the bell close to the body."
+    ],
+    "commonMistakes": [
+      "Turning it into a squat.",
+      "Letting the back round as the bell lowers."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "swing-to-squat",
+    "name": "Swing to Squat",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "squat",
+      "ballistic"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "legs",
+      "glutes",
+      "core",
+      "posterior-chain"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Finish the swing before settling into the squat.",
+      "Stay braced through the transition instead of collapsing into the rack."
+    ],
+    "commonMistakes": [
+      "Rushing from the hinge into the squat.",
+      "Letting the bell pull the torso forward."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "plank-jacks",
+    "name": "Plank Jacks",
+    "aliases": [],
+    "movementPatterns": [
+      "plank",
+      "core",
+      "conditioning"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "core",
+      "shoulders",
+      "hips"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the shoulders stacked and the hips quiet.",
+      "Jump the feet only as wide as you can without losing the plank."
+    ],
+    "commonMistakes": [
+      "Piking the hips up.",
+      "Letting the lower back sag under fatigue."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "mountain-climber-twist",
+    "name": "Mountain Climber Twist",
+    "aliases": [],
+    "movementPatterns": [
+      "core",
+      "conditioning",
+      "anti-rotation"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "core",
+      "shoulders",
+      "obliques"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Drive the knee across without bouncing the hips around.",
+      "Keep the shoulders over the hands and the trunk braced."
+    ],
+    "commonMistakes": [
+      "Twisting through the lower back instead of the torso.",
+      "Shortening the range just to move faster."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "horn-row",
+    "name": "Horn Row",
+    "aliases": [],
+    "movementPatterns": [
+      "row"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "upper-back",
+      "lats",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Stay hinged and pull with the elbows without twisting the chest.",
+      "Move the bell under control rather than yanking it upward."
+    ],
+    "commonMistakes": [
+      "Standing up between reps.",
+      "Using momentum instead of a clean row."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "aliases": [
+      "Jump Rope"
+    ],
+    "movementPatterns": [
+      "conditioning"
+    ],
+    "equipment": [
+      "Jump Rope",
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "calves",
+      "cardio",
+      "coordination"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Stay light and rhythmic instead of turning it into a sprint.",
+      "Use it as steady breathing-reset cardio when fatigue rises."
+    ],
+    "commonMistakes": [
+      "Jumping too high and wasting energy.",
+      "Tensing the shoulders while the rope speed climbs."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [
+      {
+        "name": "Jumping jacks"
+      },
+      {
+        "name": "Mountain climbers"
+      }
+    ]
+  },
+  {
+    "exerciseId": "suitcase-offset-march",
+    "name": "Suitcase Offset March",
+    "aliases": [],
+    "movementPatterns": [
+      "carry",
+      "march",
+      "anti-rotation"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "core",
+      "obliques",
+      "grip",
+      "hips"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Stand tall and resist the kettlebell pulling you off-center.",
+      "March slowly enough to keep the ribs stacked over the pelvis."
+    ],
+    "commonMistakes": [
+      "Leaning away from the load.",
+      "Turning the march into fast uncontrolled steps."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "ballistic-row",
+    "name": "Ballistic Row",
+    "aliases": [],
+    "movementPatterns": [
+      "row",
+      "ballistic"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "upper-back",
+      "lats",
+      "core",
+      "posterior-chain"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Drive the row with intent but keep the torso quiet.",
+      "Stay hinged and let the back finish the pull instead of snapping upright."
+    ],
+    "commonMistakes": [
+      "Turning the rep into a shrug.",
+      "Using the lower back to create speed."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "t-push-up",
+    "name": "T Push-Up",
+    "aliases": [],
+    "movementPatterns": [
+      "push-up",
+      "rotation",
+      "anti-rotation"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "chest",
+      "shoulders",
+      "core",
+      "obliques"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Earn the rotation by finishing a clean push-up first.",
+      "Open into the side plank under control and keep the shoulders stacked."
+    ],
+    "commonMistakes": [
+      "Rushing the rotation and losing the plank.",
+      "Letting the supporting shoulder collapse."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "clean-squat-press",
+    "name": "Clean Squat Press",
+    "aliases": [
+      "Cluster"
+    ],
+    "movementPatterns": [
+      "clean",
+      "squat",
+      "press"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "legs",
+      "glutes",
+      "shoulders",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Move from clean to squat to press as one smooth sequence.",
+      "Stay braced so the press finishes from a strong rack."
+    ],
+    "commonMistakes": [
+      "Rushing the transition out of the squat.",
+      "Pressing with the ribs flared after the clean."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  }
+]

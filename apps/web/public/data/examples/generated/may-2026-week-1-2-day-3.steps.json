@@ -1,0 +1,1140 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "may-2026-week-1-2-day-3",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, core, and coordination."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions rather than speed.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions rather than speed.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions rather than speed.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions rather than speed.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions rather than speed.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 11,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 12,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions rather than speed.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 13,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 14,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions rather than speed.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 15,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 16,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions rather than speed.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 17,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 18,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions rather than speed.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 19,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 20,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "3-4 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions rather than speed.",
+      "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "may-2026-week-1-2-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3"
+  },
+  {
+    "type": "emomMinute",
+    "label": "Burpees",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "may-2026-week-1-2-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "burpee",
+        "name": "Burpee",
+        "repetitions": "8-10 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Burpees stay steady and repeatable.",
+      "This day is about consistency, not max effort."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "may-2026-week-1-2-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Skipping is a breathing reset rather than a sprint.",
+      "This day is about consistency, not max effort."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Burpees",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "may-2026-week-1-2-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "burpee",
+        "name": "Burpee",
+        "repetitions": "8-10 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Burpees stay steady and repeatable.",
+      "This day is about consistency, not max effort."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "may-2026-week-1-2-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Skipping is a breathing reset rather than a sprint.",
+      "This day is about consistency, not max effort."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Burpees",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "may-2026-week-1-2-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "burpee",
+        "name": "Burpee",
+        "repetitions": "8-10 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Burpees stay steady and repeatable.",
+      "This day is about consistency, not max effort."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "may-2026-week-1-2-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Skipping is a breathing reset rather than a sprint.",
+      "This day is about consistency, not max effort."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Burpees",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "may-2026-week-1-2-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "burpee",
+        "name": "Burpee",
+        "repetitions": "8-10 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Burpees stay steady and repeatable.",
+      "This day is about consistency, not max effort."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "may-2026-week-1-2-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Skipping is a breathing reset rather than a sprint.",
+      "This day is about consistency, not max effort."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Burpees",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "may-2026-week-1-2-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "burpee",
+        "name": "Burpee",
+        "repetitions": "8-10 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Burpees stay steady and repeatable.",
+      "This day is about consistency, not max effort."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "may-2026-week-1-2-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Skipping is a breathing reset rather than a sprint.",
+      "This day is about consistency, not max effort."
+    ]
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 480,
+    "dayId": "may-2026-week-1-2-day-3",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on hips, shoulders, calves, and spine."
+    ]
+  }
+]

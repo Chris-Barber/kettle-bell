@@ -1,0 +1,371 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 300,
+    "dayId": "build-burn-week-1-2-day-2",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on shoulders, hips, thoracic rotation, and core bracing."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "offset-push-up",
+    "name": "Offset Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "offset-push-up",
+    "name": "Offset Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "offset-push-up",
+    "name": "Offset Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "offset-push-up",
+    "name": "Offset Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "build-burn-week-1-2-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-gunslinger",
+    "name": "Row to Gunslinger",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-gunslinger",
+    "name": "Row to Gunslinger",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-gunslinger",
+    "name": "Row to Gunslinger",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-gunslinger",
+    "name": "Row to Gunslinger",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "build-burn-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-press",
+    "name": "Alternating Clean to Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "sprinter-crunch",
+    "name": "Sprinter Crunch",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-press",
+    "name": "Alternating Clean to Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "sprinter-crunch",
+    "name": "Sprinter Crunch",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "build-burn-week-1-2-day-2",
+    "notes": [
+      "Daily stretch and mobility.",
+      "Emphasise hip flexors, glutes, shoulders, and abs."
+    ]
+  }
+]

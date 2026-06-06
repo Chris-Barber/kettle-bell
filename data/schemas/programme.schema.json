@@ -1,0 +1,232 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kettlebell.local/schemas/programme.schema.json",
+  "title": "Programme",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "programmeId",
+    "programmeName",
+    "phases"
+  ],
+  "properties": {
+    "programmeId": {
+      "type": "string",
+      "minLength": 1
+    },
+    "programmeName": {
+      "type": "string",
+      "minLength": 1
+    },
+    "programmeType": {
+      "type": "string"
+    },
+    "equipment": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "minLength": 1
+      },
+      "uniqueItems": true
+    },
+    "phases": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "phaseId",
+          "phaseName",
+          "weeks"
+        ],
+        "properties": {
+          "phaseId": {
+            "type": "string",
+            "minLength": 1
+          },
+          "phaseName": {
+            "type": "string",
+            "minLength": 1
+          },
+          "notes": {
+            "type": "string"
+          },
+          "weeks": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": [
+                "weekNumber",
+                "days"
+              ],
+              "properties": {
+                "weekNumber": {
+                  "type": "integer",
+                  "minimum": 1
+                },
+                "label": {
+                  "type": "string"
+                },
+                "days": {
+                  "type": "array",
+                  "minItems": 1,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": [
+                      "dayId",
+                      "dayName",
+                      "estimatedMinutes",
+                      "intensity",
+                      "warmup",
+                      "cooldown",
+                      "blocks",
+                      "coachingNotes",
+                      "scalingNotes"
+                    ],
+                    "properties": {
+                      "dayId": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "dayName": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "estimatedMinutes": {
+                        "type": "integer",
+                        "minimum": 0
+                      },
+                      "intensity": {
+                        "type": "string",
+                        "minLength": 1
+                      },
+                      "sourceLinks": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/$defs/sourceLink"
+                        }
+                      },
+                      "sessionSummary": {
+                        "type": "array",
+                        "items": {
+                          "$ref": "#/$defs/sessionSummaryEntry"
+                        }
+                      },
+                      "warmup": {
+                        "$ref": "#/$defs/segment"
+                      },
+                      "cooldown": {
+                        "$ref": "#/$defs/segment"
+                      },
+                      "blocks": {
+                        "type": "array",
+                        "minItems": 1,
+                        "items": {
+                          "$ref": "https://kettlebell.local/schemas/workout-block.schema.json"
+                        }
+                      },
+                      "scalingNotes": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      },
+                      "coachingNotes": {
+                        "type": "array",
+                        "items": {
+                          "type": "string",
+                          "minLength": 1
+                        }
+                      }
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "segment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "durationMinutes",
+        "notes"
+      ],
+      "properties": {
+        "durationMinutes": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "notes": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      }
+    },
+    "sourceLink": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "type",
+        "label",
+        "url"
+      ],
+      "properties": {
+        "type": {
+          "type": "string",
+          "enum": [
+            "youtube",
+            "web",
+            "other"
+          ]
+        },
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "url": {
+          "type": "string",
+          "format": "uri"
+        }
+      }
+    },
+    "sessionSummaryEntry": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "label",
+        "durationText",
+        "durationMinutes"
+      ],
+      "properties": {
+        "label": {
+          "type": "string",
+          "minLength": 1
+        },
+        "durationText": {
+          "type": "string",
+          "minLength": 1
+        },
+        "durationMinutes": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,506 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "may-2026-week-1-2-day-1",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, and core activation."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "may-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete reps at the start of the minute and rest for the remainder.",
+      "Choose a weight that allows consistent output."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "may-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete reps at the start of the minute and rest for the remainder.",
+      "Choose a weight that allows consistent output."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "may-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete reps at the start of the minute and rest for the remainder.",
+      "Choose a weight that allows consistent output."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "may-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete reps at the start of the minute and rest for the remainder.",
+      "Choose a weight that allows consistent output."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "may-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete reps at the start of the minute and rest for the remainder.",
+      "Choose a weight that allows consistent output."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "may-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1"
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Turkish Get-Up",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "may-2026-week-1-2-day-1-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "turkish-get-up",
+        "name": "Turkish Get-Up",
+        "repetitions": "1 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Move slowly and deliberately.",
+      "Control matters more than speed on every transition."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Turkish Get-Up",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "may-2026-week-1-2-day-1-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "turkish-get-up",
+        "name": "Turkish Get-Up",
+        "repetitions": "1 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Prioritise control and stability over speed.",
+      "Control matters more than speed on every transition."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Turkish Get-Up",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "may-2026-week-1-2-day-1-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "turkish-get-up",
+        "name": "Turkish Get-Up",
+        "repetitions": "1 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Move slowly and deliberately.",
+      "Control matters more than speed on every transition."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Turkish Get-Up",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "may-2026-week-1-2-day-1-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "turkish-get-up",
+        "name": "Turkish Get-Up",
+        "repetitions": "1 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Prioritise control and stability over speed.",
+      "Control matters more than speed on every transition."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Turkish Get-Up",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "may-2026-week-1-2-day-1-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "turkish-get-up",
+        "name": "Turkish Get-Up",
+        "repetitions": "1 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Move slowly and deliberately.",
+      "Control matters more than speed on every transition."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Turkish Get-Up",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "may-2026-week-1-2-day-1-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "turkish-get-up",
+        "name": "Turkish Get-Up",
+        "repetitions": "1 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Prioritise control and stability over speed.",
+      "Control matters more than speed on every transition."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Turkish Get-Up",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "may-2026-week-1-2-day-1-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "turkish-get-up",
+        "name": "Turkish Get-Up",
+        "repetitions": "1 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Move slowly and deliberately.",
+      "Control matters more than speed on every transition."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Turkish Get-Up",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "may-2026-week-1-2-day-1-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "turkish-get-up",
+        "name": "Turkish Get-Up",
+        "repetitions": "1 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Prioritise control and stability over speed.",
+      "Control matters more than speed on every transition."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Turkish Get-Up",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "may-2026-week-1-2-day-1-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "turkish-get-up",
+        "name": "Turkish Get-Up",
+        "repetitions": "1 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Move slowly and deliberately.",
+      "Control matters more than speed on every transition."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Turkish Get-Up",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "may-2026-week-1-2-day-1-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "turkish-get-up",
+        "name": "Turkish Get-Up",
+        "repetitions": "1 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Prioritise control and stability over speed.",
+      "Control matters more than speed on every transition."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "may-2026-week-1-2-day-1-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-1-2-day-1"
+  },
+  {
+    "type": "amrapRound",
+    "label": "AMRAP Round 1",
+    "durationSeconds": 180,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-1-part-3",
+    "blockType": "amrap",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "dead-clean-double-hands",
+        "name": "Double-Hand Clean",
+        "repetitions": "3 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "6 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "air-squat",
+        "name": "Air Squat",
+        "repetitions": "9 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "notes": [
+      "Source notes say 2-3 rounds; this data models the full 3-round prescription and keeps 2 rounds as the scale-down option."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 60,
+    "blockId": "may-2026-week-1-2-day-1-part-3",
+    "blockType": "amrap",
+    "dayId": "may-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "amrapRound",
+    "label": "AMRAP Round 2",
+    "durationSeconds": 180,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-1-part-3",
+    "blockType": "amrap",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "dead-clean-double-hands",
+        "name": "Double-Hand Clean",
+        "repetitions": "3 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "6 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "air-squat",
+        "name": "Air Squat",
+        "repetitions": "9 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "notes": [
+      "Source notes say 2-3 rounds; this data models the full 3-round prescription and keeps 2 rounds as the scale-down option."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 60,
+    "blockId": "may-2026-week-1-2-day-1-part-3",
+    "blockType": "amrap",
+    "dayId": "may-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "amrapRound",
+    "label": "AMRAP Round 3",
+    "durationSeconds": 180,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-1-part-3",
+    "blockType": "amrap",
+    "dayId": "may-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "dead-clean-double-hands",
+        "name": "Double-Hand Clean",
+        "repetitions": "3 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "6 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "air-squat",
+        "name": "Air Squat",
+        "repetitions": "9 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "notes": [
+      "Source notes say 2-3 rounds; this data models the full 3-round prescription and keeps 2 rounds as the scale-down option."
+    ]
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "may-2026-week-1-2-day-1",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on hips, glutes, shoulders, and spine."
+    ]
+  }
+]

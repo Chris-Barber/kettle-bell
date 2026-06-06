@@ -1,0 +1,1140 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "may-2026-week-3-4-day-4",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, and core activation."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 11,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 12,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 13,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 14,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 15,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "sprawl-to-deadlift",
+        "name": "Sprawl to Deadlift",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-squat",
+        "name": "Goblet Squat",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Finish reps early and rest for the remainder of the minute.",
+      "Pace yourself from the start and keep transitions smooth."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 75,
+    "blockId": "may-2026-week-3-4-day-4-part-a",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4"
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 11,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 12,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 13,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 14,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Upper Body Density",
+    "durationSeconds": 60,
+    "minuteNumber": 15,
+    "blockId": "may-2026-week-3-4-day-4-part-b",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-4",
+    "targets": [
+      {
+        "exerciseId": "chest-to-floor-push-up",
+        "name": "Chest-to-Floor Push-Up",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "double-hand-bent-over-row",
+        "name": "Double-Hand Bent Over Row",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": null
+      },
+      {
+        "exerciseId": "crush-chest-press",
+        "name": "Crush Press",
+        "repetitions": "5 total",
+        "side": "bilateral",
+        "notes": "Floor or bridge press variation is acceptable."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+      "This is a simple but demanding upper-body density finish."
+    ]
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "may-2026-week-3-4-day-4",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on hips, chest, shoulders, and spine."
+    ]
+  }
+]

@@ -1,0 +1,125 @@
+{
+  "programmeId": "base-camp",
+  "programmeName": "Base Camp",
+  "programmeType": "Full Body Kettlebell + Bodyweight",
+  "equipment": [
+    "Kettlebell",
+    "Bodyweight"
+  ],
+  "phases": [
+    {
+      "phaseId": "phase-1",
+      "phaseName": "Foundation",
+      "notes": "Example phase used to prove the starter data model.",
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "label": "Week 1",
+          "days": [
+            {
+              "dayId": "base-camp-day-1",
+              "dayName": "Base Camp Day 1",
+              "estimatedMinutes": 26,
+              "intensity": "80% effort",
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "General movement prep for hips, shoulders, and trunk.",
+                  "Keep the pace easy enough to arrive fresh for the main work."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Use low-intensity breathing and mobility to come down gradually."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "part-1-power-push",
+                  "name": "Power + Push",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    {
+                      "exerciseId": "kettlebell-swing",
+                      "name": "Kettlebell Swing",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "push-up",
+                      "name": "Push-Up",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    }
+                  ],
+                  "notes": "Rest 20 seconds between exercises. Rest 90 seconds after completing 3 rounds.",
+                  "optional": false
+                },
+                {
+                  "id": "part-2-posterior-chain-pull",
+                  "name": "Posterior Chain + Pull",
+                  "type": "superset",
+                  "rounds": 3,
+                  "exercises": [
+                    {
+                      "exerciseId": "row-deadlift-right",
+                      "name": "Row + Deadlift Right",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "right"
+                    },
+                    {
+                      "exerciseId": "row-deadlift-left",
+                      "name": "Row + Deadlift Left",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "left"
+                    }
+                  ],
+                  "notes": "No separate rest interval was specified in the source notes.",
+                  "optional": false
+                },
+                {
+                  "id": "part-3-press-squat",
+                  "name": "Press + Squat",
+                  "type": "superset",
+                  "rounds": 3,
+                  "exercises": [
+                    {
+                      "exerciseId": "alternating-dead-clean-to-push-press",
+                      "name": "Alternating Dead Clean to Push Press",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    },
+                    {
+                      "exerciseId": "goblet-squat",
+                      "name": "Goblet Squat",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    }
+                  ],
+                  "notes": "Track this as the third main block of the session.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [],
+              "coachingNotes": [
+                "Keep every rep crisp and controlled.",
+                "Stop a set if form degrades.",
+                "Goal is repeatable quality, not maximal exhaustion."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

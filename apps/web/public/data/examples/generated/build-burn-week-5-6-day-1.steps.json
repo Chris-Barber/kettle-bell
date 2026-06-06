@@ -1,0 +1,742 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "build-burn-week-5-6-day-1",
+    "notes": [
+      "Dynamic kettlebell warm-up and mobility.",
+      "Focus on hips, shoulders, thoracic spine, and bracing."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "build-burn-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest for the remainder.",
+      "Density and power, not a sprint. Choose a weight that allows control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "build-burn-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest for the remainder.",
+      "Density and power, not a sprint. Choose a weight that allows control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "build-burn-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest for the remainder.",
+      "Density and power, not a sprint. Choose a weight that allows control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "build-burn-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest for the remainder.",
+      "Density and power, not a sprint. Choose a weight that allows control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "build-burn-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest for the remainder.",
+      "Density and power, not a sprint. Choose a weight that allows control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "build-burn-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest for the remainder.",
+      "Density and power, not a sprint. Choose a weight that allows control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "build-burn-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest for the remainder.",
+      "Density and power, not a sprint. Choose a weight that allows control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "build-burn-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest for the remainder.",
+      "Density and power, not a sprint. Choose a weight that allows control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "build-burn-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest for the remainder.",
+      "Density and power, not a sprint. Choose a weight that allows control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "build-burn-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete all reps within the minute, then rest for the remainder.",
+      "Density and power, not a sprint. Choose a weight that allows control."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-1"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-deadlift",
+    "name": "Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-alternating-lunge",
+    "name": "Clean to Alternating Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "deep-squat-to-bicep-curl",
+    "name": "Squat to Curl",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-deadlift",
+    "name": "Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-alternating-lunge",
+    "name": "Clean to Alternating Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "deep-squat-to-bicep-curl",
+    "name": "Squat to Curl",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-deadlift",
+    "name": "Deadlift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-alternating-lunge",
+    "name": "Clean to Alternating Lunge",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "deep-squat-to-bicep-curl",
+    "name": "Squat to Curl",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-squat",
+    "name": "Rack Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-squat",
+    "name": "Rack Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-squat",
+    "name": "Rack Squat",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "build-burn-week-5-6-day-1",
+    "notes": [
+      "Daily stretch and mobility.",
+      "Focus on hips, hamstrings, glutes, shoulders, and abs."
+    ]
+  }
+]

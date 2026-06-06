@@ -1,0 +1,46 @@
+<div class="shell">
+  <header class="shell__header">
+    <div class="shell__brand-copy">
+      <a class="shell__brand" routerLink="/">Kettlebell Year</a>
+      <p class="shell__tagline">Read-only mobile prototype for browsing phases, days, and step previews.</p>
+    </div>
+
+    <nav class="shell__nav" aria-label="Primary">
+      @for (item of navItems; track item.href) {
+        <a
+          class="shell__nav-link"
+          [routerLink]="item.href"
+          routerLinkActive="shell__nav-link--active"
+          [routerLinkActiveOptions]="{ exact: item.href === '/' }"
+        >
+          {{ item.label }}
+        </a>
+      }
+    </nav>
+  </header>
+
+  <main class="shell__main">
+    @if (programmeError()) {
+      <section class="status-banner status-banner--error">
+        <strong>Programme data failed to load.</strong>
+        <span>{{ programmeError() }}</span>
+      </section>
+    }
+
+    @if (exerciseError()) {
+      <section class="status-banner status-banner--error">
+        <strong>Exercise catalogue failed to load.</strong>
+        <span>{{ exerciseError() }}</span>
+      </section>
+    }
+
+    @if (isLoading()) {
+      <section class="status-banner status-banner--loading">
+        <strong>Loading workout data...</strong>
+        <span>Pulling local JSON from the shared repository data folder.</span>
+      </section>
+    }
+
+    <router-outlet />
+  </main>
+</div>

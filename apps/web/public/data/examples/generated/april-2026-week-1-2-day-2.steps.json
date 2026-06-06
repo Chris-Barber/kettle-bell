@@ -1,0 +1,622 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 300,
+    "dayId": "april-2026-week-1-2-day-2",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, glutes, core, and shoulders."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-squat",
+    "name": "Alternating Dead Clean to Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "leg-extension-to-hip-lift",
+    "name": "Leg Extension to Leg Lift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "staggered-deadlift",
+    "name": "Staggered Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "staggered-deadlift",
+    "name": "Staggered Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "swing-to-squat",
+    "name": "Swing to Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank",
+    "name": "Plank",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-squat",
+    "name": "Alternating Dead Clean to Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "leg-extension-to-hip-lift",
+    "name": "Leg Extension to Leg Lift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "staggered-deadlift",
+    "name": "Staggered Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "staggered-deadlift",
+    "name": "Staggered Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "swing-to-squat",
+    "name": "Swing to Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank",
+    "name": "Plank",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-squat",
+    "name": "Alternating Dead Clean to Squat",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "leg-extension-to-hip-lift",
+    "name": "Leg Extension to Leg Lift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "staggered-deadlift",
+    "name": "Staggered Deadlift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "staggered-deadlift",
+    "name": "Staggered Deadlift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "swing-to-squat",
+    "name": "Swing to Squat",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank",
+    "name": "Plank",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-2-main",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 300,
+    "dayId": "april-2026-week-1-2-day-2",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on hips, glutes, and trunk rotation."
+    ]
+  }
+]

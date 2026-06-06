@@ -1,0 +1,833 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "may-2026-week-3-4-day-3",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, thoracic spine, ankles, and calves for skipping."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Snatches",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "may-2026-week-3-4-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Smooth lockout overhead and avoid over-gripping the bell.",
+      "Stay at a comfortable sustainable pace and avoid going too hard in the first few rounds."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "may-2026-week-3-4-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use skipping as active recovery.",
+      "Stay at a comfortable sustainable pace and avoid going too hard in the first few rounds."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Snatches",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "may-2026-week-3-4-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Smooth lockout overhead and avoid over-gripping the bell.",
+      "Stay at a comfortable sustainable pace and avoid going too hard in the first few rounds."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "may-2026-week-3-4-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use skipping as active recovery.",
+      "Stay at a comfortable sustainable pace and avoid going too hard in the first few rounds."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Snatches",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "may-2026-week-3-4-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Smooth lockout overhead and avoid over-gripping the bell.",
+      "Stay at a comfortable sustainable pace and avoid going too hard in the first few rounds."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "may-2026-week-3-4-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use skipping as active recovery.",
+      "Stay at a comfortable sustainable pace and avoid going too hard in the first few rounds."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Snatches",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "may-2026-week-3-4-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Smooth lockout overhead and avoid over-gripping the bell.",
+      "Stay at a comfortable sustainable pace and avoid going too hard in the first few rounds."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "may-2026-week-3-4-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use skipping as active recovery.",
+      "Stay at a comfortable sustainable pace and avoid going too hard in the first few rounds."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Snatches",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "may-2026-week-3-4-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Smooth lockout overhead and avoid over-gripping the bell.",
+      "Stay at a comfortable sustainable pace and avoid going too hard in the first few rounds."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "may-2026-week-3-4-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use skipping as active recovery.",
+      "Stay at a comfortable sustainable pace and avoid going too hard in the first few rounds."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 75,
+    "blockId": "may-2026-week-3-4-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3"
+  },
+  {
+    "type": "emomMinute",
+    "label": "Presses",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "may-2026-week-3-4-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press or Strict Press",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": "Strict press is the written variation option."
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press or Strict Press",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": "Strict press is the written variation option."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Strong overhead lockout and steady rhythm.",
+      "Brace the core throughout and stay tall at lockout."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "may-2026-week-3-4-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Maintain a steady rhythm and use the minute as recovery.",
+      "Brace the core throughout and stay tall at lockout."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Presses",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "may-2026-week-3-4-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press or Strict Press",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": "Strict press is the written variation option."
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press or Strict Press",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": "Strict press is the written variation option."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Strong overhead lockout and steady rhythm.",
+      "Brace the core throughout and stay tall at lockout."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "may-2026-week-3-4-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Maintain a steady rhythm and use the minute as recovery.",
+      "Brace the core throughout and stay tall at lockout."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Presses",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "may-2026-week-3-4-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press or Strict Press",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": "Strict press is the written variation option."
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press or Strict Press",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": "Strict press is the written variation option."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Strong overhead lockout and steady rhythm.",
+      "Brace the core throughout and stay tall at lockout."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "may-2026-week-3-4-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Maintain a steady rhythm and use the minute as recovery.",
+      "Brace the core throughout and stay tall at lockout."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Presses",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "may-2026-week-3-4-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press or Strict Press",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": "Strict press is the written variation option."
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press or Strict Press",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": "Strict press is the written variation option."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Strong overhead lockout and steady rhythm.",
+      "Brace the core throughout and stay tall at lockout."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "may-2026-week-3-4-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Maintain a steady rhythm and use the minute as recovery.",
+      "Brace the core throughout and stay tall at lockout."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Presses",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "may-2026-week-3-4-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press or Strict Press",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": "Strict press is the written variation option."
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press or Strict Press",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": "Strict press is the written variation option."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Strong overhead lockout and steady rhythm.",
+      "Brace the core throughout and stay tall at lockout."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "may-2026-week-3-4-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Maintain a steady rhythm and use the minute as recovery.",
+      "Brace the core throughout and stay tall at lockout."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 75,
+    "blockId": "may-2026-week-3-4-day-3-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3"
+  },
+  {
+    "type": "emomMinute",
+    "label": "Cleans",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "may-2026-week-3-4-day-3-part-3",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Stay smooth into the rack and avoid banging the forearm.",
+      "Stay relaxed between reps and keep the bell close to the body."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "may-2026-week-3-4-day-3-part-3",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the feet light and the breathing controlled.",
+      "Stay relaxed between reps and keep the bell close to the body."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Cleans",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "may-2026-week-3-4-day-3-part-3",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Stay smooth into the rack and avoid banging the forearm.",
+      "Stay relaxed between reps and keep the bell close to the body."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "may-2026-week-3-4-day-3-part-3",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the feet light and the breathing controlled.",
+      "Stay relaxed between reps and keep the bell close to the body."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Cleans",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "may-2026-week-3-4-day-3-part-3",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Stay smooth into the rack and avoid banging the forearm.",
+      "Stay relaxed between reps and keep the bell close to the body."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "may-2026-week-3-4-day-3-part-3",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the feet light and the breathing controlled.",
+      "Stay relaxed between reps and keep the bell close to the body."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Cleans",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "may-2026-week-3-4-day-3-part-3",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Stay smooth into the rack and avoid banging the forearm.",
+      "Stay relaxed between reps and keep the bell close to the body."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "may-2026-week-3-4-day-3-part-3",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the feet light and the breathing controlled.",
+      "Stay relaxed between reps and keep the bell close to the body."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Cleans",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "may-2026-week-3-4-day-3-part-3",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Stay smooth into the rack and avoid banging the forearm.",
+      "Stay relaxed between reps and keep the bell close to the body."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "may-2026-week-3-4-day-3-part-3",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-3",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the feet light and the breathing controlled.",
+      "Stay relaxed between reps and keep the bell close to the body."
+    ]
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "may-2026-week-3-4-day-3",
+    "notes": [
+      "Full body stretch.",
+      "Focus on calves, hip flexors, hamstrings, shoulders, and upper back."
+    ]
+  }
+]

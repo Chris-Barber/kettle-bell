@@ -1,0 +1,371 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 300,
+    "dayId": "build-burn-week-1-2-day-4",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, thoracic spine, and core activation."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "thruster-double-hand",
+    "name": "Double-Hand Thruster",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "leg-extension-to-hip-lift",
+    "name": "Leg Extension to Hip Lift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "thruster-double-hand",
+    "name": "Double-Hand Thruster",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "leg-extension-to-hip-lift",
+    "name": "Leg Extension to Hip Lift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "build-burn-week-1-2-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-deadlift",
+    "name": "Double Kettlebell Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-kb-pull-through",
+    "name": "Push-Up to Kettlebell Pull Through",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "deep-squat-to-bicep-curl",
+    "name": "Deep Squat to Curl",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-deadlift",
+    "name": "Double Kettlebell Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-kb-pull-through",
+    "name": "Push-Up to Kettlebell Pull Through",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "deep-squat-to-bicep-curl",
+    "name": "Deep Squat to Curl",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "build-burn-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-squat",
+    "name": "Double-Hand Clean to Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-halo",
+    "name": "Halo",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-bug-to-pullover",
+    "name": "Dead Bug to Pullover",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-squat",
+    "name": "Double-Hand Clean to Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-halo",
+    "name": "Halo",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-bug-to-pullover",
+    "name": "Dead Bug to Pullover",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "build-burn-week-1-2-day-4",
+    "notes": [
+      "Daily stretch and mobility.",
+      "Emphasise hip flexors, glutes, abs, shoulders, and thoracic rotation."
+    ]
+  }
+]

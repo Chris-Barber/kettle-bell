@@ -1,0 +1,510 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 300,
+    "dayId": "april-2026-week-1-2-day-4",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, calves, and coordination for skipping."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "swing-to-squat",
+    "name": "Swing to Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "horn-row",
+    "name": "Horn Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank",
+    "name": "Plank",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "swing-to-squat",
+    "name": "Swing to Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "horn-row",
+    "name": "Horn Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank",
+    "name": "Plank",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "swing-to-squat",
+    "name": "Swing to Squat",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 75,
+    "blockId": "april-2026-week-1-2-day-4-part-1",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "burpee",
+    "name": "Burpee",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-row",
+    "name": "Alternating Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-kb-pull-through",
+    "name": "Push-Up to Pull Through",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "burpee",
+    "name": "Burpee",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-row",
+    "name": "Alternating Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-kb-pull-through",
+    "name": "Push-Up to Pull Through",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "burpee",
+    "name": "Burpee",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-row",
+    "name": "Alternating Row",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-1-2-day-4-part-2",
+    "blockType": "continuousBlock",
+    "dayId": "april-2026-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 300,
+    "dayId": "april-2026-week-1-2-day-4",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on calves, hip flexors, shoulders, and spine."
+    ]
+  }
+]

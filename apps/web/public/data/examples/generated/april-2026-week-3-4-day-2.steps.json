@@ -1,0 +1,806 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 300,
+    "dayId": "april-2026-week-3-4-day-2",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, thoracic spine, and core activation."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-snatch",
+    "name": "Snatch",
+    "durationSeconds": 20,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "right",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-snatch",
+    "name": "Snatch",
+    "durationSeconds": 20,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "left",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-squat",
+    "name": "Rack Squat",
+    "durationSeconds": 20,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-squat",
+    "name": "Rack Squat",
+    "durationSeconds": 20,
+    "round": 4,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 4
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-snatch",
+    "name": "Snatch",
+    "durationSeconds": 20,
+    "round": 5,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "right",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 5
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-snatch",
+    "name": "Snatch",
+    "durationSeconds": 20,
+    "round": 6,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "left",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 6
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-squat",
+    "name": "Rack Squat",
+    "durationSeconds": 20,
+    "round": 7,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 7
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-squat",
+    "name": "Rack Squat",
+    "durationSeconds": 20,
+    "round": 8,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "april-2026-week-3-4-day-2-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 20,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 20,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "thruster-double-hand",
+    "name": "Thruster",
+    "durationSeconds": 20,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "thruster-double-hand",
+    "name": "Thruster",
+    "durationSeconds": 20,
+    "round": 4,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 4
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 20,
+    "round": 5,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 5
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 20,
+    "round": 6,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 6
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "thruster-double-hand",
+    "name": "Thruster",
+    "durationSeconds": 20,
+    "round": 7,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 7
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "thruster-double-hand",
+    "name": "Thruster",
+    "durationSeconds": 20,
+    "round": 8,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "april-2026-week-3-4-day-2-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "offset-push-up",
+    "name": "Offset Push-Up",
+    "durationSeconds": 20,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "right",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "offset-push-up",
+    "name": "Offset Push-Up",
+    "durationSeconds": 20,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "left",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-clean",
+    "name": "Clean",
+    "durationSeconds": 20,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "right",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-clean",
+    "name": "Clean",
+    "durationSeconds": 20,
+    "round": 4,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "left",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 4
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "offset-push-up",
+    "name": "Offset Push-Up",
+    "durationSeconds": 20,
+    "round": 5,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "right",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 5
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "offset-push-up",
+    "name": "Offset Push-Up",
+    "durationSeconds": 20,
+    "round": 6,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "left",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 6
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-clean",
+    "name": "Clean",
+    "durationSeconds": 20,
+    "round": 7,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "right",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 7
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-clean",
+    "name": "Clean",
+    "durationSeconds": 20,
+    "round": 8,
+    "blockId": "april-2026-week-3-4-day-2-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "left",
+    "notes": []
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-halo",
+    "name": "Halo",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "leg-extension-to-hip-lift",
+    "name": "Leg Extension",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Offset Farmer Walk",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Offset Farmer Walk",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 60,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-halo",
+    "name": "Halo",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "leg-extension-to-hip-lift",
+    "name": "Leg Extension",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Offset Farmer Walk",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Offset Farmer Walk",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 60,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-halo",
+    "name": "Halo",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "leg-extension-to-hip-lift",
+    "name": "Leg Extension",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Offset Farmer Walk",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Offset Farmer Walk",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-2-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-2",
+    "side": "left"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 300,
+    "dayId": "april-2026-week-3-4-day-2",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on hips, shoulders, glutes, and core."
+    ]
+  }
+]

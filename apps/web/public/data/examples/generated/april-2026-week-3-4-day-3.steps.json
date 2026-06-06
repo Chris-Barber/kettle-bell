@@ -1,0 +1,806 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 300,
+    "dayId": "april-2026-week-3-4-day-3",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, back, and core activation."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-squat",
+    "name": "Dead Clean to Squat",
+    "durationSeconds": 20,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "ballistic-row",
+    "name": "Ballistic Row",
+    "durationSeconds": 20,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-squat",
+    "name": "Dead Clean to Squat",
+    "durationSeconds": 20,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "ballistic-row",
+    "name": "Ballistic Row",
+    "durationSeconds": 20,
+    "round": 4,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 4
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-squat",
+    "name": "Dead Clean to Squat",
+    "durationSeconds": 20,
+    "round": 5,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 5
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "ballistic-row",
+    "name": "Ballistic Row",
+    "durationSeconds": 20,
+    "round": 6,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 6
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-squat",
+    "name": "Dead Clean to Squat",
+    "durationSeconds": 20,
+    "round": 7,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 7
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "ballistic-row",
+    "name": "Ballistic Row",
+    "durationSeconds": 20,
+    "round": 8,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "bilateral",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "april-2026-week-3-4-day-3-tabata-1",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 20,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "alternating",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "t-push-up",
+    "name": "T Push-Up",
+    "durationSeconds": 20,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "alternating",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 20,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "alternating",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "t-push-up",
+    "name": "T Push-Up",
+    "durationSeconds": 20,
+    "round": 4,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "alternating",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 4
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 20,
+    "round": 5,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "alternating",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 5
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "t-push-up",
+    "name": "T Push-Up",
+    "durationSeconds": 20,
+    "round": 6,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "alternating",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 6
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 20,
+    "round": 7,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "alternating",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 7
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "t-push-up",
+    "name": "T Push-Up",
+    "durationSeconds": 20,
+    "round": 8,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "alternating",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "april-2026-week-3-4-day-3-tabata-2",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean to Push Press",
+    "durationSeconds": 20,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "right",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean to Push Press",
+    "durationSeconds": 20,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "left",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean to Push Press",
+    "durationSeconds": 20,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "right",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean to Push Press",
+    "durationSeconds": 20,
+    "round": 4,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "left",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 4
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean to Push Press",
+    "durationSeconds": 20,
+    "round": 5,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "right",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 5
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean to Push Press",
+    "durationSeconds": 20,
+    "round": 6,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "left",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 6
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean to Push Press",
+    "durationSeconds": 20,
+    "round": 7,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "right",
+    "notes": []
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 10,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 7
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean to Push Press",
+    "durationSeconds": 20,
+    "round": 8,
+    "blockId": "april-2026-week-3-4-day-3-tabata-3",
+    "blockType": "tabata",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "left",
+    "notes": []
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-row",
+    "name": "Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-row",
+    "name": "Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Floor Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Floor Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-romanian-deadlift",
+    "name": "Romanian Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 60,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-row",
+    "name": "Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-row",
+    "name": "Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Floor Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Floor Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-romanian-deadlift",
+    "name": "Romanian Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 60,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-row",
+    "name": "Row",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-row",
+    "name": "Row",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Floor Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Floor Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-romanian-deadlift",
+    "name": "Romanian Deadlift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "april-2026-week-3-4-day-3-strength",
+    "blockType": "circuit",
+    "dayId": "april-2026-week-3-4-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 300,
+    "dayId": "april-2026-week-3-4-day-3",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on hamstrings, glutes, shoulders, and chest."
+    ]
+  }
+]

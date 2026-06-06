@@ -1,0 +1,367 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "may-2026-week-3-4-day-1",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on shoulders, hips, and thoracic spine."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-press",
+    "name": "Strict or Push Press",
+    "durationSeconds": 54,
+    "round": 1,
+    "blockId": "may-2026-week-3-4-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "swing-to-high-pull",
+    "name": "Swing to High Pull",
+    "durationSeconds": 54,
+    "round": 1,
+    "blockId": "may-2026-week-3-4-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 75,
+    "blockId": "may-2026-week-3-4-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-press",
+    "name": "Strict or Push Press",
+    "durationSeconds": 54,
+    "round": 2,
+    "blockId": "may-2026-week-3-4-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "swing-to-high-pull",
+    "name": "Swing to High Pull",
+    "durationSeconds": 54,
+    "round": 2,
+    "blockId": "may-2026-week-3-4-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 75,
+    "blockId": "may-2026-week-3-4-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-press",
+    "name": "Strict or Push Press",
+    "durationSeconds": 54,
+    "round": 3,
+    "blockId": "may-2026-week-3-4-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "swing-to-high-pull",
+    "name": "Swing to High Pull",
+    "durationSeconds": 54,
+    "round": 3,
+    "blockId": "may-2026-week-3-4-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 75,
+    "blockId": "may-2026-week-3-4-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-press",
+    "name": "Strict or Push Press",
+    "durationSeconds": 54,
+    "round": 4,
+    "blockId": "may-2026-week-3-4-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "swing-to-high-pull",
+    "name": "Swing to High Pull",
+    "durationSeconds": 54,
+    "round": 4,
+    "blockId": "may-2026-week-3-4-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-staggered-deadlift",
+    "name": "Staggered Deadlift to Row",
+    "durationSeconds": 54,
+    "round": 1,
+    "blockId": "may-2026-week-3-4-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-climber",
+    "name": "Push-Up and Mountain Climber",
+    "durationSeconds": 54,
+    "round": 1,
+    "blockId": "may-2026-week-3-4-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 75,
+    "blockId": "may-2026-week-3-4-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-staggered-deadlift",
+    "name": "Staggered Deadlift to Row",
+    "durationSeconds": 54,
+    "round": 2,
+    "blockId": "may-2026-week-3-4-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-climber",
+    "name": "Push-Up and Mountain Climber",
+    "durationSeconds": 54,
+    "round": 2,
+    "blockId": "may-2026-week-3-4-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 75,
+    "blockId": "may-2026-week-3-4-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-staggered-deadlift",
+    "name": "Staggered Deadlift to Row",
+    "durationSeconds": 54,
+    "round": 3,
+    "blockId": "may-2026-week-3-4-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-climber",
+    "name": "Push-Up and Mountain Climber",
+    "durationSeconds": 54,
+    "round": 3,
+    "blockId": "may-2026-week-3-4-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 75,
+    "blockId": "may-2026-week-3-4-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-staggered-deadlift",
+    "name": "Staggered Deadlift to Row",
+    "durationSeconds": 54,
+    "round": 4,
+    "blockId": "may-2026-week-3-4-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-climber",
+    "name": "Push-Up and Mountain Climber",
+    "durationSeconds": 54,
+    "round": 4,
+    "blockId": "may-2026-week-3-4-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kneeling-thruster",
+    "name": "Kneeling Thruster",
+    "durationSeconds": 54,
+    "round": 1,
+    "blockId": "may-2026-week-3-4-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 54,
+    "round": 1,
+    "blockId": "may-2026-week-3-4-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 75,
+    "blockId": "may-2026-week-3-4-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kneeling-thruster",
+    "name": "Kneeling Thruster",
+    "durationSeconds": 54,
+    "round": 2,
+    "blockId": "may-2026-week-3-4-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 54,
+    "round": 2,
+    "blockId": "may-2026-week-3-4-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 75,
+    "blockId": "may-2026-week-3-4-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kneeling-thruster",
+    "name": "Kneeling Thruster",
+    "durationSeconds": 54,
+    "round": 3,
+    "blockId": "may-2026-week-3-4-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 54,
+    "round": 3,
+    "blockId": "may-2026-week-3-4-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 75,
+    "blockId": "may-2026-week-3-4-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kneeling-thruster",
+    "name": "Kneeling Thruster",
+    "durationSeconds": 54,
+    "round": 4,
+    "blockId": "may-2026-week-3-4-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 54,
+    "round": 4,
+    "blockId": "may-2026-week-3-4-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-3-4-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "may-2026-week-3-4-day-1",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on shoulders, chest, hips, and core."
+    ]
+  }
+]

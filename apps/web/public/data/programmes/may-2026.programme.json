@@ -1,0 +1,901 @@
+{
+  "programmeId": "kettlebell-year-programme",
+  "programmeName": "Kettlebell Year Programme",
+  "programmeType": "Kettlebell and bodyweight training",
+  "equipment": [
+    "Kettlebell",
+    "Bodyweight",
+    "Jump Rope"
+  ],
+  "phases": [
+    {
+      "phaseId": "may-2026",
+      "phaseName": "May 2026",
+      "notes": "May shifts further into density EMOMs, structured 30/30 alternating work, and rep-based strength supersets without adding new block categories.",
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "label": "Weeks 1-2",
+          "days": [
+            {
+              "dayId": "may-2026-week-1-2-day-1",
+              "dayName": "May 2026 Week 1-2 Day 1",
+              "estimatedMinutes": 56,
+              "intensity": "70-80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "May 2026 Week 1-2 Day 1 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=E4mmw8at_wc"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-6 min", "durationMinutes": 5.5 },
+                { "label": "Part 1 (EMOM)", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Rest", "durationText": "1 min", "durationMinutes": 1 },
+                { "label": "Part 2 (EMOM)", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Rest", "durationText": "1 min", "durationMinutes": 1 },
+                { "label": "Part 3 (AMRAP)", "durationText": "~12 min", "durationMinutes": 12 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~56 min", "durationMinutes": 56 }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on hips, glutes, shoulders, and spine."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "may-2026-week-1-2-day-1-part-1",
+                  "name": "Swing EMOM",
+                  "type": "emom",
+                  "durationSeconds": 300,
+                  "restAfterBlockSeconds": 60,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "all",
+                      "label": "Swings",
+                      "notes": "Complete reps at the start of the minute and rest for the remainder.",
+                      "exercises": [
+                        { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "repetitions": "20 total", "side": "bilateral" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Choose a weight that allows consistent output.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-1-2-day-1-part-2",
+                  "name": "Turkish Get-Up EMOM",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "restAfterBlockSeconds": 60,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Right Turkish Get-Up",
+                      "notes": "Move slowly and deliberately.",
+                      "exercises": [
+                        { "exerciseId": "turkish-get-up", "name": "Turkish Get-Up", "order": 1, "repetitions": "1 total", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Left Turkish Get-Up",
+                      "notes": "Prioritise control and stability over speed.",
+                      "exercises": [
+                        { "exerciseId": "turkish-get-up", "name": "Turkish Get-Up", "order": 1, "repetitions": "1 total", "side": "left" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Control matters more than speed on every transition.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-1-2-day-1-part-3",
+                  "name": "AMRAP Conditioning Block",
+                  "type": "amrap",
+                  "rounds": 3,
+                  "workSeconds": 180,
+                  "restBetweenRoundsSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "dead-clean-double-hands", "name": "Double-Hand Clean", "order": 1, "repetitions": "3 total", "side": "bilateral" },
+                    { "exerciseId": "push-up", "name": "Push-Up", "order": 2, "repetitions": "6 total", "side": "bilateral" },
+                    { "exerciseId": "air-squat", "name": "Air Squat", "order": 3, "repetitions": "9 total", "side": "bilateral" }
+                  ],
+                  "notes": "Source notes say 2-3 rounds; this data models the full 3-round prescription and keeps 2 rounds as the scale-down option.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity is about 70-80 percent effort. You should feel challenged but not all-out.",
+                "Adjust by reducing reps, using a lighter kettlebell, or increasing rest between efforts.",
+                "Use 2 AMRAP rounds instead of 3 if output falls sharply."
+              ],
+              "coachingNotes": [
+                "This session blends power endurance, control, and conditioning in one balanced structure.",
+                "Swings stay explosive but relaxed while get-ups stay slow and stable.",
+                "The AMRAP should be steady and smooth rather than a sprint."
+              ]
+            },
+            {
+              "dayId": "may-2026-week-1-2-day-2",
+              "dayName": "May 2026 Week 1-2 Day 2",
+              "estimatedMinutes": 41,
+              "intensity": "70-80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "May 2026 Week 1-2 Day 2 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=H1Ty1ixGJ-Q"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-6 min", "durationMinutes": 5.5 },
+                { "label": "Part 1", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "1 min", "durationMinutes": 1 },
+                { "label": "Part 2", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "1 min", "durationMinutes": 1 },
+                { "label": "Part 3", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "1 min", "durationMinutes": 1 },
+                { "label": "Part 4", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~41 min", "durationMinutes": 41 }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on shoulders, core, and thoracic rotation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on shoulders, chest, core, and hips."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "may-2026-week-1-2-day-2-part-1",
+                  "name": "Press Power",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 30,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "clean-to-press", "name": "Clean to Press", "order": 1, "durationSeconds": 30, "side": "right" },
+                    { "exerciseId": "clean-to-press", "name": "Clean to Press", "order": 2, "durationSeconds": 30, "side": "left" }
+                  ],
+                  "notes": "Smooth transition from clean to press with a strong lockout.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-1-2-day-2-part-2",
+                  "name": "Pull and Clean",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 30,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "row-to-clean", "name": "Row to Clean", "order": 1, "durationSeconds": 30, "side": "right" },
+                    { "exerciseId": "row-to-clean", "name": "Row to Clean", "order": 2, "durationSeconds": 30, "side": "left" }
+                  ],
+                  "notes": "Keep hips stable during the row and make the clean efficient and controlled.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-1-2-day-2-part-3",
+                  "name": "Push and Core",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 30,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "push-up-to-shoulder-tap", "name": "Push-Up to Tap", "order": 1, "durationSeconds": 30, "side": "alternating" },
+                    { "exerciseId": "butterfly-sit-up", "name": "Butterfly Sit-Up", "order": 2, "durationSeconds": 30, "side": "bilateral" }
+                  ],
+                  "notes": "Minimise hip movement on the taps and keep sit-ups controlled.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-1-2-day-2-part-4",
+                  "name": "Hinge and Core Stability",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 30,
+                  "exercises": [
+                    { "exerciseId": "single-arm-swing", "name": "Single-Arm Swing", "order": 1, "durationSeconds": 30, "side": "right" },
+                    { "exerciseId": "plank-to-pull-through", "name": "Plank to Pull Through", "order": 2, "durationSeconds": 30, "side": "left" }
+                  ],
+                  "notes": "Source notes pair a right-side swing with a left-side pull-through in the alternating block; preserve that asymmetry as written.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity is about 70-80 percent effort with 30 seconds on and 30 seconds off.",
+                "Use a lighter or heavier kettlebell as needed and slow the tempo for control.",
+                "Reduce reps or pause longer between blocks if shoulder quality drops."
+              ],
+              "coachingNotes": [
+                "This is a clear upper-body-focused session built around press, pull, and core stability.",
+                "The 30/30 structure should feel recoverable enough to keep reps clean.",
+                "Keep swings crisp and keep the pull-through anti-rotation honest."
+              ]
+            },
+            {
+              "dayId": "may-2026-week-1-2-day-3",
+              "dayName": "May 2026 Week 1-2 Day 3",
+              "estimatedMinutes": 45,
+              "intensity": "70-80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "May 2026 Week 1-2 Day 3 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=IkS-hRE8H6o"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-8 min", "durationMinutes": 6.5 },
+                { "label": "Part 1 EMOM", "durationText": "16-20 min", "durationMinutes": 18 },
+                { "label": "Rest", "durationText": "1 min", "durationMinutes": 1 },
+                { "label": "Part 2 EMOM", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Cool Down", "durationText": "5-10 min", "durationMinutes": 7.5 },
+                { "label": "Total", "durationText": "~35-50 min (scale-dependent)", "durationMinutes": 45 }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, core, and coordination."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 8,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on hips, shoulders, calves, and spine."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "may-2026-week-1-2-day-3-part-1",
+                  "name": "Strength EMOM Complex",
+                  "type": "emom",
+                  "durationSeconds": 1200,
+                  "restAfterBlockSeconds": 60,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Right Side Complex",
+                      "notes": "Complete all reps within the minute, then rest.",
+                      "exercises": [
+                        { "exerciseId": "single-arm-clean", "name": "Clean", "order": 1, "repetitions": "3-4 total", "side": "right" },
+                        { "exerciseId": "push-press", "name": "Push Press", "order": 2, "repetitions": "3-4 total", "side": "right" },
+                        { "exerciseId": "single-arm-row", "name": "Row", "order": 3, "repetitions": "3-4 total", "side": "right" },
+                        { "exerciseId": "push-up", "name": "Push-Up", "order": 4, "repetitions": "3-4 total", "side": "bilateral" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Left Side Complex",
+                      "notes": "Focus on smooth transitions rather than speed.",
+                      "exercises": [
+                        { "exerciseId": "single-arm-clean", "name": "Clean", "order": 1, "repetitions": "3-4 total", "side": "left" },
+                        { "exerciseId": "push-press", "name": "Push Press", "order": 2, "repetitions": "3-4 total", "side": "left" },
+                        { "exerciseId": "single-arm-row", "name": "Row", "order": 3, "repetitions": "3-4 total", "side": "left" },
+                        { "exerciseId": "push-up", "name": "Push-Up", "order": 4, "repetitions": "3-4 total", "side": "bilateral" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Source notes allow a 16-20 minute range; data models the full 20-minute prescription and keeps shorter duration as the scale.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-1-2-day-3-part-2",
+                  "name": "Conditioning EMOM",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Burpees",
+                      "notes": "Burpees stay steady and repeatable.",
+                      "exercises": [
+                        { "exerciseId": "burpee", "name": "Burpee", "order": 1, "repetitions": "8-10 total", "side": "bilateral" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Skipping",
+                      "notes": "Skipping is a breathing reset rather than a sprint.",
+                      "exercises": [
+                        { "exerciseId": "skipping", "name": "Skipping", "order": 1, "durationSeconds": 50, "side": "bilateral", "notes": "Source range is 40-60 seconds." }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "This day is about consistency, not max effort.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity is about 70-80 percent effort across a long density session.",
+                "Reduce reps, shorten the first EMOM, use a lighter bell, or extend rest as needed.",
+                "This day should be scaled intelligently rather than forced at full volume."
+              ],
+              "coachingNotes": [
+                "Part 1 builds strength endurance under fatigue while Part 2 finishes with conditioning.",
+                "Expect grip and shoulder fatigue to accumulate before the heart rate peaks in Part 2.",
+                "Keep every transition efficient and avoid rushing to beat the minute."
+              ]
+            },
+            {
+              "dayId": "may-2026-week-1-2-day-4",
+              "dayName": "May 2026 Week 1-2 Day 4",
+              "estimatedMinutes": 35,
+              "intensity": "70-80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "May 2026 Week 1-2 Day 4 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=6A2Q_RLwuc8"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-6 min", "durationMinutes": 5.5 },
+                { "label": "Part 1", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "1 min", "durationMinutes": 1 },
+                { "label": "Part 2", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "1 min", "durationMinutes": 1 },
+                { "label": "Part 3", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "1 min", "durationMinutes": 1 },
+                { "label": "Part 4", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~35 min", "durationMinutes": 35 }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, quads, glutes, shoulders, and core."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on hips, quads, glutes, arms, and shoulders."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "may-2026-week-1-2-day-4-part-1",
+                  "name": "Squat and Cardio",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 30,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "goblet-squat", "name": "Goblet Squat", "order": 1, "durationSeconds": 30, "side": "bilateral" },
+                    { "exerciseId": "mountain-climber", "name": "Mountain Climber", "order": 2, "durationSeconds": 30, "side": "alternating" }
+                  ],
+                  "notes": "Squats stay upright and climbers stay steady with the core tight.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-1-2-day-4-part-2",
+                  "name": "Unilateral Leg Strength",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 30,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "back-lunge", "name": "Back Lunge", "order": 1, "durationSeconds": 30, "side": "right" },
+                    { "exerciseId": "back-lunge", "name": "Back Lunge", "order": 2, "durationSeconds": 30, "side": "left" }
+                  ],
+                  "notes": "Keep the chest tall and step back under control.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-1-2-day-4-part-3",
+                  "name": "Power and Conditioning",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 30,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "single-arm-swing", "name": "Hand-to-Hand Swing", "order": 1, "durationSeconds": 30, "side": "alternating", "notes": "Use the hand-to-hand swing variation carried on the single-arm swing entry." },
+                    { "exerciseId": "burpee", "name": "Burpee", "order": 2, "durationSeconds": 30, "side": "bilateral" }
+                  ],
+                  "notes": "Swings stay explosive and burpees stay steady instead of all-out.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-1-2-day-4-part-4",
+                  "name": "Arms Finisher",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 30,
+                  "exercises": [
+                    { "exerciseId": "bicep-curl", "name": "Bicep Curl", "order": 1, "durationSeconds": 30, "side": "bilateral", "notes": "Squat curl is the written alternative." },
+                    { "exerciseId": "skull-crusher", "name": "Skull Crusher", "order": 2, "durationSeconds": 30, "side": "bilateral" }
+                  ],
+                  "notes": "Controlled tempo and full range of motion finish the session.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity is about 70-80 percent effort with 30 seconds on and 30 seconds off.",
+                "Use a medium to heavy kettlebell where appropriate, and adjust by reducing reps, using lighter weight, or increasing rest.",
+                "Slow the arm work down rather than cheating the range late in the session."
+              ],
+              "coachingNotes": [
+                "This is a lower-body dominant day with conditioning in the middle and isolation work at the end.",
+                "Expect quad and glute fatigue first, heart rate rise in the swing and burpee block, and arm fatigue at the finish.",
+                "Every movement should stay stable and controlled even as fatigue rises."
+              ]
+            }
+          ]
+        },
+        {
+          "weekNumber": 3,
+          "label": "Weeks 3-4",
+          "days": [
+            {
+              "dayId": "may-2026-week-3-4-day-1",
+              "dayName": "May 2026 Week 3-4 Day 1",
+              "estimatedMinutes": 47,
+              "intensity": "75-80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "May 2026 Week 3-4 Day 1 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=CSeK-ZwMdtw"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-6 min", "durationMinutes": 5.5 },
+                { "label": "Part 1", "durationText": "~10-12 min", "durationMinutes": 11 },
+                { "label": "Part 2", "durationText": "~10-12 min", "durationMinutes": 11 },
+                { "label": "Part 3", "durationText": "~10-12 min", "durationMinutes": 11 },
+                { "label": "Rest", "durationText": "~4-6 min", "durationMinutes": 5 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~47 min", "durationMinutes": 47 }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on shoulders, hips, and thoracic spine."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on shoulders, chest, hips, and core."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "may-2026-week-3-4-day-1-part-1",
+                  "name": "Press and Power Pull",
+                  "type": "superset",
+                  "rounds": 4,
+                  "restBetweenRoundsSeconds": 75,
+                  "exercises": [
+                    { "exerciseId": "push-press", "name": "Strict or Push Press", "order": 1, "repetitions": "8 + 8 reps", "side": "alternating", "notes": "Strict press is the written variation." },
+                    { "exerciseId": "swing-to-high-pull", "name": "Swing to High Pull", "order": 2, "repetitions": "10 + 10 reps", "side": "alternating" }
+                  ],
+                  "notes": "Presses stay controlled and high pulls are driven by the hips rather than the arms.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-3-4-day-1-part-2",
+                  "name": "Pull and Push Conditioning",
+                  "type": "superset",
+                  "rounds": 4,
+                  "restBetweenRoundsSeconds": 75,
+                  "exercises": [
+                    { "exerciseId": "row-staggered-deadlift", "name": "Staggered Deadlift to Row", "order": 1, "repetitions": "8 + 8 reps", "side": "alternating", "notes": "Existing catalogue names the combo as Row + Staggered Deadlift." },
+                    { "exerciseId": "push-up-to-climber", "name": "Push-Up and Mountain Climber", "order": 2, "repetitions": "12 reps", "side": "alternating" }
+                  ],
+                  "notes": "Keep the hinge clean and the push-up plus climber rhythm steady.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-3-4-day-1-part-3",
+                  "name": "Press and Core Stability",
+                  "type": "superset",
+                  "rounds": 4,
+                  "restBetweenRoundsSeconds": 75,
+                  "exercises": [
+                    { "exerciseId": "kneeling-thruster", "name": "Kneeling Thruster", "order": 1, "repetitions": "8 + 8 reps", "side": "alternating" },
+                    { "exerciseId": "kettlebell-pullover", "name": "Kettlebell Pullover", "order": 2, "repetitions": "12 reps", "side": "bilateral" }
+                  ],
+                  "notes": "Thrusters stay smooth and pullovers stay slow through full range.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity is about 75-80 percent effort with quality reps over speed.",
+                "Reduce reps, use a lighter kettlebell, or increase rest between rounds if needed.",
+                "Scale down from 4 rounds to 3 if the quality drops."
+              ],
+              "coachingNotes": [
+                "This is a strength-focused upper-bias session with hinge and core support.",
+                "Expect shoulder fatigue from presses and thrusters and grip fatigue from rows and high pulls.",
+                "Keep every rep organized and avoid rushing the transitions."
+              ]
+            },
+            {
+              "dayId": "may-2026-week-3-4-day-2",
+              "dayName": "May 2026 Week 3-4 Day 2",
+              "estimatedMinutes": 59,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "May 2026 Week 3-4 Day 2 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=myW4QueTt5Q"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-6 min", "durationMinutes": 5.5 },
+                { "label": "Part 1 EMOM", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Rest", "durationText": "1 min", "durationMinutes": 1 },
+                { "label": "Part 2 EMOM", "durationText": "15 min", "durationMinutes": 15 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1.5 },
+                { "label": "Part 3 Core", "durationText": "~10-12 min", "durationMinutes": 11 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~59 min", "durationMinutes": 59 }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, glutes, shoulders, and coordination."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on hips, hip flexors, core, and shoulders."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "may-2026-week-3-4-day-2-part-1",
+                  "name": "Swing EMOM",
+                  "type": "emom",
+                  "durationSeconds": 300,
+                  "restAfterBlockSeconds": 60,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "all",
+                      "label": "Swings",
+                      "notes": "Hand-to-hand swing is the written variation option.",
+                      "exercises": [
+                        { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "repetitions": "20 total", "side": "bilateral" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Complete reps early in the minute and rest for the remainder.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-3-4-day-2-part-2",
+                  "name": "3-Minute Cycling EMOM",
+                  "type": "emom",
+                  "durationSeconds": 900,
+                  "restAfterBlockSeconds": 75,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "custom",
+                      "minuteNumbers": [1, 4, 7, 10, 13],
+                      "label": "Minute 1 - Right Side",
+                      "notes": "Move smoothly through the lunge, clean to squat, and thruster sequence.",
+                      "exercises": [
+                        { "exerciseId": "back-lunge", "name": "Back Lunge", "order": 1, "repetitions": "3 total", "side": "right" },
+                        { "exerciseId": "clean-to-squat", "name": "Dead Clean to Squat", "order": 2, "repetitions": "3 total", "side": "right" },
+                        { "exerciseId": "single-arm-thruster", "name": "Thruster", "order": 3, "repetitions": "3 total", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "custom",
+                      "minuteNumbers": [2, 5, 8, 11, 14],
+                      "label": "Minute 2 - Left Side",
+                      "notes": "Reduce reps if transitions start to get rushed.",
+                      "exercises": [
+                        { "exerciseId": "back-lunge", "name": "Back Lunge", "order": 1, "repetitions": "3 total", "side": "left" },
+                        { "exerciseId": "clean-to-squat", "name": "Dead Clean to Squat", "order": 2, "repetitions": "3 total", "side": "left" },
+                        { "exerciseId": "single-arm-thruster", "name": "Thruster", "order": 3, "repetitions": "3 total", "side": "left" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "custom",
+                      "minuteNumbers": [3, 6, 9, 12, 15],
+                      "label": "Minute 3 - Conditioning",
+                      "notes": "Use skipping as a breathing reset.",
+                      "exercises": [
+                        { "exerciseId": "skipping", "name": "Skipping", "order": 1, "durationSeconds": 50, "side": "bilateral", "notes": "Source range is 40-60 seconds." }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "The 15-minute block repeats a 3-minute cycle five times.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-3-4-day-2-part-3",
+                  "name": "Core for Time",
+                  "type": "forTime",
+                  "rounds": 3,
+                  "durationSeconds": 660,
+                  "exercises": [
+                    { "exerciseId": "bike-crunch-controlled", "name": "Bike Crunch", "order": 1, "repetitions": "30 total", "side": "alternating" },
+                    { "exerciseId": "scissor-crunch", "name": "Scissor Crunch", "order": 2, "repetitions": "20 total", "side": "alternating" },
+                    { "exerciseId": "butterfly-sit-up", "name": "Butterfly Sit-Up", "order": 3, "repetitions": "10 total", "side": "bilateral" }
+                  ],
+                  "notes": "Move with control rather than speed and maintain trunk tension throughout.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity is about 80 percent effort.",
+                "Adjust by reducing reps, shortening the skipping interval, using a lighter bell, or taking more rest between blocks.",
+                "The core block should stay controlled rather than frantic."
+              ],
+              "coachingNotes": [
+                "This is a lower-body dominant conditioning day with a high-rep core finish.",
+                "The cycling EMOM should feel smooth and repeatable rather than rushed.",
+                "Use the skipping minutes to recover enough to keep technique sharp on the next side."
+              ]
+            },
+            {
+              "dayId": "may-2026-week-3-4-day-3",
+              "dayName": "May 2026 Week 3-4 Day 3",
+              "estimatedMinutes": 58,
+              "intensity": "75-80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "May 2026 Week 3-4 Day 3 Coach Video",
+                  "url": "https://youtu.be/HLpw152oIr8?si=oqTXtLMhy0SnEKUy"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-6 min", "durationMinutes": 5.5 },
+                { "label": "Snatch EMOM", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Rest", "durationText": "1-2 min", "durationMinutes": 1.5 },
+                { "label": "Press EMOM", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Rest", "durationText": "1-2 min", "durationMinutes": 1.5 },
+                { "label": "Clean EMOM", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~58 min", "durationMinutes": 58 }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, ankles, and calves for skipping."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Full body stretch.",
+                  "Focus on calves, hip flexors, hamstrings, shoulders, and upper back."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "may-2026-week-3-4-day-3-part-1",
+                  "name": "Snatch EMOM",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "restAfterBlockSeconds": 75,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Snatches",
+                      "notes": "Smooth lockout overhead and avoid over-gripping the bell.",
+                      "exercises": [
+                        { "exerciseId": "kettlebell-snatch", "name": "Snatch", "order": 1, "repetitions": "5 total", "side": "right" },
+                        { "exerciseId": "kettlebell-snatch", "name": "Snatch", "order": 2, "repetitions": "5 total", "side": "left" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Skipping",
+                      "notes": "Use skipping as active recovery.",
+                      "exercises": [
+                        { "exerciseId": "skipping", "name": "Skipping", "order": 1, "durationSeconds": 50, "side": "bilateral", "notes": "Source range is 40-60 seconds." }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Stay at a comfortable sustainable pace and avoid going too hard in the first few rounds.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-3-4-day-3-part-2",
+                  "name": "Press EMOM",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "restAfterBlockSeconds": 75,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Presses",
+                      "notes": "Strong overhead lockout and steady rhythm.",
+                      "exercises": [
+                        { "exerciseId": "push-press", "name": "Push Press or Strict Press", "order": 1, "repetitions": "5 total", "side": "right", "notes": "Strict press is the written variation option." },
+                        { "exerciseId": "push-press", "name": "Push Press or Strict Press", "order": 2, "repetitions": "5 total", "side": "left", "notes": "Strict press is the written variation option." }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Skipping",
+                      "notes": "Maintain a steady rhythm and use the minute as recovery.",
+                      "exercises": [
+                        { "exerciseId": "skipping", "name": "Skipping", "order": 1, "durationSeconds": 50, "side": "bilateral", "notes": "Source range is 40-60 seconds." }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Brace the core throughout and stay tall at lockout.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-3-4-day-3-part-3",
+                  "name": "Clean EMOM",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Cleans",
+                      "notes": "Stay smooth into the rack and avoid banging the forearm.",
+                      "exercises": [
+                        { "exerciseId": "single-arm-clean", "name": "Clean", "order": 1, "repetitions": "5 total", "side": "right" },
+                        { "exerciseId": "single-arm-clean", "name": "Clean", "order": 2, "repetitions": "5 total", "side": "left" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Skipping",
+                      "notes": "Keep the feet light and the breathing controlled.",
+                      "exercises": [
+                        { "exerciseId": "skipping", "name": "Skipping", "order": 1, "durationSeconds": 50, "side": "bilateral", "notes": "Source range is 40-60 seconds." }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Stay relaxed between reps and keep the bell close to the body.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity is about 75-80 percent effort with consistency across all three EMOM blocks.",
+                "Reduce reps, cut skipping to 40 seconds, use a lighter bell, or take extra rest between blocks if needed.",
+                "This should feel aerobic and sustainable rather than maximal."
+              ],
+              "coachingNotes": [
+                "This is one of the most aerobic sessions in the May phase and develops power endurance under controlled fatigue.",
+                "Block 1 trains hip drive and shoulder stamina, Block 2 trains overhead endurance, and Block 3 trains clean technique under fatigue.",
+                "Use the skipping minutes as recovery, not a sprint."
+              ]
+            },
+            {
+              "dayId": "may-2026-week-3-4-day-4",
+              "dayName": "May 2026 Week 3-4 Day 4",
+              "estimatedMinutes": 45,
+              "intensity": "75-80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "May 2026 Week 3-4 Day 4 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=jKvSBhUTe44"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-6 min", "durationMinutes": 5.5 },
+                { "label": "Part A EMOM", "durationText": "15 min", "durationMinutes": 15 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1.5 },
+                { "label": "Part B EMOM", "durationText": "15 min", "durationMinutes": 15 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~40-50 min", "durationMinutes": 45 }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on hips, chest, shoulders, and spine."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "may-2026-week-3-4-day-4-part-a",
+                  "name": "Lower Body EMOM",
+                  "type": "emom",
+                  "durationSeconds": 900,
+                  "restAfterBlockSeconds": 75,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "all",
+                      "label": "Lower Body Density",
+                      "notes": "Finish reps early and rest for the remainder of the minute.",
+                      "exercises": [
+                        { "exerciseId": "sprawl-to-deadlift", "name": "Sprawl to Deadlift", "order": 1, "repetitions": "5 total", "side": "bilateral" },
+                        { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 2, "repetitions": "5 total", "side": "bilateral" },
+                        { "exerciseId": "goblet-squat", "name": "Goblet Squat", "order": 3, "repetitions": "5 total", "side": "bilateral" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Pace yourself from the start and keep transitions smooth.",
+                  "optional": false
+                },
+                {
+                  "id": "may-2026-week-3-4-day-4-part-b",
+                  "name": "Upper Body EMOM",
+                  "type": "emom",
+                  "durationSeconds": 900,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "all",
+                      "label": "Upper Body Density",
+                      "notes": "Push-ups stay full range, rows stay stable, and presses stay controlled.",
+                      "exercises": [
+                        { "exerciseId": "chest-to-floor-push-up", "name": "Chest-to-Floor Push-Up", "order": 1, "repetitions": "5 total", "side": "bilateral" },
+                        { "exerciseId": "double-hand-bent-over-row", "name": "Double-Hand Bent Over Row", "order": 2, "repetitions": "5 total", "side": "bilateral" },
+                        { "exerciseId": "crush-chest-press", "name": "Crush Press", "order": 3, "repetitions": "5 total", "side": "bilateral", "notes": "Floor or bridge press variation is acceptable." }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "This is a simple but demanding upper-body density finish.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity is about 75-80 percent effort and should stay sustainable across all 15 rounds of each block.",
+                "Adjust by reducing reps, using a lighter kettlebell, or shortening each EMOM block to 10-12 minutes.",
+                "The goal is consistent output across the full session, not burning out early."
+              ],
+              "coachingNotes": [
+                "Part A hits lower-body density and conditioning while Part B shifts to upper-body strength endurance.",
+                "Expect leg fatigue early, grip fatigue across swings and rows, and chest and shoulder fatigue in Part B.",
+                "Every transition should stay controlled rather than rushed."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

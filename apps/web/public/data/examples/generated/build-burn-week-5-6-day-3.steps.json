@@ -1,0 +1,812 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "build-burn-week-5-6-day-3",
+    "notes": [
+      "Dynamic kettlebell warm-up and mobility.",
+      "Focus on hips, shoulders, thoracic spine, and core activation."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "build-burn-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Pacing is critical. Reduce to 2-3 reps per movement if you start rushing.",
+      "Longer complex. Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "build-burn-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Pacing is critical. Reduce to 2-3 reps per movement if you start rushing.",
+      "Longer complex. Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "build-burn-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Pacing is critical. Reduce to 2-3 reps per movement if you start rushing.",
+      "Longer complex. Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "build-burn-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Pacing is critical. Reduce to 2-3 reps per movement if you start rushing.",
+      "Longer complex. Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "build-burn-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Pacing is critical. Reduce to 2-3 reps per movement if you start rushing.",
+      "Longer complex. Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "build-burn-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Pacing is critical. Reduce to 2-3 reps per movement if you start rushing.",
+      "Longer complex. Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "build-burn-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Pacing is critical. Reduce to 2-3 reps per movement if you start rushing.",
+      "Longer complex. Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "build-burn-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Pacing is critical. Reduce to 2-3 reps per movement if you start rushing.",
+      "Longer complex. Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "build-burn-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Pacing is critical. Reduce to 2-3 reps per movement if you start rushing.",
+      "Longer complex. Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "build-burn-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Pacing is critical. Reduce to 2-3 reps per movement if you start rushing.",
+      "Longer complex. Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-3"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Chest Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Chest Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Chest Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "alternating"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "seesaw-row",
+    "name": "Seesaw Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "seesaw-row",
+    "name": "Seesaw Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "seesaw-row",
+    "name": "Seesaw Row",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-3-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-3",
+    "side": "alternating"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "build-burn-week-5-6-day-3",
+    "notes": [
+      "Daily stretch and mobility.",
+      "Focus on hips, hamstrings, chest, shoulders, and core."
+    ]
+  }
+]

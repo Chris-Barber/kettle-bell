@@ -1,0 +1,649 @@
+[
+  {
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "aliases": [
+      "KB Swing"
+    ],
+    "movementPatterns": [
+      "hinge",
+      "power"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "posterior-chain",
+      "core",
+      "shoulders"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Drive through the hips.",
+      "Stay tall at the top without leaning back."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "aliases": [],
+    "movementPatterns": [
+      "horizontal-push"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "chest",
+      "shoulders",
+      "triceps",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Keep a straight line from head to heel.",
+      "Lower and press under control."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "row-deadlift-right",
+    "name": "Row + Deadlift Right",
+    "aliases": [
+      "Row + Deadlift (Right)"
+    ],
+    "movementPatterns": [
+      "hinge",
+      "horizontal-pull"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "posterior-chain",
+      "back",
+      "grip"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Stay square through the torso.",
+      "Keep the hinge while you row."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "row-deadlift-left",
+    "name": "Row + Deadlift Left",
+    "aliases": [
+      "Row + Deadlift (Left)"
+    ],
+    "movementPatterns": [
+      "hinge",
+      "horizontal-pull"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "posterior-chain",
+      "back",
+      "grip"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Stay square through the torso.",
+      "Keep the hinge while you row."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "alternating-dead-clean-to-push-press",
+    "name": "Alternating Dead Clean to Push Press",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "vertical-push",
+      "power"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "shoulders",
+      "legs",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the clean close to the body.",
+      "Use the legs to drive the press smoothly overhead."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "aliases": [],
+    "movementPatterns": [
+      "squat"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "legs",
+      "core",
+      "upper-back"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Keep the bell close to the chest.",
+      "Sit between the hips and stay tall."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "dead-clean-double-hands",
+    "name": "Dead Clean (Double Hands)",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "clean",
+      "power"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "posterior-chain",
+      "shoulders",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the bell path tight.",
+      "Slow the technique before speeding it up."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "thruster-double-hand",
+    "name": "Thruster (Double Hand)",
+    "aliases": [],
+    "movementPatterns": [
+      "squat",
+      "vertical-push"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "legs",
+      "shoulders",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Drive out of the squat before pressing.",
+      "Keep the trunk braced through the transition."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "aliases": [],
+    "movementPatterns": [
+      "shoulder-extension",
+      "core-stability"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "lats",
+      "chest",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Move the bell with control.",
+      "Keep the ribs down as the arms travel overhead."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch (Controlled)",
+    "aliases": [
+      "Controlled Bike Crunch"
+    ],
+    "movementPatterns": [
+      "trunk-flexion",
+      "rotation"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "abs",
+      "obliques"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Stay controlled with no momentum.",
+      "Exhale as you rotate."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "goblet-back-lunge",
+    "name": "Goblet Back Lunge",
+    "aliases": [],
+    "movementPatterns": [
+      "lunge"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Keep the chest tall.",
+      "Move slowly and let the knee track over the toes."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "double-hand-shoulder-press",
+    "name": "Double-Hand Shoulder Press",
+    "aliases": [],
+    "movementPatterns": [
+      "vertical-push"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "shoulders",
+      "triceps",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Brace before pressing.",
+      "Finish with the ribs stacked under the arms."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "aliases": [],
+    "movementPatterns": [
+      "anti-rotation",
+      "horizontal-pull"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "core",
+      "shoulders",
+      "back"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the hips quiet.",
+      "Pull the bell across without swaying."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "alternating-row",
+    "name": "Alternating Row",
+    "aliases": [],
+    "movementPatterns": [
+      "horizontal-pull"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "back",
+      "grip",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Stay braced while alternating sides.",
+      "Pull the elbow toward the hip."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "alternating-dead-clean",
+    "name": "Alternating Dead Clean",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "clean",
+      "power"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "posterior-chain",
+      "shoulders",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep each clean sharp and close.",
+      "Switch sides without losing posture."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "kettlebell-romanian-deadlift",
+    "name": "Kettlebell Romanian Deadlift",
+    "aliases": [
+      "KB Romanian Deadlift"
+    ],
+    "movementPatterns": [
+      "hinge"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "hamstrings",
+      "glutes",
+      "lower-back"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Push the hips back.",
+      "Keep a slight knee bend and a neutral spine."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "gun-slinger-right",
+    "name": "Gun Slinger Right",
+    "aliases": [
+      "Gun Slinger (Right)"
+    ],
+    "movementPatterns": [
+      "rotation",
+      "shoulder-control"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "shoulders",
+      "obliques",
+      "upper-back"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the ribs down.",
+      "Rotate through the thoracic spine, not the lower back."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "gun-slinger-left",
+    "name": "Gun Slinger Left",
+    "aliases": [
+      "Gun Slinger (Left)"
+    ],
+    "movementPatterns": [
+      "rotation",
+      "shoulder-control"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "shoulders",
+      "obliques",
+      "upper-back"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the ribs down.",
+      "Rotate through the thoracic spine, not the lower back."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "low-impact-burpee-no-push-up",
+    "name": "Low Impact Burpee (No Push-Up)",
+    "aliases": [],
+    "movementPatterns": [
+      "conditioning",
+      "squat",
+      "plank"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "legs",
+      "core",
+      "shoulders"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Keep the movement smooth and rhythmic.",
+      "Step or hop based on control."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "forward-lunge",
+    "name": "Forward Lunge",
+    "aliases": [],
+    "movementPatterns": [
+      "lunge"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Step with control and stay tall.",
+      "Drive through the front foot to return."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "aliases": [],
+    "movementPatterns": [
+      "trunk-flexion"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "abs",
+      "hip-flexors"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Open the knees comfortably.",
+      "Reach long and sit up with control."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "plank-to-shoulder-tap",
+    "name": "Plank to Shoulder Tap",
+    "aliases": [],
+    "movementPatterns": [
+      "anti-rotation",
+      "plank"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "core",
+      "shoulders"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Minimize hip shift.",
+      "Move slowly to make the position harder."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  }
+]

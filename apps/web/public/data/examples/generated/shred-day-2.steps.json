@@ -1,0 +1,630 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "shred-day-2",
+    "notes": [
+      "Dynamic kettlebell warm-up and mobility.",
+      "Emphasis on hips, hamstrings, shoulders, and thoracic spine."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-lunge",
+    "name": "Alternating Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-romanian-deadlift",
+    "name": "Kettlebell Romanian Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Dead Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Dead Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank",
+    "name": "Plank",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-lunge",
+    "name": "Alternating Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-romanian-deadlift",
+    "name": "Kettlebell Romanian Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Dead Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Dead Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank",
+    "name": "Plank",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-lunge",
+    "name": "Alternating Lunge",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-romanian-deadlift",
+    "name": "Kettlebell Romanian Deadlift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Dead Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Dead Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank",
+    "name": "Plank",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 3
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "shred-day-2-block-1",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "shred-day-2-block-2",
+    "blockType": "continuousBlock",
+    "dayId": "shred-day-2",
+    "round": 3
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "shred-day-2",
+    "notes": [
+      "Full body stretch.",
+      "Focus on hips, glutes, hamstrings, chest, shoulders, and back."
+    ]
+  }
+]

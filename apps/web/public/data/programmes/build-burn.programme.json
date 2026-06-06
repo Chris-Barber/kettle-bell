@@ -1,0 +1,1303 @@
+{
+  "programmeId": "kettlebell-year-programme",
+  "programmeName": "Kettlebell Year Programme",
+  "programmeType": "Kettlebell and bodyweight training",
+  "equipment": [
+    "Kettlebell",
+    "Bodyweight"
+  ],
+  "phases": [
+    {
+      "phaseId": "build-burn",
+      "phaseName": "Build & Burn",
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "label": "Weeks 1-2",
+          "days": [
+            {
+              "dayId": "build-burn-week-1-2-day-1",
+              "dayName": "Build & Burn Week 1-2 Day 1",
+              "estimatedMinutes": 41,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "label": "Build & Burn Week 1-2 Day 1 Coach Video",
+                  "url": "https://youtu.be/FOolwaYyXKo?si=wxPrcnatXgAALQU3",
+                  "type": "youtube"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Part 1", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "~1 min", "durationMinutes": 1 },
+                { "label": "Part 2", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Part 3", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Optional Finisher", "durationText": "4 min", "durationMinutes": 4 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~41 min (without finisher slightly shorter)", "durationMinutes": 41 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, hamstrings, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hip flexors, glutes, abs, and shoulders."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "build-burn-week-1-2-day-1-part-1",
+                  "name": "Swing + Press Power",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Hand-to-Hand Swing", "order": 1, "durationSeconds": 40, "side": "bilateral", "notes": "Standard swing is the scale option." },
+                    { "exerciseId": "clean-to-press", "name": "Dead Clean to Press", "order": 2, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "clean-to-press", "name": "Dead Clean to Press", "order": 3, "durationSeconds": 40, "side": "left" }
+                  ],
+                  "notes": "Keep movement crisp and explosive.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-1-2-day-1-part-2",
+                  "name": "Pull, Push, Triceps",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "row-deadlift", "name": "Row + Deadlift", "order": 1, "durationSeconds": 40, "side": "bilateral", "notes": "Horn row plus deadlift is the source-note variation." },
+                    { "exerciseId": "push-up-to-shoulder-tap", "name": "Push-Up to Shoulder Tap", "order": 2, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "skull-crusher", "name": "Skull Crusher", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Maintain a tight core during shoulder taps and control tempo on skull crushers.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-1-2-day-1-part-3",
+                  "name": "Get-Up Pattern + Core Press",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "kneeling-get-up", "name": "Kneeling Get-Up", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "kneeling-get-up", "name": "Kneeling Get-Up", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "sit-up-to-press", "name": "Sit-Up to Press", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Move deliberately on get-ups. Sit-up press should stay controlled with no jerking.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-1-2-day-1-finisher",
+                  "name": "Tabata Burner",
+                  "type": "tabata",
+                  "rounds": 8,
+                  "durationSeconds": 240,
+                  "workSeconds": 20,
+                  "restSeconds": 10,
+                  "exercises": [
+                    { "exerciseId": "walkout-push-up", "name": "Walkout Push-Up", "order": 1, "durationSeconds": 20, "side": "bilateral" },
+                    { "exerciseId": "squat-jump", "name": "Squat Jump", "order": 2, "durationSeconds": 20, "side": "bilateral", "notes": "Air squat is the scale option." }
+                  ],
+                  "notes": "Only include if recovery allows.",
+                  "optional": true
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Default work and rest: 40 seconds on, 20 seconds off.",
+                "Scale-down option: 30 seconds on, 30 seconds off.",
+                "Adjust by reducing reps or work time.",
+                "Increase rest if weight increases."
+              ],
+              "coachingNotes": [
+                "Keep swings explosive and relaxed.",
+                "Clean to press should be smooth rather than rushed.",
+                "The squat-hold curl and plank style work add time under tension without needing heavier weight."
+              ]
+            },
+            {
+              "dayId": "build-burn-week-1-2-day-2",
+              "dayName": "Build & Burn Week 1-2 Day 2",
+              "estimatedMinutes": 34,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "label": "Build & Burn Week 1-2 Day 2 Coach Video",
+                  "url": "https://youtu.be/NfpxdqN93X4?si=7GzYY6vML3DGyJPS",
+                  "type": "youtube"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Part 1", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "~1 min", "durationMinutes": 1 },
+                { "label": "Part 2", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "~1 min", "durationMinutes": 1 },
+                { "label": "Part 3", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Optional Finisher", "durationText": "Variable", "durationMinutes": null },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~34 min (without finisher)", "durationMinutes": 34 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on shoulders, hips, thoracic rotation, and core bracing."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Emphasise hip flexors, glutes, shoulders, and abs."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "build-burn-week-1-2-day-2-part-1",
+                  "name": "Hinge + Push Stability",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "offset-push-up", "name": "Offset Push-Up", "order": 2, "durationSeconds": 40, "side": "right", "notes": "Right-side bias." },
+                    { "exerciseId": "offset-push-up", "name": "Offset Push-Up", "order": 3, "durationSeconds": 40, "side": "left", "notes": "Left-side bias." }
+                  ],
+                  "notes": "Maintain strong plank alignment during push-ups. Swings stay explosive but crisp.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-1-2-day-2-part-2",
+                  "name": "Pull + Rotation + Squat",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "row-to-gunslinger", "name": "Row to Gunslinger", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "row-to-gunslinger", "name": "Row to Gunslinger", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "goblet-squat", "name": "Goblet Squat", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Control rotation during the gunslinger pattern and keep the squat upright and braced.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-1-2-day-2-part-3",
+                  "name": "Press + Core",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "clean-to-press", "name": "Alternating Clean to Press", "order": 1, "durationSeconds": 40, "side": "alternating", "notes": "Alternating dead clean to press is the source-note scale." },
+                    { "exerciseId": "kettlebell-pullover", "name": "Kettlebell Pullover", "order": 2, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "sprinter-crunch", "name": "Sprinter Crunch", "order": 3, "durationSeconds": 40, "side": "alternating" }
+                  ],
+                  "notes": "Pullovers stay controlled through full range and sprinter crunch stays tight and rhythmic.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-1-2-day-2-finisher",
+                  "name": "Burpee Challenge",
+                  "type": "forTime",
+                  "exercises": [
+                    { "exerciseId": "burpee", "name": "Burpee", "order": 1, "repetitions": "50-100 total" },
+                    { "exerciseId": "sprawl-no-push-up", "name": "Sprawl", "order": 2, "repetitions": "50-100 total", "notes": "Scale-down option with no push-up." }
+                  ],
+                  "notes": "Aggressive challenge. Include only if recovery and running volume allow.",
+                  "optional": true
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Default work and rest: 40 seconds on, 20 seconds off.",
+                "Scale-down option: 30 seconds on, 30 seconds off.",
+                "Adjust by reducing reps or work time.",
+                "Increase rest if using a heavier weight."
+              ],
+              "coachingNotes": [
+                "Control rotation during the gunslinger work.",
+                "Clean to press should be smooth and efficient.",
+                "This day is mechanically heavier than Day 1, so respect the hinge volume."
+              ]
+            },
+            {
+              "dayId": "build-burn-week-1-2-day-3",
+              "dayName": "Build & Burn Week 1-2 Day 3",
+              "estimatedMinutes": 35,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "label": "Build & Burn Week 1-2 Day 3 Coach Video",
+                  "url": "https://youtu.be/meaLeDMQ5J8?si=DyHpwmxzZrgDHSlQ",
+                  "type": "youtube"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Part 1", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "~1 min", "durationMinutes": 1 },
+                { "label": "Part 2", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "~1 min", "durationMinutes": 1 },
+                { "label": "Part 3", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Finisher", "durationText": "Variable", "durationMinutes": null },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~35 min (without long swing breaks)", "durationMinutes": 35 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Emphasis on hips, shoulders, core bracing, and thoracic rotation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on glutes, hip flexors, abs, chest, and shoulders."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "build-burn-week-1-2-day-3-part-1",
+                  "name": "Pull + Push Stability",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "split-stance-row", "name": "Split-Stance Row", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "split-stance-row", "name": "Split-Stance Row", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "walkout-push-up", "name": "Walkout Push-Up", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Keep hips square during rows and keep the walkout push-up controlled rather than rushed.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-1-2-day-3-part-2",
+                  "name": "Unilateral Lunge + Core",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "rack-hold-back-lunge", "name": "Rack-Hold Back Lunge", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "rack-hold-back-lunge", "name": "Rack-Hold Back Lunge", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "plank", "name": "Plank", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Maintain an upright torso during rack lunges and keep the plank quiet.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-1-2-day-3-part-3",
+                  "name": "Clean + Press Strength",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "single-arm-clean", "name": "Single-Arm Clean", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "single-arm-clean", "name": "Single-Arm Clean", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "crush-chest-press", "name": "Crush Chest Press", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Cleans should be crisp and efficient. Crush press emphasises chest tension and control.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-1-2-day-3-finisher",
+                  "name": "Heavy Swing Challenge",
+                  "type": "forTime",
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Heavy Swing", "order": 1, "repetitions": "50-100 total", "notes": "Break into manageable sets if needed." }
+                  ],
+                  "notes": "Choose weight carefully. Form must stay sharp.",
+                  "optional": true
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Default work and rest: 40 seconds on, 20 seconds off.",
+                "Scale-down option: 30 seconds on, 30 seconds off.",
+                "Adjust by reducing reps or work time.",
+                "Increase rest if using a heavier weight."
+              ],
+              "coachingNotes": [
+                "Keep hips square during rows and lunges.",
+                "Plank stays quiet with no sagging or hip shift.",
+                "The heavy swing finisher is demanding, so hinge mechanics must stay strong."
+              ]
+            },
+            {
+              "dayId": "build-burn-week-1-2-day-4",
+              "dayName": "Build & Burn Week 1-2 Day 4",
+              "estimatedMinutes": 43,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "label": "Build & Burn Week 1-2 Day 4 Coach Video",
+                  "url": "https://youtu.be/MTDz3qxtVlU?si=sZfqF-WF_rxDeRV5",
+                  "type": "youtube"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Part 1", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "~1 min", "durationMinutes": 1 },
+                { "label": "Part 2", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Rest", "durationText": "~1 min", "durationMinutes": 1 },
+                { "label": "Part 3", "durationText": "~6 min", "durationMinutes": 6 },
+                { "label": "Optional Finisher", "durationText": "4 min", "durationMinutes": 4 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~43 min", "durationMinutes": 43 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Emphasise hip flexors, glutes, abs, shoulders, and thoracic rotation."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "build-burn-week-1-2-day-4-part-1",
+                  "name": "Squat Power + Core",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "thruster-double-hand", "name": "Double-Hand Thruster", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "bike-crunch-controlled", "name": "Bike Crunch", "order": 2, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "leg-extension-to-hip-lift", "name": "Leg Extension to Hip Lift", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Thrusters stay explosive but controlled and core work stays deliberate.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-1-2-day-4-part-2",
+                  "name": "Hinge + Push + Curl",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-deadlift", "name": "Double Kettlebell Deadlift", "order": 1, "durationSeconds": 40, "side": "bilateral", "notes": "Heavy single-kettlebell deadlift is the scale option." },
+                    { "exerciseId": "push-up-to-kb-pull-through", "name": "Push-Up to Kettlebell Pull Through", "order": 2, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "deep-squat-to-bicep-curl", "name": "Deep Squat to Curl", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Keep the hinge clean, the spine neutral, and the pull-through anti-rotational.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-1-2-day-4-part-3",
+                  "name": "Clean, Rotation, Core Stability",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "clean-to-squat", "name": "Double-Hand Clean to Squat", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "kettlebell-halo", "name": "Halo", "order": 2, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "dead-bug-to-pullover", "name": "Dead Bug to Pullover", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Cleans stay smooth, halos stay slow, and the dead bug stays tight through the lower back.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-1-2-day-4-finisher",
+                  "name": "Farmer Carry Tabata",
+                  "type": "tabata",
+                  "rounds": 8,
+                  "durationSeconds": 240,
+                  "workSeconds": 20,
+                  "restSeconds": 10,
+                  "exercises": [
+                    { "exerciseId": "farmer-carry", "name": "Farmer Carry", "order": 1, "durationSeconds": 20, "side": "bilateral" }
+                  ],
+                  "notes": "Keep posture tall and ribs down. Do not rush the carry.",
+                  "optional": true
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Default work and rest: 40 seconds on, 20 seconds off.",
+                "Scale-down option: 30 seconds on, 30 seconds off.",
+                "Adjust by reducing reps or work time.",
+                "Increase rest if using heavier weight."
+              ],
+              "coachingNotes": [
+                "Thrusters stay explosive but controlled.",
+                "Pull-through work requires anti-rotation control.",
+                "Halos and dead bug work should stay deliberate rather than rushed."
+              ]
+            }
+          ]
+        },
+        {
+          "weekNumber": 3,
+          "label": "Weeks 3-4",
+          "days": [
+            {
+              "dayId": "build-burn-week-3-4-day-1",
+              "dayName": "Build & Burn Week 3-4 Day 1",
+              "estimatedMinutes": 39,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "label": "Build & Burn Week 3-4 Day 1 Coach Video",
+                  "url": "https://youtu.be/BGXycaKgdbQ?si=qidb1flCT1ak3bXy",
+                  "type": "youtube"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Part 1", "durationText": "~7 min", "durationMinutes": 7 },
+                { "label": "Rest", "durationText": "~1 min", "durationMinutes": 1 },
+                { "label": "Part 2", "durationText": "~7 min", "durationMinutes": 7 },
+                { "label": "Optional Finisher", "durationText": "4 min", "durationMinutes": 4 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~39 min", "durationMinutes": 39 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hips, hamstrings, chest, shoulders, and abs."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "build-burn-week-3-4-day-1-part-1",
+                  "name": "Power + Press + Squat Stability",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Hand-to-Hand Swing", "order": 1, "durationSeconds": 40, "side": "bilateral", "notes": "Regular swing is the alternative." },
+                    { "exerciseId": "clean-to-press", "name": "Clean to Press", "order": 2, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "clean-to-press", "name": "Clean to Press", "order": 3, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "push-up", "name": "Push-Up", "order": 4, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "deep-squat-to-bicep-curl", "name": "Squat Hold to Bicep Curl", "order": 5, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Keep swings explosive, clean to press smooth, and the squat-hold curl posturally braced.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-3-4-day-1-part-2",
+                  "name": "Pull, Lunge, Press, Core",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "row-deadlift", "name": "Row + Deadlift", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "goblet-back-lunge", "name": "Back Lunge", "order": 2, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "goblet-back-lunge", "name": "Back Lunge", "order": 3, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "crush-chest-press", "name": "Chest Press", "order": 4, "durationSeconds": 40, "side": "bilateral", "notes": "Crush press is the approved variation." },
+                    { "exerciseId": "plank", "name": "Plank", "order": 5, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Maintain a neutral spine during row-deadlifts and keep back lunges controlled with upright posture.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-3-4-day-1-finisher",
+                  "name": "Tabata Conditioning",
+                  "type": "tabata",
+                  "rounds": 8,
+                  "durationSeconds": 240,
+                  "workSeconds": 20,
+                  "restSeconds": 10,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "durationSeconds": 20, "side": "bilateral" },
+                    { "exerciseId": "sprawl-no-push-up", "name": "Sprawl", "order": 2, "durationSeconds": 20, "side": "bilateral" }
+                  ],
+                  "notes": "Add only if recovery and running volume allow.",
+                  "optional": true
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Default work and rest: 40 seconds on, 20 seconds off.",
+                "Scale-down option: 30 seconds on, 30 seconds off.",
+                "Adjust by reducing reps, reducing work time, or increasing rest if using a heavier kettlebell."
+              ],
+              "coachingNotes": [
+                "This session mixes power, strength, and core stability.",
+                "The squat-hold curl and plank add time-under-tension without heavier load.",
+                "If using the Tabata finisher, keep swings crisp and sprawls controlled."
+              ]
+            },
+            {
+              "dayId": "build-burn-week-3-4-day-2",
+              "dayName": "Build & Burn Week 3-4 Day 2",
+              "estimatedMinutes": 39,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "label": "Build & Burn Week 3-4 Day 2 Coach Video",
+                  "url": "https://youtu.be/ZmmyZO0JiXs?si=CFkwZRrMAHe2F8xd",
+                  "type": "youtube"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Part 1", "durationText": "~7 min", "durationMinutes": 7 },
+                { "label": "Rest", "durationText": "~1 min", "durationMinutes": 1 },
+                { "label": "Part 2", "durationText": "~7 min", "durationMinutes": 7 },
+                { "label": "Optional Finisher", "durationText": "4 min", "durationMinutes": 4 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~39 min", "durationMinutes": 39 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic rotation, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hips, glutes, chest, shoulders, and thoracic spine."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "build-burn-week-3-4-day-2-part-1",
+                  "name": "Pull, Press, Lunge Stability",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "row-to-clean-to-press", "name": "Row to Clean to Press", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "row-to-clean-to-press", "name": "Row to Clean to Press", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "forward-lunge", "name": "Forward Lunge", "order": 3, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "forward-lunge", "name": "Forward Lunge", "order": 4, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "plank-to-pull-through", "name": "Plank to Pull Through", "order": 5, "durationSeconds": 40, "side": "alternating" }
+                  ],
+                  "notes": "This compound is technical. Keep transitions smooth and lunges controlled.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-3-4-day-2-part-2",
+                  "name": "Push, Squat, Ballistic Pull",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "offset-push-up", "name": "Offset Push-Up", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "offset-push-up", "name": "Offset Push-Up", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "rack-squat", "name": "Rack Squat", "order": 3, "durationSeconds": 40, "side": "bilateral", "notes": "Goblet squat is the scale option." },
+                    { "exerciseId": "alternating-dead-clean", "name": "Tactical Clean", "order": 4, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "seesaw-row", "name": "Seesaw Row", "order": 5, "durationSeconds": 40, "side": "alternating" }
+                  ],
+                  "notes": "Offset push-ups challenge shoulder stability and seesaw rows stay dynamic but controlled.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-3-4-day-2-finisher",
+                  "name": "Tabata Conditioning",
+                  "type": "tabata",
+                  "rounds": 8,
+                  "durationSeconds": 240,
+                  "workSeconds": 20,
+                  "restSeconds": 10,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "durationSeconds": 20, "side": "bilateral" },
+                    { "exerciseId": "thruster-double-hand", "name": "Thruster", "order": 2, "durationSeconds": 20, "side": "bilateral" }
+                  ],
+                  "notes": "High metabolic load. Skip if fatigue is already high.",
+                  "optional": true
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Default work and rest: 40 seconds on, 20 seconds off.",
+                "Scale-down option: 30 seconds on, 30 seconds off.",
+                "Adjust by reducing reps or work time, and increase rest when using heavier kettlebells."
+              ],
+              "coachingNotes": [
+                "This day emphasises complex movements such as row to clean to press and tactical cleans.",
+                "Keep technique smooth rather than chasing speed.",
+                "If using the Tabata finisher, pace the thrusters early to avoid burning out."
+              ]
+            },
+            {
+              "dayId": "build-burn-week-3-4-day-3",
+              "dayName": "Build & Burn Week 3-4 Day 3",
+              "estimatedMinutes": 32,
+              "intensity": "80% effort",
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Part 1", "durationText": "~7 min", "durationMinutes": 7 },
+                { "label": "Rest", "durationText": "~1 min", "durationMinutes": 1 },
+                { "label": "Part 2", "durationText": "~7 min", "durationMinutes": 7 },
+                { "label": "Optional Finisher", "durationText": "Variable", "durationMinutes": null },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~32 min (excluding long snatch breaks)", "durationMinutes": 32 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on glutes, hamstrings, hip flexors, chest, and shoulders."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "build-burn-week-3-4-day-3-part-1",
+                  "name": "Pull, Push, and Squat Power",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "split-stance-row", "name": "Split-Stance Row", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "split-stance-row", "name": "Split-Stance Row", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "push-up-to-kb-pull-through", "name": "Push-Up to Kettlebell Pull Through", "order": 3, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "kettlebell-pullover", "name": "Kettlebell Pullover", "order": 4, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "clean-to-squat", "name": "Tactical Clean to Squat", "order": 5, "durationSeconds": 40, "side": "alternating" }
+                  ],
+                  "notes": "Rows stay tight, the pull-through emphasises anti-rotation, and clean to squat stays smooth in the rack.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-3-4-day-3-part-2",
+                  "name": "Lunge, Clean, Press, Core",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "goblet-back-lunge", "name": "Back Lunge", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "goblet-back-lunge", "name": "Back Lunge", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "dead-clean-double-hands", "name": "Double Clean", "order": 3, "durationSeconds": 40, "side": "bilateral", "notes": "Single kettlebell clean is the scale option." },
+                    { "exerciseId": "crush-chest-press", "name": "Crush Press", "order": 4, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "scissor-crunch", "name": "Scissor Crunch", "order": 5, "durationSeconds": 40, "side": "alternating" }
+                  ],
+                  "notes": "Back lunges stay controlled and double cleans emphasise explosive hip drive.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-3-4-day-3-finisher",
+                  "name": "Snatch Challenge",
+                  "type": "forTime",
+                  "exercises": [
+                    { "exerciseId": "kettlebell-snatch", "name": "Kettlebell Snatch", "order": 1, "repetitions": "50-100 total", "side": "alternating", "notes": "Alternate arms regularly and break into manageable sets if needed." }
+                  ],
+                  "notes": "Demanding hinge movement. Maintain strong hip mechanics.",
+                  "optional": true
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Default work and rest: 40 seconds on, 20 seconds off.",
+                "Scale-down option: 30 seconds on, 30 seconds off.",
+                "Adjust by reducing reps or work time, and increase rest if using heavier kettlebells."
+              ],
+              "coachingNotes": [
+                "This session emphasises pulling strength and hinge mechanics.",
+                "Clean to squat and double cleans increase total-body coordination.",
+                "The snatch finisher is powerful but demanding, so keep technique crisp rather than fast."
+              ]
+            },
+            {
+              "dayId": "build-burn-week-3-4-day-4",
+              "dayName": "Build & Burn Week 3-4 Day 4",
+              "estimatedMinutes": 39,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "label": "Build & Burn Week 3-4 Day 4 Coach Video",
+                  "url": "https://youtu.be/SsOMX9F7yj4?si=l6mrGBaT3rIt7gCE",
+                  "type": "youtube"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Part 1", "durationText": "~7 min", "durationMinutes": 7 },
+                { "label": "Rest", "durationText": "~1 min", "durationMinutes": 1 },
+                { "label": "Part 2", "durationText": "~7 min", "durationMinutes": 7 },
+                { "label": "Optional Finisher", "durationText": "4 min", "durationMinutes": 4 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~39 min", "durationMinutes": 39 }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hips, hamstrings, glutes, shoulders, and abs."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "build-burn-week-3-4-day-4-part-1",
+                  "name": "Power, Pull, and Core",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "clean-to-squat", "name": "Cluster", "order": 1, "durationSeconds": 40, "side": "right", "notes": "Clean to squat is the source-note alternative." },
+                    { "exerciseId": "clean-to-squat", "name": "Cluster", "order": 2, "durationSeconds": 40, "side": "left", "notes": "Clean to squat is the source-note alternative." },
+                    { "exerciseId": "gorilla-row", "name": "Gorilla Row", "order": 3, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "push-up-to-climber", "name": "Push-Up to Climber", "order": 4, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "leg-extension-to-hip-lift", "name": "Leg Extension to Hip Lift", "order": 5, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Clusters combine clean, squat, and press elements. Move smoothly and keep the hips and core tight in gorilla rows.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-3-4-day-4-part-2",
+                  "name": "Hinge, Rotation, and Core",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-deadlift", "name": "Kettlebell Deadlift", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "gun-slinger-right", "name": "Gun Slinger", "order": 2, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "gun-slinger-left", "name": "Gun Slinger", "order": 3, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "crush-chest-press", "name": "Chest Press", "order": 4, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "bike-crunch-controlled", "name": "Bike Crunch", "order": 5, "durationSeconds": 40, "side": "alternating" }
+                  ],
+                  "notes": "Maintain a neutral spine during deadlifts and keep gunslingers controlled through the torso.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-3-4-day-4-finisher",
+                  "name": "Farmer Carry Tabata",
+                  "type": "tabata",
+                  "rounds": 8,
+                  "durationSeconds": 240,
+                  "workSeconds": 20,
+                  "restSeconds": 10,
+                  "exercises": [
+                    { "exerciseId": "farmer-carry", "name": "Farmer Carry", "order": 1, "durationSeconds": 20, "side": "bilateral" }
+                  ],
+                  "notes": "Focus on tall posture, strong grip, and controlled breathing.",
+                  "optional": true
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Default work and rest: 40 seconds on, 20 seconds off.",
+                "Scale-down option: 30 seconds on, 30 seconds off.",
+                "Adjust by reducing reps or work time, and increase rest when using heavier weight."
+              ],
+              "coachingNotes": [
+                "This session blends power, hinge strength, and core stability.",
+                "Gorilla rows and gunslingers add rotational and anti-rotational demand.",
+                "Farmer carries are excellent for grip strength, posture, and trunk stability."
+              ]
+            }
+          ]
+        },
+        {
+          "weekNumber": 5,
+          "label": "Weeks 5-6",
+          "days": [
+            {
+              "dayId": "build-burn-week-5-6-day-1",
+              "dayName": "Build & Burn Week 5-6 Day 1",
+              "estimatedMinutes": 57,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "label": "Build & Burn Week 5-6 Day 1 Coach Video",
+                  "url": "https://youtu.be/l44YL_EXsgo?si=RImqhqKoACpfBeyf",
+                  "type": "youtube"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "6 min", "durationMinutes": 6 },
+                { "label": "EMOM Block", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Rest", "durationText": "~2 min", "durationMinutes": 2 },
+                { "label": "Part 2", "durationText": "~10-12 min", "durationMinutes": null },
+                { "label": "Part 3", "durationText": "~10-12 min", "durationMinutes": null },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~57 min", "durationMinutes": 57 }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Dynamic kettlebell warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, and bracing."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hips, hamstrings, glutes, shoulders, and abs."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "build-burn-week-5-6-day-1-part-1",
+                  "name": "EMOM Complex (Power + Conditioning)",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "intervalSeconds": 60,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "single-arm-swing", "name": "Single-Arm Swing", "order": 1 },
+                    { "exerciseId": "single-arm-clean", "name": "Single-Arm Clean", "order": 2 },
+                    { "exerciseId": "single-arm-thruster", "name": "Single-Arm Thruster", "order": 3 }
+                  ],
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Odd Minutes - Right Side",
+                      "notes": "Complete all reps within the minute, then rest for the remainder.",
+                      "exercises": [
+                        { "exerciseId": "single-arm-swing", "name": "Single-Arm Swing", "order": 1, "repetitions": "3-4", "side": "right" },
+                        { "exerciseId": "single-arm-clean", "name": "Single-Arm Clean", "order": 2, "repetitions": "3-4", "side": "right" },
+                        { "exerciseId": "single-arm-thruster", "name": "Single-Arm Thruster", "order": 3, "repetitions": "3-4", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Even Minutes - Left Side",
+                      "notes": "Complete all reps within the minute, then rest for the remainder.",
+                      "exercises": [
+                        { "exerciseId": "single-arm-swing", "name": "Single-Arm Swing", "order": 1, "repetitions": "3-4", "side": "left" },
+                        { "exerciseId": "single-arm-clean", "name": "Single-Arm Clean", "order": 2, "repetitions": "3-4", "side": "left" },
+                        { "exerciseId": "single-arm-thruster", "name": "Single-Arm Thruster", "order": 3, "repetitions": "3-4", "side": "left" }
+                      ]
+                    }
+                  ],
+                  "notes": "Density and power, not a sprint. Choose a weight that allows control.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-5-6-day-1-part-2",
+                  "name": "Strength Circuit",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restBetweenRoundsSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-deadlift", "name": "Deadlift", "order": 1, "durationSeconds": 40, "side": "bilateral", "notes": "Double or single kettlebell deadlift per source notes." },
+                    { "exerciseId": "clean-to-alternating-lunge", "name": "Clean to Alternating Lunge", "order": 2, "durationSeconds": 40, "side": "alternating", "notes": "Back lunge is the scale option." },
+                    { "exerciseId": "deep-squat-to-bicep-curl", "name": "Squat to Curl", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Perform at a steady pace with control and full range of motion.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-5-6-day-1-part-3",
+                  "name": "Squat, Swing, Core",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restBetweenRoundsSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "rack-squat", "name": "Rack Squat", "order": 1, "durationSeconds": 40, "side": "bilateral", "notes": "Goblet squat is the scale option." },
+                    { "exerciseId": "kettlebell-swing", "name": "Hand-to-Hand Swing", "order": 2, "durationSeconds": 40, "side": "bilateral", "notes": "Standard swing is the scale option." },
+                    { "exerciseId": "butterfly-sit-up", "name": "Butterfly Sit-Up", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Maintain strong posture on squats and keep swings crisp and explosive.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Scale by reducing reps to 2-3 instead of 3-4.",
+                "Scale by slowing pace.",
+                "Extend rest between rounds if needed."
+              ],
+              "coachingNotes": [
+                "The EMOM is the heart of this session, so choose weight carefully.",
+                "If you start missing reps, reduce to 2-3 per movement.",
+                "Lunges and squats in Parts 2 and 3 will create serious leg fatigue, so pace accordingly."
+              ]
+            },
+            {
+              "dayId": "build-burn-week-5-6-day-2",
+              "dayName": "Build & Burn Week 5-6 Day 2",
+              "estimatedMinutes": 57,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "label": "Build & Burn Week 5-6 Day 2 Coach Video",
+                  "url": "https://youtu.be/YGuSkmeBi6E?si=kq6G4b0UVPECu4s0",
+                  "type": "youtube"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "6 min", "durationMinutes": 6 },
+                { "label": "EMOM Block", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Rest", "durationText": "~2 min", "durationMinutes": 2 },
+                { "label": "Part 2", "durationText": "~10-12 min", "durationMinutes": null },
+                { "label": "Part 3", "durationText": "~10-12 min", "durationMinutes": null },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~57 min", "durationMinutes": 57 }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Dynamic kettlebell warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hips, hamstrings, glutes, shoulders, and core."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "build-burn-week-5-6-day-2-part-1",
+                  "name": "EMOM Complex (Skill + Power)",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "intervalSeconds": 60,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "half-snatch", "name": "Half Snatch", "order": 1 },
+                    { "exerciseId": "clean-to-press", "name": "Clean to Press", "order": 2 },
+                    { "exerciseId": "clean-to-squat", "name": "Clean to Squat", "order": 3 }
+                  ],
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Odd Minutes - Right Side",
+                      "notes": "Prioritise smooth transitions and complete the work within the minute.",
+                      "exercises": [
+                        { "exerciseId": "half-snatch", "name": "Half Snatch", "order": 1, "repetitions": "3", "side": "right" },
+                        { "exerciseId": "clean-to-press", "name": "Clean to Press", "order": 2, "repetitions": "3", "side": "right" },
+                        { "exerciseId": "clean-to-squat", "name": "Clean to Squat", "order": 3, "repetitions": "3", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Even Minutes - Left Side",
+                      "notes": "Prioritise smooth transitions and complete the work within the minute.",
+                      "exercises": [
+                        { "exerciseId": "half-snatch", "name": "Half Snatch", "order": 1, "repetitions": "3", "side": "left" },
+                        { "exerciseId": "clean-to-press", "name": "Clean to Press", "order": 2, "repetitions": "3", "side": "left" },
+                        { "exerciseId": "clean-to-squat", "name": "Clean to Squat", "order": 3, "repetitions": "3", "side": "left" }
+                      ]
+                    }
+                  ],
+                  "notes": "Technical complex. Reduce reps if you begin to rush or lose form.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-5-6-day-2-part-2",
+                  "name": "Stability + Push Strength",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restBetweenRoundsSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "kneeling-get-up", "name": "Kneeling Get-Up", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "kneeling-get-up", "name": "Kneeling Get-Up", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "push-up", "name": "Push-Up", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Move slowly and deliberately on get-ups. Push-ups remain controlled with a strong plank position.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-5-6-day-2-part-3",
+                  "name": "Hinge, Pull, Conditioning",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restBetweenRoundsSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "row-staggered-deadlift", "name": "Staggered Row + Deadlift", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "row-staggered-deadlift", "name": "Staggered Row + Deadlift", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "burpee", "name": "Burpee", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Maintain a neutral spine during hinge work and pace the burpees consistently.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Scale by reducing reps to 2 instead of 3.",
+                "Scale by slowing tempo.",
+                "Extend rest between rounds if needed."
+              ],
+              "coachingNotes": [
+                "This EMOM is more technical and demanding than Day 1 because of the snatch and clean combinations.",
+                "Prioritise fluid movement, not speed, especially under fatigue.",
+                "The burpee finish adds a conditioning spike, so manage effort early in the session."
+              ]
+            },
+            {
+              "dayId": "build-burn-week-5-6-day-3",
+              "dayName": "Build & Burn Week 5-6 Day 3",
+              "estimatedMinutes": 57,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "label": "Build & Burn Week 5-6 Day 3 Coach Video",
+                  "url": "https://youtu.be/-upwWDd2G8E?si=GmJGjXCUTkDePQxB",
+                  "type": "youtube"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "6 min", "durationMinutes": 6 },
+                { "label": "EMOM Block", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Rest", "durationText": "~2 min", "durationMinutes": 2 },
+                { "label": "Part 2", "durationText": "~10-12 min", "durationMinutes": null },
+                { "label": "Part 3", "durationText": "~10-12 min", "durationMinutes": null },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~57 min", "durationMinutes": 57 }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Dynamic kettlebell warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hips, hamstrings, chest, shoulders, and core."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "build-burn-week-5-6-day-3-part-1",
+                  "name": "EMOM Complex (Pull + Power + Press)",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "intervalSeconds": 60,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "single-arm-row", "name": "Single-Arm Row", "order": 1 },
+                    { "exerciseId": "single-arm-swing", "name": "Single-Arm Swing", "order": 2 },
+                    { "exerciseId": "single-arm-clean", "name": "Single-Arm Clean", "order": 3 },
+                    { "exerciseId": "push-press", "name": "Push Press", "order": 4 }
+                  ],
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Odd Minutes - Right Side",
+                      "notes": "Pacing is critical. Reduce to 2-3 reps per movement if you start rushing.",
+                      "exercises": [
+                        { "exerciseId": "single-arm-row", "name": "Single-Arm Row", "order": 1, "repetitions": "3-4", "side": "right" },
+                        { "exerciseId": "single-arm-swing", "name": "Single-Arm Swing", "order": 2, "repetitions": "3-4", "side": "right" },
+                        { "exerciseId": "single-arm-clean", "name": "Single-Arm Clean", "order": 3, "repetitions": "3-4", "side": "right" },
+                        { "exerciseId": "push-press", "name": "Push Press", "order": 4, "repetitions": "3-4", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Even Minutes - Left Side",
+                      "notes": "Pacing is critical. Reduce to 2-3 reps per movement if you start rushing.",
+                      "exercises": [
+                        { "exerciseId": "single-arm-row", "name": "Single-Arm Row", "order": 1, "repetitions": "3-4", "side": "left" },
+                        { "exerciseId": "single-arm-swing", "name": "Single-Arm Swing", "order": 2, "repetitions": "3-4", "side": "left" },
+                        { "exerciseId": "single-arm-clean", "name": "Single-Arm Clean", "order": 3, "repetitions": "3-4", "side": "left" },
+                        { "exerciseId": "push-press", "name": "Push Press", "order": 4, "repetitions": "3-4", "side": "left" }
+                      ]
+                    }
+                  ],
+                  "notes": "Longer complex. Complete all reps within the minute, then rest.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-5-6-day-3-part-2",
+                  "name": "Chest, Core, and Control",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restBetweenRoundsSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "crush-chest-press", "name": "Chest Press", "order": 1, "durationSeconds": 40, "side": "bilateral", "notes": "Crush press is the approved variation." },
+                    { "exerciseId": "kettlebell-pullover", "name": "Kettlebell Pullover", "order": 2, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "bike-crunch-controlled", "name": "Bike Crunch", "order": 3, "durationSeconds": 40, "side": "alternating" }
+                  ],
+                  "notes": "Presses stay controlled, pullovers move slowly through full range, and crunches stay deliberate.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-5-6-day-3-part-3",
+                  "name": "Push, Pull, Stability",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restBetweenRoundsSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "walkout-push-up", "name": "Walkout Push-Up", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "seesaw-row", "name": "Seesaw Row", "order": 2, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "plank-to-pull-through", "name": "Plank to Pull Through", "order": 3, "durationSeconds": 40, "side": "alternating", "notes": "Standard plank is the scale option." }
+                  ],
+                  "notes": "Walkouts should be controlled, seesaw rows stay dynamic but stable, and plank pull-through stays anti-rotational.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Scale by reducing reps to 2-3 instead of 3-4.",
+                "Scale by slowing tempo.",
+                "Increase rest between rounds if needed."
+              ],
+              "coachingNotes": [
+                "This is one of the most demanding EMOMs in the programme, so pacing is everything.",
+                "Grip and shoulders will fatigue, so stay relaxed where possible.",
+                "If needed, treat this as a technical session rather than a conditioning test."
+              ]
+            },
+            {
+              "dayId": "build-burn-week-5-6-day-4",
+              "dayName": "Build & Burn Week 5-6 Day 4",
+              "estimatedMinutes": 32,
+              "intensity": "80% effort",
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "6 min", "durationMinutes": 6 },
+                { "label": "EMOM Block", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Rest", "durationText": "~2 min", "durationMinutes": 2 },
+                { "label": "Part 2", "durationText": "~7-8 min", "durationMinutes": null },
+                { "label": "Part 3", "durationText": "~7-8 min", "durationMinutes": null },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~32 min", "durationMinutes": 32 }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Dynamic kettlebell warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hips, hamstrings, shoulders, and core."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "build-burn-week-5-6-day-4-part-1",
+                  "name": "EMOM Complex (Pull + Press + Lunge)",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "intervalSeconds": 60,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "row-to-dead-clean", "name": "Row to Dead Clean", "order": 1 },
+                    { "exerciseId": "push-press", "name": "Push Press", "order": 2 },
+                    { "exerciseId": "alternating-lunge", "name": "Lunge", "order": 3 }
+                  ],
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Odd Minutes - Right Side",
+                      "notes": "Flowing complex. Aim for smooth transitions and controlled movement under fatigue.",
+                      "exercises": [
+                        { "exerciseId": "row-to-dead-clean", "name": "Row to Dead Clean", "order": 1, "repetitions": "3-4", "side": "right" },
+                        { "exerciseId": "push-press", "name": "Push Press", "order": 2, "repetitions": "3-4", "side": "right" },
+                        { "exerciseId": "alternating-lunge", "name": "Lunge", "order": 3, "repetitions": "3-4", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Even Minutes - Left Side",
+                      "notes": "Flowing complex. Aim for smooth transitions and controlled movement under fatigue.",
+                      "exercises": [
+                        { "exerciseId": "row-to-dead-clean", "name": "Row to Dead Clean", "order": 1, "repetitions": "3-4", "side": "left" },
+                        { "exerciseId": "push-press", "name": "Push Press", "order": 2, "repetitions": "3-4", "side": "left" },
+                        { "exerciseId": "alternating-lunge", "name": "Lunge", "order": 3, "repetitions": "3-4", "side": "left" }
+                      ]
+                    }
+                  ],
+                  "notes": "Complete all reps within the minute, then rest.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-5-6-day-4-part-2",
+                  "name": "Conditioning + Push + Squat",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restBetweenRoundsSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "side-to-side-push-up", "name": "Side-to-Side Push-Up", "order": 2, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "goblet-squat", "name": "Goblet Squat", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Swings stay crisp, push-ups stay controlled with lateral movement, and squats stay upright and braced.",
+                  "optional": false
+                },
+                {
+                  "id": "build-burn-week-5-6-day-4-part-3",
+                  "name": "Press, Clean, Core",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restBetweenRoundsSeconds": 90,
+                  "exercises": [
+                    { "exerciseId": "double-hand-shoulder-press", "name": "Double-Hand Shoulder Press", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "alternating-dead-clean", "name": "Alternating Clean", "order": 2, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "leg-extension-to-hip-lift", "name": "Leg Extension to Hip Lift", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Presses stay controlled and stable, cleans stay smooth, and core work stays deliberate.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: about 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Scale by reducing reps to 2-3 instead of 3-4.",
+                "Use a 30/30 option if needed.",
+                "Increase rest between rounds if needed."
+              ],
+              "coachingNotes": [
+                "This is a shorter but dense session, so do not rush the EMOM.",
+                "The row to clean to press to lunge chain builds coordination under fatigue.",
+                "Treat this as a quality-focused session, especially after the heavier Days 1-3."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

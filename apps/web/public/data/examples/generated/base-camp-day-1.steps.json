@@ -1,0 +1,371 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 300,
+    "dayId": "base-camp-day-1",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, hamstrings, shoulders, and thoracic spine."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "base-camp-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "base-camp-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "base-camp-day-1-part-1",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift-right",
+    "name": "Row + Deadlift Right",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift-left",
+    "name": "Row + Deadlift Left",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift-right",
+    "name": "Row + Deadlift Right",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift-left",
+    "name": "Row + Deadlift Left",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift-right",
+    "name": "Row + Deadlift Right",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "base-camp-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift-left",
+    "name": "Row + Deadlift Left",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "base-camp-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "base-camp-day-1-part-2",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-dead-clean-to-push-press",
+    "name": "Alternating Dead Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-dead-clean-to-push-press",
+    "name": "Alternating Dead Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-dead-clean-to-push-press",
+    "name": "Alternating Dead Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "base-camp-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "base-camp-day-1-part-3",
+    "blockType": "superset",
+    "dayId": "base-camp-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "base-camp-day-1",
+    "notes": [
+      "Daily stretch and mobility.",
+      "Focus on hips, glutes, hamstrings, hip flexors, shoulders, and spine."
+    ]
+  }
+]

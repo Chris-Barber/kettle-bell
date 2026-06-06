@@ -1,0 +1,767 @@
+{
+  "programmeId": "kettlebell-year-programme",
+  "programmeName": "Kettlebell Year Programme",
+  "programmeType": "Kettlebell and bodyweight training",
+  "equipment": [
+    "Kettlebell",
+    "Bodyweight"
+  ],
+  "phases": [
+    {
+      "phaseId": "shred",
+      "phaseName": "Shred",
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "label": "Shred Week 1",
+          "days": [
+            {
+              "dayId": "shred-day-1",
+              "dayName": "Shred Day 1",
+              "estimatedMinutes": 41,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Shred Day 1 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=J9AGyiRApMo"
+                }
+              ],
+              "sessionSummary": [
+                {
+                  "label": "Warm-up",
+                  "durationText": "6 min",
+                  "durationMinutes": 6
+                },
+                {
+                  "label": "Block 1",
+                  "durationText": "15 min",
+                  "durationMinutes": 15
+                },
+                {
+                  "label": "Rest",
+                  "durationText": "1 min",
+                  "durationMinutes": 1
+                },
+                {
+                  "label": "Block 2",
+                  "durationText": "15 min",
+                  "durationMinutes": 15
+                },
+                {
+                  "label": "Cool Down",
+                  "durationText": "7 min",
+                  "durationMinutes": 7
+                },
+                {
+                  "label": "Total",
+                  "durationText": "~41 min",
+                  "durationMinutes": 41
+                }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Dynamic kettlebell warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, and hamstrings."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Full body stretch.",
+                  "Focus on hips, glutes, hamstrings, hip flexors, shoulders, and spine."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "shred-day-1-block-1",
+                  "name": "Push, Clean, Swing",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 900,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    {
+                      "exerciseId": "offset-push-up",
+                      "name": "Offset Push-Up",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "right"
+                    },
+                    {
+                      "exerciseId": "offset-push-up",
+                      "name": "Offset Push-Up",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "left"
+                    },
+                    {
+                      "exerciseId": "single-arm-clean",
+                      "name": "Single-Arm Clean",
+                      "order": 3,
+                      "durationSeconds": 40,
+                      "side": "right"
+                    },
+                    {
+                      "exerciseId": "single-arm-clean",
+                      "name": "Single-Arm Clean",
+                      "order": 4,
+                      "durationSeconds": 40,
+                      "side": "left"
+                    },
+                    {
+                      "exerciseId": "kettlebell-swing",
+                      "name": "Kettlebell Swing",
+                      "order": 5,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    }
+                  ],
+                  "notes": "15-minute continuous block. Rotate through the list in order using 40 seconds work and 20 seconds rest until the full duration is complete.",
+                  "optional": false
+                },
+                {
+                  "id": "shred-day-1-block-2",
+                  "name": "Press, Pull, Squat",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 900,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    {
+                      "exerciseId": "clean-to-waiter-press",
+                      "name": "Clean to Waiter Press",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "right"
+                    },
+                    {
+                      "exerciseId": "clean-to-waiter-press",
+                      "name": "Clean to Waiter Press",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "left"
+                    },
+                    {
+                      "exerciseId": "row-staggered-deadlift",
+                      "name": "Row + Staggered Deadlift",
+                      "order": 3,
+                      "durationSeconds": 40,
+                      "side": "right"
+                    },
+                    {
+                      "exerciseId": "row-staggered-deadlift",
+                      "name": "Row + Staggered Deadlift",
+                      "order": 4,
+                      "durationSeconds": 40,
+                      "side": "left"
+                    },
+                    {
+                      "exerciseId": "goblet-squat",
+                      "name": "Goblet Squat",
+                      "order": 5,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    }
+                  ],
+                  "notes": "15-minute continuous block. Rotate through the list in order using 40 seconds work and 20 seconds rest until the full duration is complete.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Adjust work and rest based on kettlebell weight.",
+                "As weight increases, reduce reps or working time.",
+                "As weight increases, increase rest as needed.",
+                "Target intensity: about 80% of max effort.",
+                "Build up gradually if required.",
+                "Work hard but stay in control."
+              ],
+              "coachingNotes": [
+                "Offset push-ups: stay tight through the core and avoid hip rotation.",
+                "Waiter press: slow and controlled. Shoulder stability is the limiter.",
+                "Treat this as sustainable intensity, not a redline session.",
+                "You should finish tired but technically sharp."
+              ]
+            },
+            {
+              "dayId": "shred-day-2",
+              "dayName": "Shred Day 2",
+              "estimatedMinutes": 42,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Shred Day 2 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=h17pYF2zUhs"
+                }
+              ],
+              "sessionSummary": [
+                {
+                  "label": "Warm-up",
+                  "durationText": "6 min",
+                  "durationMinutes": 6
+                },
+                {
+                  "label": "Block 1",
+                  "durationText": "15 min",
+                  "durationMinutes": 15
+                },
+                {
+                  "label": "Rest",
+                  "durationText": "1 min",
+                  "durationMinutes": 1
+                },
+                {
+                  "label": "Block 2",
+                  "durationText": "15 min",
+                  "durationMinutes": 15
+                },
+                {
+                  "label": "Cool Down",
+                  "durationText": "7 min",
+                  "durationMinutes": 7
+                },
+                {
+                  "label": "Total",
+                  "durationText": "~42 min",
+                  "durationMinutes": 42
+                }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Dynamic kettlebell warm-up and mobility.",
+                  "Emphasis on hips, hamstrings, shoulders, and thoracic spine."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Full body stretch.",
+                  "Focus on hips, glutes, hamstrings, chest, shoulders, and back."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "shred-day-2-block-1",
+                  "name": "Lunge, Hinge, Press, Core",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 900,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    {
+                      "exerciseId": "alternating-lunge",
+                      "name": "Alternating Lunge",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    },
+                    {
+                      "exerciseId": "kettlebell-romanian-deadlift",
+                      "name": "Kettlebell Romanian Deadlift",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "dead-clean-to-push-press",
+                      "name": "Dead Clean to Push Press",
+                      "order": 3,
+                      "durationSeconds": 40,
+                      "side": "alternating",
+                      "notes": "Alternate arms each round."
+                    },
+                    {
+                      "exerciseId": "dead-clean-to-push-press",
+                      "name": "Dead Clean to Push Press",
+                      "order": 4,
+                      "durationSeconds": 40,
+                      "side": "alternating",
+                      "notes": "Alternate arms each round."
+                    },
+                    {
+                      "exerciseId": "plank",
+                      "name": "Plank",
+                      "order": 5,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    }
+                  ],
+                  "notes": "15-minute continuous block. Rotate through the list in order using 40 seconds work and 20 seconds rest until the full duration is complete.",
+                  "optional": false
+                },
+                {
+                  "id": "shred-day-2-block-2",
+                  "name": "Squat, Swing, Push, Pull",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 900,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    {
+                      "exerciseId": "goblet-squat",
+                      "name": "Goblet Squat",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "kettlebell-swing",
+                      "name": "Kettlebell Swing",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "push-up",
+                      "name": "Push-Up",
+                      "order": 3,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "split-stance-row",
+                      "name": "Split-Stance Row",
+                      "order": 4,
+                      "durationSeconds": 40,
+                      "side": "right"
+                    },
+                    {
+                      "exerciseId": "split-stance-row",
+                      "name": "Split-Stance Row",
+                      "order": 5,
+                      "durationSeconds": 40,
+                      "side": "left"
+                    }
+                  ],
+                  "notes": "15-minute continuous block. Rotate through the list in order using 40 seconds work and 20 seconds rest until the full duration is complete.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Adjust work and rest based on kettlebell weight.",
+                "As weight increases, reduce reps or working time.",
+                "As weight increases, increase rest as needed.",
+                "Target intensity: about 80% of max effort.",
+                "Build up gradually if required.",
+                "Hard but sustainable."
+              ],
+              "coachingNotes": [
+                "Lunges and deadlifts set the tone. Move smoothly, not rushed.",
+                "Alternate arms naturally on the clean to press to stay balanced.",
+                "Plank should be quiet with no hip sag and no breath holding.",
+                "Day 2 is mechanically heavier than Day 1, so respect the hinge volume."
+              ]
+            },
+            {
+              "dayId": "shred-day-3",
+              "dayName": "Shred Day 3",
+              "estimatedMinutes": 44,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Shred Day 3 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=OKCzICKjGyQ"
+                }
+              ],
+              "sessionSummary": [
+                {
+                  "label": "Warm-up",
+                  "durationText": "6 min",
+                  "durationMinutes": 6
+                },
+                {
+                  "label": "Part 1",
+                  "durationText": "9 min",
+                  "durationMinutes": 9
+                },
+                {
+                  "label": "Rest",
+                  "durationText": "1 min",
+                  "durationMinutes": 1
+                },
+                {
+                  "label": "Part 2",
+                  "durationText": "9 min",
+                  "durationMinutes": 9
+                },
+                {
+                  "label": "Rest",
+                  "durationText": "1 min",
+                  "durationMinutes": 1
+                },
+                {
+                  "label": "Part 3",
+                  "durationText": "9 min",
+                  "durationMinutes": 9
+                },
+                {
+                  "label": "Cool Down",
+                  "durationText": "7 min",
+                  "durationMinutes": 7
+                },
+                {
+                  "label": "Total",
+                  "durationText": "~44 min",
+                  "durationMinutes": 44
+                }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Dynamic kettlebell warm-up and mobility.",
+                  "Focus on hips, knees, shoulders, and thoracic spine."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Full body stretch.",
+                  "Focus on hips, quads, glutes, abs, shoulders, and spine."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "shred-day-3-part-1",
+                  "name": "Clean, Squat, Brace",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 540,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    {
+                      "exerciseId": "dead-clean-double-hands",
+                      "name": "Double-Hand Clean",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "goblet-squat",
+                      "name": "Goblet Squat",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "plank",
+                      "name": "Plank",
+                      "order": 3,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    }
+                  ],
+                  "notes": "9-minute continuous block. Rotate through the list in order using 40 seconds work and 20 seconds rest until the full duration is complete.",
+                  "optional": false
+                },
+                {
+                  "id": "shred-day-3-part-2",
+                  "name": "Hinge, Lunge, Core",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 540,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    {
+                      "exerciseId": "kettlebell-swing",
+                      "name": "Kettlebell Swing",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "goblet-back-lunge",
+                      "name": "Goblet Back Lunge",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    },
+                    {
+                      "exerciseId": "bike-crunch-controlled",
+                      "name": "Bike Crunch (Controlled)",
+                      "order": 3,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    }
+                  ],
+                  "notes": "9-minute continuous block. Rotate through the list in order using 40 seconds work and 20 seconds rest until the full duration is complete.",
+                  "optional": false
+                },
+                {
+                  "id": "shred-day-3-part-3",
+                  "name": "Squat, Press, Core Flow",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 540,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    {
+                      "exerciseId": "thruster-double-hand",
+                      "name": "Double-Hand Thruster",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "deep-squat-to-bicep-curl",
+                      "name": "Deep Squat to Bicep Curl",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "walking-plank",
+                      "name": "Walking Plank",
+                      "order": 3,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    }
+                  ],
+                  "notes": "9-minute continuous block. Rotate through the list in order using 40 seconds work and 20 seconds rest until the full duration is complete.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Adjust work and rest based on kettlebell weight.",
+                "As weight increases, reduce reps or working time.",
+                "As weight increases, increase rest as needed.",
+                "Target intensity: about 80% of max effort.",
+                "Build up gradually.",
+                "Aim for strong, steady output rather than frantic pace."
+              ],
+              "coachingNotes": [
+                "Double cleans and thrusters are the technical limiters, so do not rush them.",
+                "Bike crunch stays controlled with no yanking on the neck.",
+                "Walking plank should be slow and deliberate. Stability matters more than speed.",
+                "This is a volume-heavy day, so pace it so quality holds across all 3 blocks."
+              ]
+            },
+            {
+              "dayId": "shred-day-4",
+              "dayName": "Shred Day 4",
+              "estimatedMinutes": 56,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Shred Day 4 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=GJ4_7fceojY"
+                }
+              ],
+              "sessionSummary": [
+                {
+                  "label": "Warm-up",
+                  "durationText": "6 min",
+                  "durationMinutes": 6
+                },
+                {
+                  "label": "5 Work Blocks",
+                  "durationText": "30 min",
+                  "durationMinutes": 30
+                },
+                {
+                  "label": "Rest Between Blocks",
+                  "durationText": "~4 min",
+                  "durationMinutes": 4
+                },
+                {
+                  "label": "Cool Down",
+                  "durationText": "7 min",
+                  "durationMinutes": 7
+                },
+                {
+                  "label": "Total",
+                  "durationText": "~56 min",
+                  "durationMinutes": 56
+                }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Dynamic kettlebell warm-up and mobility.",
+                  "Focus on hips, hamstrings, shoulders, spine, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Full body stretch.",
+                  "Emphasise hips, glutes, hamstrings, hip flexors, abs, shoulders, and spine."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "shred-day-4-part-1",
+                  "name": "Hinge + Push",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 360,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    {
+                      "exerciseId": "kettlebell-romanian-deadlift",
+                      "name": "Kettlebell Romanian Deadlift",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "push-up",
+                      "name": "Push-Up",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    }
+                  ],
+                  "notes": "6-minute continuous block. Rotate through the list in order using 40 seconds work and 20 seconds rest for 3 total rounds.",
+                  "optional": false
+                },
+                {
+                  "id": "shred-day-4-part-2",
+                  "name": "Squat + Anti-Rotation",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 360,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    {
+                      "exerciseId": "goblet-squat",
+                      "name": "Goblet Squat",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "plank-to-pull-through",
+                      "name": "Plank to Pull Through",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    }
+                  ],
+                  "notes": "6-minute continuous block. Rotate through the list in order using 40 seconds work and 20 seconds rest for 3 total rounds.",
+                  "optional": false
+                },
+                {
+                  "id": "shred-day-4-part-3",
+                  "name": "Unilateral Pull",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 360,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    {
+                      "exerciseId": "single-arm-row",
+                      "name": "Single-Arm Row",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "right"
+                    },
+                    {
+                      "exerciseId": "single-arm-row",
+                      "name": "Single-Arm Row",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "left"
+                    }
+                  ],
+                  "notes": "6-minute continuous block. Rotate through the list in order using 40 seconds work and 20 seconds rest for 3 total rounds.",
+                  "optional": false
+                },
+                {
+                  "id": "shred-day-4-part-4",
+                  "name": "Clean, Press, Lunge",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 360,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    {
+                      "exerciseId": "switch-clean-to-push-press",
+                      "name": "Switch Clean to Push Press",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "alternating",
+                      "notes": "Or dead clean to press, switching hands at the floor."
+                    },
+                    {
+                      "exerciseId": "goblet-back-lunge",
+                      "name": "Goblet Back Lunge",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    }
+                  ],
+                  "notes": "6-minute continuous block. Rotate through the list in order using 40 seconds work and 20 seconds rest for 3 total rounds.",
+                  "optional": false
+                },
+                {
+                  "id": "shred-day-4-part-5",
+                  "name": "Clean + Core",
+                  "type": "continuousBlock",
+                  "rounds": 3,
+                  "durationSeconds": 360,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    {
+                      "exerciseId": "dead-clean-double-hands",
+                      "name": "Double-Hand Dead Clean",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "bike-crunch-controlled",
+                      "name": "Bike Crunch (Controlled)",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    }
+                  ],
+                  "notes": "6-minute continuous block. Rotate through the list in order using 40 seconds work and 20 seconds rest for 3 total rounds.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Adjust work and rest based on kettlebell weight.",
+                "As weight increases, reduce reps or working time.",
+                "As weight increases, increase rest as needed.",
+                "Target intensity: about 80% of max effort.",
+                "Build gradually and stay technically clean."
+              ],
+              "coachingNotes": [
+                "This is the longest and most cumulative day, so pacing matters.",
+                "Keep push-ups and rows crisp and do not grind sloppy reps late.",
+                "On switch clean to press, prioritise smooth hand changes over speed.",
+                "Bike crunch stays slow and controlled. Quality matters more than volume."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,743 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "may-2026-week-3-4-day-2",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, glutes, shoulders, and coordination."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "may-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Hand-to-hand swing is the written variation option.",
+      "Complete reps early in the minute and rest for the remainder."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "may-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Hand-to-hand swing is the written variation option.",
+      "Complete reps early in the minute and rest for the remainder."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "may-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Hand-to-hand swing is the written variation option.",
+      "Complete reps early in the minute and rest for the remainder."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "may-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Hand-to-hand swing is the written variation option.",
+      "Complete reps early in the minute and rest for the remainder."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "may-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Hand-to-hand swing is the written variation option.",
+      "Complete reps early in the minute and rest for the remainder."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "may-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2"
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "back-lunge",
+        "name": "Back Lunge",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Dead Clean to Squat",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Move smoothly through the lunge, clean to squat, and thruster sequence.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "back-lunge",
+        "name": "Back Lunge",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Dead Clean to Squat",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if transitions start to get rushed.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Conditioning",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use skipping as a breathing reset.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "back-lunge",
+        "name": "Back Lunge",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Dead Clean to Squat",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Move smoothly through the lunge, clean to squat, and thruster sequence.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "back-lunge",
+        "name": "Back Lunge",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Dead Clean to Squat",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if transitions start to get rushed.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Conditioning",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use skipping as a breathing reset.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "back-lunge",
+        "name": "Back Lunge",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Dead Clean to Squat",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Move smoothly through the lunge, clean to squat, and thruster sequence.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "back-lunge",
+        "name": "Back Lunge",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Dead Clean to Squat",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if transitions start to get rushed.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Conditioning",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use skipping as a breathing reset.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "back-lunge",
+        "name": "Back Lunge",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Dead Clean to Squat",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Move smoothly through the lunge, clean to squat, and thruster sequence.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 11,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "back-lunge",
+        "name": "Back Lunge",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Dead Clean to Squat",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if transitions start to get rushed.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Conditioning",
+    "durationSeconds": 60,
+    "minuteNumber": 12,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use skipping as a breathing reset.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 13,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "back-lunge",
+        "name": "Back Lunge",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Dead Clean to Squat",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Move smoothly through the lunge, clean to squat, and thruster sequence.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 14,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "back-lunge",
+        "name": "Back Lunge",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Dead Clean to Squat",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if transitions start to get rushed.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Conditioning",
+    "durationSeconds": 60,
+    "minuteNumber": 15,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use skipping as a breathing reset.",
+      "The 15-minute block repeats a 3-minute cycle five times."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 75,
+    "blockId": "may-2026-week-3-4-day-2-part-2",
+    "blockType": "emom",
+    "dayId": "may-2026-week-3-4-day-2"
+  },
+  {
+    "type": "forTimeRound",
+    "label": "For Time Round 1",
+    "durationSeconds": 220,
+    "round": 1,
+    "blockId": "may-2026-week-3-4-day-2-part-3",
+    "blockType": "forTime",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "bike-crunch-controlled",
+        "name": "Bike Crunch",
+        "repetitions": "30 total",
+        "side": "alternating",
+        "notes": null
+      },
+      {
+        "exerciseId": "scissor-crunch",
+        "name": "Scissor Crunch",
+        "repetitions": "20 total",
+        "side": "alternating",
+        "notes": null
+      },
+      {
+        "exerciseId": "butterfly-sit-up",
+        "name": "Butterfly Sit-Up",
+        "repetitions": "10 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "notes": [
+      "Move with control rather than speed and maintain trunk tension throughout."
+    ]
+  },
+  {
+    "type": "forTimeRound",
+    "label": "For Time Round 2",
+    "durationSeconds": 220,
+    "round": 2,
+    "blockId": "may-2026-week-3-4-day-2-part-3",
+    "blockType": "forTime",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "bike-crunch-controlled",
+        "name": "Bike Crunch",
+        "repetitions": "30 total",
+        "side": "alternating",
+        "notes": null
+      },
+      {
+        "exerciseId": "scissor-crunch",
+        "name": "Scissor Crunch",
+        "repetitions": "20 total",
+        "side": "alternating",
+        "notes": null
+      },
+      {
+        "exerciseId": "butterfly-sit-up",
+        "name": "Butterfly Sit-Up",
+        "repetitions": "10 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "notes": [
+      "Move with control rather than speed and maintain trunk tension throughout."
+    ]
+  },
+  {
+    "type": "forTimeRound",
+    "label": "For Time Round 3",
+    "durationSeconds": 220,
+    "round": 3,
+    "blockId": "may-2026-week-3-4-day-2-part-3",
+    "blockType": "forTime",
+    "dayId": "may-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "bike-crunch-controlled",
+        "name": "Bike Crunch",
+        "repetitions": "30 total",
+        "side": "alternating",
+        "notes": null
+      },
+      {
+        "exerciseId": "scissor-crunch",
+        "name": "Scissor Crunch",
+        "repetitions": "20 total",
+        "side": "alternating",
+        "notes": null
+      },
+      {
+        "exerciseId": "butterfly-sit-up",
+        "name": "Butterfly Sit-Up",
+        "repetitions": "10 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "notes": [
+      "Move with control rather than speed and maintain trunk tension throughout."
+    ]
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "may-2026-week-3-4-day-2",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on hips, hip flexors, core, and shoulders."
+    ]
+  }
+]

@@ -1,0 +1,623 @@
+{
+  "programmeId": "kettlebell-year-programme",
+  "programmeName": "Kettlebell Year Programme",
+  "programmeType": "Kettlebell and bodyweight training",
+  "equipment": [
+    "Kettlebell",
+    "Bodyweight"
+  ],
+  "phases": [
+    {
+      "phaseId": "base-camp",
+      "phaseName": "Base Camp",
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "label": "Base Camp Week 1",
+          "days": [
+            {
+              "dayId": "base-camp-day-1",
+              "dayName": "Base Camp Day 1",
+              "estimatedMinutes": 26,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Base Camp Day 1 Coach Video",
+                  "url": "https://youtu.be/NVX37RZR6_o?si=6F0ywXBz-GU7hI4P"
+                }
+              ],
+              "sessionSummary": [
+                {
+                  "label": "Warm-up",
+                  "durationText": "5 min",
+                  "durationMinutes": 5
+                },
+                {
+                  "label": "Workout",
+                  "durationText": "~14-15 min",
+                  "durationMinutes": null
+                },
+                {
+                  "label": "Rest",
+                  "durationText": "~4-5 min",
+                  "durationMinutes": null
+                },
+                {
+                  "label": "Cool Down",
+                  "durationText": "7 min",
+                  "durationMinutes": 7
+                },
+                {
+                  "label": "Total",
+                  "durationText": "~26 min",
+                  "durationMinutes": 26
+                }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, hamstrings, shoulders, and thoracic spine."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hips, glutes, hamstrings, hip flexors, shoulders, and spine."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "base-camp-day-1-part-1",
+                  "name": "Power + Push",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    {
+                      "exerciseId": "kettlebell-swing",
+                      "name": "Kettlebell Swing",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "push-up",
+                      "name": "Push-Up",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    }
+                  ],
+                  "notes": "Each part is a superset. Rest 20 seconds between exercises and 90 seconds after completing 3 rounds.",
+                  "optional": false
+                },
+                {
+                  "id": "base-camp-day-1-part-2",
+                  "name": "Posterior Chain + Pull",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    {
+                      "exerciseId": "row-deadlift-right",
+                      "name": "Row + Deadlift Right",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "right"
+                    },
+                    {
+                      "exerciseId": "row-deadlift-left",
+                      "name": "Row + Deadlift Left",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "left"
+                    }
+                  ],
+                  "notes": "Rest 20 seconds between exercises and 90 seconds after completing 3 rounds.",
+                  "optional": false
+                },
+                {
+                  "id": "base-camp-day-1-part-3",
+                  "name": "Press + Squat",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    {
+                      "exerciseId": "alternating-dead-clean-to-push-press",
+                      "name": "Alternating Dead Clean to Push Press",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    },
+                    {
+                      "exerciseId": "goblet-squat",
+                      "name": "Goblet Squat",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    }
+                  ],
+                  "notes": "Rest 20 seconds between exercises and 90 seconds after completing 3 rounds.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Default work/rest: 40 seconds on, 20 seconds off.",
+                "Scale-down option: 30 seconds on, 30 seconds off.",
+                "Scale by reducing reps or reducing weight.",
+                "Scale by using the 30/30 interval."
+              ],
+              "coachingNotes": [
+                "Keep every rep crisp and controlled. Stop a set if form degrades.",
+                "The goal is repeatable quality, not maximal exhaustion.",
+                "You should feel worked, not wrecked."
+              ]
+            },
+            {
+              "dayId": "base-camp-day-2",
+              "dayName": "Base Camp Day 2",
+              "estimatedMinutes": 26,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Base Camp Day 2 Coach Video",
+                  "url": "https://youtu.be/urXJg_RpOS8?si=JLhPCsScED2E5-q-"
+                }
+              ],
+              "sessionSummary": [
+                {
+                  "label": "Warm-up",
+                  "durationText": "5 min",
+                  "durationMinutes": 5
+                },
+                {
+                  "label": "Workout",
+                  "durationText": "~14-15 min",
+                  "durationMinutes": null
+                },
+                {
+                  "label": "Rest",
+                  "durationText": "~4-5 min",
+                  "durationMinutes": null
+                },
+                {
+                  "label": "Cool Down",
+                  "durationText": "7 min",
+                  "durationMinutes": 7
+                },
+                {
+                  "label": "Total",
+                  "durationText": "~26 min",
+                  "durationMinutes": 26
+                }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, hamstrings, shoulders, and thoracic spine."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hips, hip flexors, glutes, abs, shoulders, and spine."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "base-camp-day-2-part-1",
+                  "name": "Clean + Push",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    {
+                      "exerciseId": "dead-clean-double-hands",
+                      "name": "Dead Clean (Double Hands)",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "push-up",
+                      "name": "Push-Up",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    }
+                  ],
+                  "notes": "Rest 20 seconds between exercises and 90 seconds after completing 3 rounds.",
+                  "optional": false
+                },
+                {
+                  "id": "base-camp-day-2-part-2",
+                  "name": "Power + Squat-Press",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    {
+                      "exerciseId": "kettlebell-swing",
+                      "name": "Kettlebell Swing",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "thruster-double-hand",
+                      "name": "Thruster (Double Hand)",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    }
+                  ],
+                  "notes": "Rest 20 seconds between exercises and 90 seconds after completing 3 rounds.",
+                  "optional": false
+                },
+                {
+                  "id": "base-camp-day-2-part-3",
+                  "name": "Core + Shoulder Stability",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    {
+                      "exerciseId": "kettlebell-pullover",
+                      "name": "Kettlebell Pullover",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "bike-crunch-controlled",
+                      "name": "Bike Crunch (Controlled)",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    }
+                  ],
+                  "notes": "Rest 20 seconds between exercises and 90 seconds after completing 3 rounds.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Default work/rest: 40 seconds on, 20 seconds off.",
+                "Scale-down option: 30 seconds on, 30 seconds off.",
+                "Scale by reducing reps or reducing weight.",
+                "Scale by using the 30/30 interval."
+              ],
+              "coachingNotes": [
+                "The clean and thruster are technical. Slow them slightly before speeding up.",
+                "Bike crunch should be controlled with no momentum.",
+                "You should finish feeling worked but not fried, ready to train again."
+              ]
+            },
+            {
+              "dayId": "base-camp-day-3",
+              "dayName": "Base Camp Day 3",
+              "estimatedMinutes": 27,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Base Camp Day 3 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=t7UrK7lSSvc"
+                }
+              ],
+              "sessionSummary": [
+                {
+                  "label": "Warm-up",
+                  "durationText": "5 min",
+                  "durationMinutes": 5
+                },
+                {
+                  "label": "Workout",
+                  "durationText": "~15 min",
+                  "durationMinutes": 15
+                },
+                {
+                  "label": "Rest",
+                  "durationText": "~4-5 min",
+                  "durationMinutes": null
+                },
+                {
+                  "label": "Cool Down",
+                  "durationText": "7 min",
+                  "durationMinutes": 7
+                },
+                {
+                  "label": "Total",
+                  "durationText": "~27 min",
+                  "durationMinutes": 27
+                }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, glutes, shoulders, thoracic spine, and ankles."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hips, hamstrings, hip flexors, shoulders, and spine."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "base-camp-day-3-part-1",
+                  "name": "Lunge + Press",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    {
+                      "exerciseId": "goblet-back-lunge",
+                      "name": "Goblet Back Lunge",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    },
+                    {
+                      "exerciseId": "double-hand-shoulder-press",
+                      "name": "Double-Hand Shoulder Press",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    }
+                  ],
+                  "notes": "Rest 20 seconds between exercises and 90 seconds after completing 3 rounds.",
+                  "optional": false
+                },
+                {
+                  "id": "base-camp-day-3-part-2",
+                  "name": "Core Stability + Pull",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    {
+                      "exerciseId": "plank-to-pull-through",
+                      "name": "Plank to Pull Through",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    },
+                    {
+                      "exerciseId": "alternating-row",
+                      "name": "Alternating Row",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    }
+                  ],
+                  "notes": "Rest 20 seconds between exercises and 90 seconds after completing 3 rounds.",
+                  "optional": false
+                },
+                {
+                  "id": "base-camp-day-3-part-3",
+                  "name": "Hinge + Posterior Chain",
+                  "type": "superset",
+                  "rounds": 3,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    {
+                      "exerciseId": "alternating-dead-clean",
+                      "name": "Alternating Dead Clean",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    },
+                    {
+                      "exerciseId": "kettlebell-romanian-deadlift",
+                      "name": "Kettlebell Romanian Deadlift",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    }
+                  ],
+                  "notes": "Rest 20 seconds between exercises and 90 seconds after completing 3 rounds.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Default work/rest: 40 seconds on, 20 seconds off.",
+                "Scale-down option: 30 seconds on, 30 seconds off.",
+                "Scale by reducing reps or reducing weight.",
+                "Scale by using the 30/30 interval."
+              ],
+              "coachingNotes": [
+                "Keep the back lunge slow and controlled. Let the knee track over the toes and keep the chest tall.",
+                "The plank pull-through should stay anti-rotation with no hip sway.",
+                "Romanian deadlift is hinge-focused: push hips back, keep a slight knee bend, and maintain a neutral spine."
+              ]
+            },
+            {
+              "dayId": "base-camp-day-4",
+              "dayName": "Base Camp Day 4",
+              "estimatedMinutes": 31,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Base Camp Day 4 Coach Video",
+                  "url": "https://www.youtube.com/watch?v=9t_UoDdh2xg"
+                }
+              ],
+              "sessionSummary": [
+                {
+                  "label": "Warm-up",
+                  "durationText": "5 min",
+                  "durationMinutes": 5
+                },
+                {
+                  "label": "Workout",
+                  "durationText": "~18-19 min",
+                  "durationMinutes": null
+                },
+                {
+                  "label": "Rest",
+                  "durationText": "~5-6 min",
+                  "durationMinutes": null
+                },
+                {
+                  "label": "Cool Down",
+                  "durationText": "7 min",
+                  "durationMinutes": 7
+                },
+                {
+                  "label": "Total",
+                  "durationText": "~31 min",
+                  "durationMinutes": 31
+                }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, hamstrings, shoulders, spine, and ankles."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hips, hip flexors, abs, shoulders, and lower back."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "base-camp-day-4-part-1",
+                  "name": "Power + Push + Conditioning",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    {
+                      "exerciseId": "kettlebell-swing",
+                      "name": "Kettlebell Swing",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "push-up",
+                      "name": "Push-Up",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "gun-slinger-right",
+                      "name": "Gun Slinger Right",
+                      "order": 3,
+                      "durationSeconds": 40,
+                      "side": "right"
+                    },
+                    {
+                      "exerciseId": "gun-slinger-left",
+                      "name": "Gun Slinger Left",
+                      "order": 4,
+                      "durationSeconds": 40,
+                      "side": "left"
+                    },
+                    {
+                      "exerciseId": "low-impact-burpee-no-push-up",
+                      "name": "Low Impact Burpee (No Push-Up)",
+                      "order": 5,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    }
+                  ],
+                  "notes": "This day uses circuits rather than classic supersets. Rest 20 seconds between exercises and 90 seconds after completing the full round before repeating once more.",
+                  "optional": false
+                },
+                {
+                  "id": "base-camp-day-4-part-2",
+                  "name": "Lunge + Press + Core",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 90,
+                  "exercises": [
+                    {
+                      "exerciseId": "forward-lunge",
+                      "name": "Forward Lunge",
+                      "order": 1,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    },
+                    {
+                      "exerciseId": "alternating-dead-clean-to-push-press",
+                      "name": "Alternating Dead Clean to Push Press",
+                      "order": 2,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    },
+                    {
+                      "exerciseId": "kettlebell-pullover",
+                      "name": "Kettlebell Pullover",
+                      "order": 3,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "butterfly-sit-up",
+                      "name": "Butterfly Sit-Up",
+                      "order": 4,
+                      "durationSeconds": 40,
+                      "side": "bilateral"
+                    },
+                    {
+                      "exerciseId": "plank-to-shoulder-tap",
+                      "name": "Plank to Shoulder Tap",
+                      "order": 5,
+                      "durationSeconds": 40,
+                      "side": "alternating"
+                    }
+                  ],
+                  "notes": "Rest 20 seconds between exercises and 90 seconds after completing the full round before moving to the next circuit.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Target intensity: 80% effort. You should be able to breathe without gasping and speak short sentences.",
+                "Default work/rest: 40 seconds on, 20 seconds off.",
+                "Scale-down option: 30 seconds on, 30 seconds off.",
+                "Scale by reducing reps or reducing weight.",
+                "Scale by using the 30/30 interval."
+              ],
+              "coachingNotes": [
+                "This is the highest metabolic day. Stay crisp, not sloppy.",
+                "On gun slingers, keep the ribs down and rotate through the thoracic spine, not the lower back.",
+                "On plank shoulder taps, minimize hip shift. Slow is harder."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

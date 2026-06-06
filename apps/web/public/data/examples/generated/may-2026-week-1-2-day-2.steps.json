@@ -1,0 +1,490 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "may-2026-week-1-2-day-2",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on shoulders, core, and thoracic rotation."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-press",
+    "name": "Clean to Press",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-press",
+    "name": "Clean to Press",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-press",
+    "name": "Clean to Press",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-press",
+    "name": "Clean to Press",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-press",
+    "name": "Clean to Press",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-press",
+    "name": "Clean to Press",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "may-2026-week-1-2-day-2-part-1",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-clean",
+    "name": "Row to Clean",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-clean",
+    "name": "Row to Clean",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-clean",
+    "name": "Row to Clean",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-clean",
+    "name": "Row to Clean",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-clean",
+    "name": "Row to Clean",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-clean",
+    "name": "Row to Clean",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "may-2026-week-1-2-day-2-part-2",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-shoulder-tap",
+    "name": "Push-Up to Tap",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-shoulder-tap",
+    "name": "Push-Up to Tap",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-shoulder-tap",
+    "name": "Push-Up to Tap",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "may-2026-week-1-2-day-2-part-3",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Single-Arm Swing",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-2-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "durationSeconds": 30,
+    "round": 1,
+    "blockId": "may-2026-week-1-2-day-2-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Single-Arm Swing",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-2-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "durationSeconds": 30,
+    "round": 2,
+    "blockId": "may-2026-week-1-2-day-2-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Single-Arm Swing",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-2-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 30,
+    "blockId": "may-2026-week-1-2-day-2-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "durationSeconds": 30,
+    "round": 3,
+    "blockId": "may-2026-week-1-2-day-2-part-4",
+    "blockType": "superset",
+    "dayId": "may-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "may-2026-week-1-2-day-2",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on shoulders, chest, core, and hips."
+    ]
+  }
+]

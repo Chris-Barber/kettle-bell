@@ -1,0 +1,412 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 300,
+    "dayId": "base-camp-day-4",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, hamstrings, shoulders, spine, and ankles."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-right",
+    "name": "Gun Slinger Right",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-left",
+    "name": "Gun Slinger Left",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "low-impact-burpee-no-push-up",
+    "name": "Low Impact Burpee (No Push-Up)",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-right",
+    "name": "Gun Slinger Right",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-left",
+    "name": "Gun Slinger Left",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "low-impact-burpee-no-push-up",
+    "name": "Low Impact Burpee (No Push-Up)",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "base-camp-day-4-part-1",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "forward-lunge",
+    "name": "Forward Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-dead-clean-to-push-press",
+    "name": "Alternating Dead Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-shoulder-tap",
+    "name": "Plank to Shoulder Tap",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "forward-lunge",
+    "name": "Forward Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-dead-clean-to-push-press",
+    "name": "Alternating Dead Clean to Push Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-shoulder-tap",
+    "name": "Plank to Shoulder Tap",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "base-camp-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "base-camp-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "base-camp-day-4",
+    "notes": [
+      "Daily stretch and mobility.",
+      "Focus on hips, hip flexors, abs, shoulders, and lower back."
+    ]
+  }
+]

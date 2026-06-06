@@ -1,0 +1,412 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 300,
+    "dayId": "build-burn-week-3-4-day-2",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, thoracic rotation, and core activation."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-clean-to-press",
+    "name": "Row to Clean to Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-clean-to-press",
+    "name": "Row to Clean to Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "forward-lunge",
+    "name": "Forward Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "forward-lunge",
+    "name": "Forward Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-clean-to-press",
+    "name": "Row to Clean to Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-clean-to-press",
+    "name": "Row to Clean to Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "forward-lunge",
+    "name": "Forward Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "forward-lunge",
+    "name": "Forward Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "build-burn-week-3-4-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "offset-push-up",
+    "name": "Offset Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "offset-push-up",
+    "name": "Offset Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-squat",
+    "name": "Rack Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-dead-clean",
+    "name": "Tactical Clean",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "seesaw-row",
+    "name": "Seesaw Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "offset-push-up",
+    "name": "Offset Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "offset-push-up",
+    "name": "Offset Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-squat",
+    "name": "Rack Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-dead-clean",
+    "name": "Tactical Clean",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "seesaw-row",
+    "name": "Seesaw Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-3-4-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "build-burn-week-3-4-day-2",
+    "notes": [
+      "Daily stretch and mobility.",
+      "Focus on hips, glutes, chest, shoulders, and thoracic spine."
+    ]
+  }
+]

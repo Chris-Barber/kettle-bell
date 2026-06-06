@@ -1,0 +1,742 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "build-burn-week-5-6-day-4",
+    "notes": [
+      "Dynamic kettlebell warm-up and mobility.",
+      "Focus on hips, shoulders, thoracic spine, and core activation."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "build-burn-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "row-to-dead-clean",
+        "name": "Row to Dead Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "alternating-lunge",
+        "name": "Lunge",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flowing complex. Aim for smooth transitions and controlled movement under fatigue.",
+      "Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "build-burn-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "row-to-dead-clean",
+        "name": "Row to Dead Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "alternating-lunge",
+        "name": "Lunge",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flowing complex. Aim for smooth transitions and controlled movement under fatigue.",
+      "Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "build-burn-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "row-to-dead-clean",
+        "name": "Row to Dead Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "alternating-lunge",
+        "name": "Lunge",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flowing complex. Aim for smooth transitions and controlled movement under fatigue.",
+      "Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "build-burn-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "row-to-dead-clean",
+        "name": "Row to Dead Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "alternating-lunge",
+        "name": "Lunge",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flowing complex. Aim for smooth transitions and controlled movement under fatigue.",
+      "Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "build-burn-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "row-to-dead-clean",
+        "name": "Row to Dead Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "alternating-lunge",
+        "name": "Lunge",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flowing complex. Aim for smooth transitions and controlled movement under fatigue.",
+      "Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "build-burn-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "row-to-dead-clean",
+        "name": "Row to Dead Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "alternating-lunge",
+        "name": "Lunge",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flowing complex. Aim for smooth transitions and controlled movement under fatigue.",
+      "Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "build-burn-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "row-to-dead-clean",
+        "name": "Row to Dead Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "alternating-lunge",
+        "name": "Lunge",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flowing complex. Aim for smooth transitions and controlled movement under fatigue.",
+      "Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "build-burn-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "row-to-dead-clean",
+        "name": "Row to Dead Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "alternating-lunge",
+        "name": "Lunge",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flowing complex. Aim for smooth transitions and controlled movement under fatigue.",
+      "Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Odd Minutes - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "build-burn-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "row-to-dead-clean",
+        "name": "Row to Dead Clean",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "alternating-lunge",
+        "name": "Lunge",
+        "repetitions": "3-4",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flowing complex. Aim for smooth transitions and controlled movement under fatigue.",
+      "Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Even Minutes - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "build-burn-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "row-to-dead-clean",
+        "name": "Row to Dead Clean",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "alternating-lunge",
+        "name": "Lunge",
+        "repetitions": "3-4",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flowing complex. Aim for smooth transitions and controlled movement under fatigue.",
+      "Complete all reps within the minute, then rest."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "build-burn-week-5-6-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "side-to-side-push-up",
+    "name": "Side-to-Side Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "side-to-side-push-up",
+    "name": "Side-to-Side Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "side-to-side-push-up",
+    "name": "Side-to-Side Push-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "double-hand-shoulder-press",
+    "name": "Double-Hand Shoulder Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-dead-clean",
+    "name": "Alternating Clean",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "leg-extension-to-hip-lift",
+    "name": "Leg Extension to Hip Lift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "double-hand-shoulder-press",
+    "name": "Double-Hand Shoulder Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-dead-clean",
+    "name": "Alternating Clean",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "leg-extension-to-hip-lift",
+    "name": "Leg Extension to Hip Lift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 90,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "double-hand-shoulder-press",
+    "name": "Double-Hand Shoulder Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-dead-clean",
+    "name": "Alternating Clean",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "leg-extension-to-hip-lift",
+    "name": "Leg Extension to Hip Lift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "build-burn-week-5-6-day-4-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "build-burn-week-5-6-day-4",
+    "notes": [
+      "Daily stretch and mobility.",
+      "Focus on hips, hamstrings, shoulders, and core."
+    ]
+  }
+]

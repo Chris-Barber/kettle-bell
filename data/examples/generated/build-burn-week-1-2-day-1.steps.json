@@ -1,0 +1,371 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 300,
+    "dayId": "build-burn-week-1-2-day-1",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, hamstrings, and core activation."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-press",
+    "name": "Dead Clean to Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-press",
+    "name": "Dead Clean to Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-press",
+    "name": "Dead Clean to Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-press",
+    "name": "Dead Clean to Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "build-burn-week-1-2-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift",
+    "name": "Row + Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-shoulder-tap",
+    "name": "Push-Up to Shoulder Tap",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skull-crusher",
+    "name": "Skull Crusher",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift",
+    "name": "Row + Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-shoulder-tap",
+    "name": "Push-Up to Shoulder Tap",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skull-crusher",
+    "name": "Skull Crusher",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "build-burn-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kneeling-get-up",
+    "name": "Kneeling Get-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kneeling-get-up",
+    "name": "Kneeling Get-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "sit-up-to-press",
+    "name": "Sit-Up to Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "build-burn-week-1-2-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kneeling-get-up",
+    "name": "Kneeling Get-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kneeling-get-up",
+    "name": "Kneeling Get-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "build-burn-week-1-2-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "sit-up-to-press",
+    "name": "Sit-Up to Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "build-burn-week-1-2-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "build-burn-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "build-burn-week-1-2-day-1",
+    "notes": [
+      "Daily stretch and mobility.",
+      "Focus on hip flexors, glutes, abs, and shoulders."
+    ]
+  }
+]
