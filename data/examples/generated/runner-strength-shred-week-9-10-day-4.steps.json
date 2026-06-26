@@ -1,0 +1,882 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 420,
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "notes": [
+      "Full-body mobility and joint prep.",
+      "Focus on hips, shoulders, ankles, light swings, cleans, and squats.",
+      "Build gradually from bodyweight movement into light kettlebell patterning."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "rss-w9-10-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Very demanding. Reduce to 3s if recovery gets too short.",
+      "The most athletic full-body EMOM in the plan."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "rss-w9-10-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Smooth transitions beat fast sloppy reps.",
+      "The most athletic full-body EMOM in the plan."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "rss-w9-10-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Very demanding. Reduce to 3s if recovery gets too short.",
+      "The most athletic full-body EMOM in the plan."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "rss-w9-10-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Smooth transitions beat fast sloppy reps.",
+      "The most athletic full-body EMOM in the plan."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "rss-w9-10-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Very demanding. Reduce to 3s if recovery gets too short.",
+      "The most athletic full-body EMOM in the plan."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "rss-w9-10-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Smooth transitions beat fast sloppy reps.",
+      "The most athletic full-body EMOM in the plan."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "rss-w9-10-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Very demanding. Reduce to 3s if recovery gets too short.",
+      "The most athletic full-body EMOM in the plan."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "rss-w9-10-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Smooth transitions beat fast sloppy reps.",
+      "The most athletic full-body EMOM in the plan."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "rss-w9-10-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Very demanding. Reduce to 3s if recovery gets too short.",
+      "The most athletic full-body EMOM in the plan."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "rss-w9-10-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Single-Arm Thruster",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Smooth transitions beat fast sloppy reps.",
+      "The most athletic full-body EMOM in the plan."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "rss-w9-10-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-9-10-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "burpee",
+    "name": "Burpee",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Single-Arm Farmer Carry",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "burpee",
+    "name": "Burpee",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Single-Arm Farmer Carry",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-arm-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "burpee",
+    "name": "Burpee",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Single-Arm Farmer Carry",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "rss-w9-10-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-bug-to-pullover",
+    "name": "Dead Bug to Pullover",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w9-10-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w9-10-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w9-10-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-bug-to-pullover",
+    "name": "Dead Bug to Pullover",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w9-10-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w9-10-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w9-10-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w9-10-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "runner-strength-shred-week-9-10-day-4",
+    "notes": [
+      "Controlled breathing and full-body stretch.",
+      "Focus on calves, hips, glutes, hamstrings, shoulders, and abs.",
+      "Keep the cooldown easy; this is recovery, not another work block."
+    ]
+  }
+]

@@ -1,0 +1,1010 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 420,
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "notes": [
+      "Full-body mobility and joint prep.",
+      "Focus on ankles, hamstrings, glutes, shoulders, hinge and step-up prep.",
+      "Build gradually from bodyweight movement into light kettlebell patterning."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "rss-w11-12-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "The strongest hinge complex in the plan. Keep it tidy.",
+      "A performance consolidation of hinge, clean, single-leg control, and press."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "rss-w11-12-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if form drops before the minute ends.",
+      "A performance consolidation of hinge, clean, single-leg control, and press."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "rss-w11-12-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "The strongest hinge complex in the plan. Keep it tidy.",
+      "A performance consolidation of hinge, clean, single-leg control, and press."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "rss-w11-12-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if form drops before the minute ends.",
+      "A performance consolidation of hinge, clean, single-leg control, and press."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "rss-w11-12-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "The strongest hinge complex in the plan. Keep it tidy.",
+      "A performance consolidation of hinge, clean, single-leg control, and press."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "rss-w11-12-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if form drops before the minute ends.",
+      "A performance consolidation of hinge, clean, single-leg control, and press."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "rss-w11-12-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "The strongest hinge complex in the plan. Keep it tidy.",
+      "A performance consolidation of hinge, clean, single-leg control, and press."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "rss-w11-12-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if form drops before the minute ends.",
+      "A performance consolidation of hinge, clean, single-leg control, and press."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "rss-w11-12-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "The strongest hinge complex in the plan. Keep it tidy.",
+      "A performance consolidation of hinge, clean, single-leg control, and press."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "rss-w11-12-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if form drops before the minute ends.",
+      "A performance consolidation of hinge, clean, single-leg control, and press."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 11,
+    "blockId": "rss-w11-12-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "The strongest hinge complex in the plan. Keep it tidy.",
+      "A performance consolidation of hinge, clean, single-leg control, and press."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 12,
+    "blockId": "rss-w11-12-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if form drops before the minute ends.",
+      "A performance consolidation of hinge, clean, single-leg control, and press."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "rss-w11-12-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-11-12-day-1"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-step-up",
+    "name": "Single-Leg Step-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-step-up",
+    "name": "Single-Leg Step-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift",
+    "name": "Row + Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "standing-calf-raise",
+    "name": "Standing Calf Raise",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-step-up",
+    "name": "Single-Leg Step-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-step-up",
+    "name": "Single-Leg Step-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift",
+    "name": "Row + Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "standing-calf-raise",
+    "name": "Standing Calf Raise",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-step-up",
+    "name": "Single-Leg Step-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-step-up",
+    "name": "Single-Leg Step-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift",
+    "name": "Row + Deadlift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "standing-calf-raise",
+    "name": "Standing Calf Raise",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "rss-w11-12-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "glute-bridge-march",
+    "name": "Glute Bridge March",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bent-knee-calf-raise",
+    "name": "Bent-Knee Calf Raise",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "glute-bridge-march",
+    "name": "Glute Bridge March",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bent-knee-calf-raise",
+    "name": "Bent-Knee Calf Raise",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w11-12-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "side": "left"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "runner-strength-shred-week-11-12-day-1",
+    "notes": [
+      "Controlled breathing and full-body stretch.",
+      "Focus on glutes, hamstrings, calves, hip flexors, chest, shoulders, and grip.",
+      "Keep the cooldown easy; this is recovery, not another work block."
+    ]
+  }
+]

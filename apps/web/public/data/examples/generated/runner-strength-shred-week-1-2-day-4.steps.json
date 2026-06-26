@@ -1,0 +1,882 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 420,
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "notes": [
+      "Full-body mobility and joint prep.",
+      "Focus on full-body mobility, easy swings, reverse lunges, shoulder taps, and light carries.",
+      "Build gradually from bodyweight movement into light kettlebell patterning."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side complex",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "rss-w1-2-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flow smoothly and keep enough time to reset.",
+      "A controlled full-body complex that links pull, power, press, and single-leg control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side complex",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "rss-w1-2-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Match sides; do not rush the press or lunge.",
+      "A controlled full-body complex that links pull, power, press, and single-leg control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side complex",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "rss-w1-2-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flow smoothly and keep enough time to reset.",
+      "A controlled full-body complex that links pull, power, press, and single-leg control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side complex",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "rss-w1-2-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Match sides; do not rush the press or lunge.",
+      "A controlled full-body complex that links pull, power, press, and single-leg control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side complex",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "rss-w1-2-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flow smoothly and keep enough time to reset.",
+      "A controlled full-body complex that links pull, power, press, and single-leg control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side complex",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "rss-w1-2-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Match sides; do not rush the press or lunge.",
+      "A controlled full-body complex that links pull, power, press, and single-leg control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side complex",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "rss-w1-2-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flow smoothly and keep enough time to reset.",
+      "A controlled full-body complex that links pull, power, press, and single-leg control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side complex",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "rss-w1-2-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Match sides; do not rush the press or lunge.",
+      "A controlled full-body complex that links pull, power, press, and single-leg control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side complex",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "rss-w1-2-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Flow smoothly and keep enough time to reset.",
+      "A controlled full-body complex that links pull, power, press, and single-leg control."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side complex",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "rss-w1-2-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "goblet-back-lunge",
+        "name": "Reverse Lunge",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Match sides; do not rush the press or lunge.",
+      "A controlled full-body complex that links pull, power, press, and single-leg control."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "rss-w1-2-d4-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-1-2-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-lunge",
+    "name": "Alternating Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-climber",
+    "name": "Push-Up to Climber",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-lunge",
+    "name": "Alternating Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-climber",
+    "name": "Push-Up to Climber",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "alternating-lunge",
+    "name": "Alternating Lunge",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-climber",
+    "name": "Push-Up to Climber",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "rss-w1-2-d4-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-bug-to-pullover",
+    "name": "Dead Bug to Pullover",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w1-2-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w1-2-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w1-2-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-bug-to-pullover",
+    "name": "Dead Bug to Pullover",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w1-2-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w1-2-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w1-2-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w1-2-d4-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "runner-strength-shred-week-1-2-day-4",
+    "notes": [
+      "Controlled breathing and full-body stretch.",
+      "Focus on hips, shoulders, lats, hamstrings, glutes, and abdominal wall.",
+      "Keep the cooldown easy; this is recovery, not another work block."
+    ]
+  }
+]

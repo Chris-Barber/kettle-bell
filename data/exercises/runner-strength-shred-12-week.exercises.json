@@ -1,0 +1,352 @@
+[
+  {
+    "exerciseId": "bent-knee-calf-raise",
+    "name": "Bent-Knee Calf Raise",
+    "aliases": [],
+    "movementPatterns": [
+      "calf-raise"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "calves"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Raise under control with full foot pressure.",
+      "Pause briefly at the top before lowering."
+    ],
+    "commonMistakes": [
+      "Bouncing through the ankle.",
+      "Rolling the foot outward."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "clam-shell",
+    "name": "Clam Shell",
+    "aliases": [],
+    "movementPatterns": [
+      "hip-stability",
+      "glute-activation"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "glutes",
+      "hips"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Keep the pelvis stacked and move from the hip.",
+      "Use slow controlled reps rather than range chasing."
+    ],
+    "commonMistakes": [
+      "Rolling the torso backward.",
+      "Using momentum instead of glute control."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "dead-bug",
+    "name": "Dead Bug",
+    "aliases": [],
+    "movementPatterns": [
+      "core",
+      "anti-extension"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "abs",
+      "core",
+      "hip-flexors"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Keep the lower back lightly braced to the floor.",
+      "Move opposite arm and leg slowly."
+    ],
+    "commonMistakes": [
+      "Arching the lower back.",
+      "Rushing the reach."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "glute-bridge",
+    "name": "Glute Bridge",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "glute-activation"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "glutes",
+      "hamstrings",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Drive through the heels and finish with the glutes.",
+      "Keep the ribs down and avoid overextending."
+    ],
+    "commonMistakes": [
+      "Pushing from the lower back.",
+      "Letting the knees flare wide."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "glute-bridge-march",
+    "name": "Glute Bridge March",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "glute-activation",
+      "anti-rotation"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "glutes",
+      "hamstrings",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Hold the bridge height while alternating the march.",
+      "Keep the pelvis level."
+    ],
+    "commonMistakes": [
+      "Dropping the hips between steps.",
+      "Twisting through the trunk."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "side-plank",
+    "name": "Side Plank",
+    "aliases": [],
+    "movementPatterns": [
+      "core",
+      "anti-lateral-flexion"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "obliques",
+      "shoulders",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Stack the shoulders and keep a straight line.",
+      "Breathe steadily while holding tension."
+    ],
+    "commonMistakes": [
+      "Sagging at the hips.",
+      "Rotating the chest toward the floor."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "single-leg-deadlift",
+    "name": "Single-Leg Deadlift",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "balance"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "hamstrings",
+      "glutes",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Reach long through the trailing leg and stay square at the hips.",
+      "Move slowly enough to own the balance."
+    ],
+    "commonMistakes": [
+      "Opening the hips too early.",
+      "Rounding the spine to reach lower."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "single-leg-glute-bridge",
+    "name": "Single-Leg Glute Bridge",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "glute-activation"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "glutes",
+      "hamstrings",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Drive through one heel and keep the hips level.",
+      "Control the lowering phase."
+    ],
+    "commonMistakes": [
+      "Twisting the pelvis.",
+      "Pushing through the toes instead of the heel."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "single-leg-rdl",
+    "name": "Single-Leg RDL",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "balance"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "hamstrings",
+      "glutes",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the bell close and hinge from the stance leg.",
+      "Stay patient enough to balance before standing tall."
+    ],
+    "commonMistakes": [
+      "Rotating open through the hip.",
+      "Rushing the bottom position."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "single-leg-step-up",
+    "name": "Single-Leg Step-Up",
+    "aliases": [],
+    "movementPatterns": [
+      "step-up",
+      "single-leg-strength"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Bodyweight",
+      "Step or sturdy bench"
+    ],
+    "bodyRegions": [
+      "glutes",
+      "quads",
+      "calves",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Drive through the full foot on the step.",
+      "Stand tall before lowering under control."
+    ],
+    "commonMistakes": [
+      "Pushing off too much from the trailing leg.",
+      "Collapsing the knee inward."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "standing-calf-raise",
+    "name": "Standing Calf Raise",
+    "aliases": [],
+    "movementPatterns": [
+      "calf-raise"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "calves"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Move through full ankle range under control.",
+      "Pause briefly at the top to own the position."
+    ],
+    "commonMistakes": [
+      "Bouncing through reps.",
+      "Letting the arches collapse."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  }
+]

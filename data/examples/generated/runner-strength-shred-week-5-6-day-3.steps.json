@@ -1,0 +1,683 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 420,
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "notes": [
+      "Full-body mobility and joint prep.",
+      "Focus on ankles, split-squat range, glutes, and single-leg hinge rehearsal.",
+      "Build gradually from bodyweight movement into light kettlebell patterning."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 36,
+    "round": 1,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 36,
+    "round": 1,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "double-hand-shoulder-press",
+    "name": "Double-Hand Shoulder Press",
+    "durationSeconds": 36,
+    "round": 1,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 75,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 36,
+    "round": 2,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 36,
+    "round": 2,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "double-hand-shoulder-press",
+    "name": "Double-Hand Shoulder Press",
+    "durationSeconds": 36,
+    "round": 2,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 75,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 36,
+    "round": 3,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 36,
+    "round": 3,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "double-hand-shoulder-press",
+    "name": "Double-Hand Shoulder Press",
+    "durationSeconds": 36,
+    "round": 3,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 75,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 36,
+    "round": 4,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 36,
+    "round": 4,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "double-hand-shoulder-press",
+    "name": "Double-Hand Shoulder Press",
+    "durationSeconds": 36,
+    "round": 4,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Between Rounds",
+    "durationSeconds": 75,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 4
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 36,
+    "round": 5,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "durationSeconds": 36,
+    "round": 5,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "double-hand-shoulder-press",
+    "name": "Double-Hand Shoulder Press",
+    "durationSeconds": 36,
+    "round": 5,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "rss-w5-6-d3-strength",
+    "blockType": "superset",
+    "dayId": "runner-strength-shred-week-5-6-day-3"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-deadlift",
+    "name": "Single-Leg Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-deadlift",
+    "name": "Single-Leg Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-hold-back-lunge",
+    "name": "Rack-Hold Back Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-hold-back-lunge",
+    "name": "Rack-Hold Back Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "standing-calf-raise",
+    "name": "Standing Calf Raise",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-deadlift",
+    "name": "Single-Leg Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-deadlift",
+    "name": "Single-Leg Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-hold-back-lunge",
+    "name": "Rack-Hold Back Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-hold-back-lunge",
+    "name": "Rack-Hold Back Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "standing-calf-raise",
+    "name": "Standing Calf Raise",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-deadlift",
+    "name": "Single-Leg Deadlift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-deadlift",
+    "name": "Single-Leg Deadlift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-hold-back-lunge",
+    "name": "Rack-Hold Back Lunge",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "rack-hold-back-lunge",
+    "name": "Rack-Hold Back Lunge",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "standing-calf-raise",
+    "name": "Standing Calf Raise",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "rss-w5-6-d3-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-glute-bridge",
+    "name": "Single-Leg Glute Bridge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-glute-bridge",
+    "name": "Single-Leg Glute Bridge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-glute-bridge",
+    "name": "Single-Leg Glute Bridge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-glute-bridge",
+    "name": "Single-Leg Glute Bridge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-pull-through",
+    "name": "Plank to Pull Through",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w5-6-d3-core",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "runner-strength-shred-week-5-6-day-3",
+    "notes": [
+      "Controlled breathing and full-body stretch.",
+      "Focus on quads, glutes, hamstrings, calves, shoulders, and abs.",
+      "Keep the cooldown easy; this is recovery, not another work block."
+    ]
+  }
+]

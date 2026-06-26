@@ -1,0 +1,1010 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 420,
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "notes": [
+      "Full-body mobility and joint prep.",
+      "Focus on hips, hamstrings, ankles, shoulders, and light press patterning.",
+      "Build gradually from bodyweight movement into light kettlebell patterning."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "rss-w7-8-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "A longer complex. Keep it smooth and cut reps if needed.",
+      "Higher density hinge and press complex."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "rss-w7-8-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Quality must stay high before load increases.",
+      "Higher density hinge and press complex."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "rss-w7-8-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "A longer complex. Keep it smooth and cut reps if needed.",
+      "Higher density hinge and press complex."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "rss-w7-8-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Quality must stay high before load increases.",
+      "Higher density hinge and press complex."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "rss-w7-8-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "A longer complex. Keep it smooth and cut reps if needed.",
+      "Higher density hinge and press complex."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "rss-w7-8-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Quality must stay high before load increases.",
+      "Higher density hinge and press complex."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "rss-w7-8-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "A longer complex. Keep it smooth and cut reps if needed.",
+      "Higher density hinge and press complex."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "rss-w7-8-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Quality must stay high before load increases.",
+      "Higher density hinge and press complex."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "rss-w7-8-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "A longer complex. Keep it smooth and cut reps if needed.",
+      "Higher density hinge and press complex."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "rss-w7-8-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Quality must stay high before load increases.",
+      "Higher density hinge and press complex."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 11,
+    "blockId": "rss-w7-8-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "A longer complex. Keep it smooth and cut reps if needed.",
+      "Higher density hinge and press complex."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 12,
+    "blockId": "rss-w7-8-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "targets": [
+      {
+        "exerciseId": "single-arm-swing",
+        "name": "Single-Arm Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Single-Arm Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-leg-rdl",
+        "name": "Single-Leg RDL",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "push-press",
+        "name": "Push Press",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Quality must stay high before load increases.",
+      "Higher density hinge and press complex."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "rss-w7-8-d1-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-7-8-day-1"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-step-up",
+    "name": "Single-Leg Step-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-step-up",
+    "name": "Single-Leg Step-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-shoulder-tap",
+    "name": "Plank to Shoulder Tap",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-step-up",
+    "name": "Single-Leg Step-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-step-up",
+    "name": "Single-Leg Step-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-shoulder-tap",
+    "name": "Plank to Shoulder Tap",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-step-up",
+    "name": "Single-Leg Step-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "single-leg-step-up",
+    "name": "Single-Leg Step-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "plank-to-shoulder-tap",
+    "name": "Plank to Shoulder Tap",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "rss-w7-8-d1-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "glute-bridge",
+    "name": "Glute Bridge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "standing-calf-raise",
+    "name": "Standing Calf Raise",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bent-knee-calf-raise",
+    "name": "Bent-Knee Calf Raise",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "side-plank",
+    "name": "Side Plank",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "glute-bridge",
+    "name": "Glute Bridge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "standing-calf-raise",
+    "name": "Standing Calf Raise",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bent-knee-calf-raise",
+    "name": "Bent-Knee Calf Raise",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "side-plank",
+    "name": "Side Plank",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w7-8-d1-accessory",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "runner-strength-shred-week-7-8-day-1",
+    "notes": [
+      "Controlled breathing and full-body stretch.",
+      "Focus on hamstrings, calves, glutes, hip flexors, shoulders, and trunk.",
+      "Keep the cooldown easy; this is recovery, not another work block."
+    ]
+  }
+]

@@ -1,0 +1,782 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 420,
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "notes": [
+      "Full-body mobility and joint prep.",
+      "Focus on shoulders, thoracic rotation, wrists, core bracing, and glute med activation.",
+      "Build gradually from bodyweight movement into light kettlebell patterning."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "rss-w5-6-d2-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean to Press",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "8 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Press strong, then row with a square trunk.",
+      "Upper-body density without heavy leg fatigue."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "rss-w5-6-d2-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean to Press",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "8 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Match the quality from side to side.",
+      "Upper-body density without heavy leg fatigue."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "rss-w5-6-d2-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean to Press",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "8 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Press strong, then row with a square trunk.",
+      "Upper-body density without heavy leg fatigue."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "rss-w5-6-d2-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean to Press",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "8 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Match the quality from side to side.",
+      "Upper-body density without heavy leg fatigue."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "rss-w5-6-d2-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean to Press",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "8 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Press strong, then row with a square trunk.",
+      "Upper-body density without heavy leg fatigue."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "rss-w5-6-d2-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean to Press",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "8 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Match the quality from side to side.",
+      "Upper-body density without heavy leg fatigue."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "rss-w5-6-d2-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean to Press",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "8 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Press strong, then row with a square trunk.",
+      "Upper-body density without heavy leg fatigue."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "rss-w5-6-d2-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean to Press",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "8 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Match the quality from side to side.",
+      "Upper-body density without heavy leg fatigue."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right side",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "rss-w5-6-d2-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean to Press",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "8 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Press strong, then row with a square trunk.",
+      "Upper-body density without heavy leg fatigue."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left side",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "rss-w5-6-d2-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean to Press",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Single-Arm Row",
+        "repetitions": "8 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Match the quality from side to side.",
+      "Upper-body density without heavy leg fatigue."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "rss-w5-6-d2-emom",
+    "blockType": "emom",
+    "dayId": "runner-strength-shred-week-5-6-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "seesaw-row",
+    "name": "Seesaw Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Single-Arm Farmer Carry",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Single-Arm Farmer Carry",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "seesaw-row",
+    "name": "Seesaw Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Single-Arm Farmer Carry",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Single-Arm Farmer Carry",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "seesaw-row",
+    "name": "Seesaw Row",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Single-Arm Farmer Carry",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Single-Arm Farmer Carry",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "rss-w5-6-d2-circuit",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clam-shell",
+    "name": "Clam Shell",
+    "durationSeconds": 35,
+    "round": 1,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 15,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clam-shell",
+    "name": "Clam Shell",
+    "durationSeconds": 35,
+    "round": 1,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 15,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "side-plank",
+    "name": "Side Plank",
+    "durationSeconds": 35,
+    "round": 1,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 15,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "side-plank",
+    "name": "Side Plank",
+    "durationSeconds": 35,
+    "round": 1,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 15,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clam-shell",
+    "name": "Clam Shell",
+    "durationSeconds": 35,
+    "round": 2,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 15,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clam-shell",
+    "name": "Clam Shell",
+    "durationSeconds": 35,
+    "round": 2,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 15,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "side-plank",
+    "name": "Side Plank",
+    "durationSeconds": 35,
+    "round": 2,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 15,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "side-plank",
+    "name": "Side Plank",
+    "durationSeconds": 35,
+    "round": 2,
+    "blockId": "rss-w5-6-d2-stability",
+    "blockType": "circuit",
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "side": "left"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "runner-strength-shred-week-5-6-day-2",
+    "notes": [
+      "Controlled breathing and full-body stretch.",
+      "Focus on chest, lats, shoulders, forearms, obliques, and hips.",
+      "Keep the cooldown easy; this is recovery, not another work block."
+    ]
+  }
+]
