@@ -9,7 +9,7 @@
 
 - Phase ID: shred
 
-### Week 1: Shred Week 1
+### Week 1: Weeks 1-2
 
 #### Shred Day 1
 

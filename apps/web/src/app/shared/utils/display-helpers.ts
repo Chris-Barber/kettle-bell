@@ -1,7 +1,9 @@
 import {
   Day,
+  Phase,
   EmomBlock,
   MinutePatternEntry,
+  Week,
   WorkoutBlock,
   WorkoutBlockType,
   WorkoutExerciseReference
@@ -69,6 +71,23 @@ export function formatExercisePrescription(exercise: WorkoutExerciseReference): 
 
 export function formatPhaseWeekDay(day: Day, phaseName: string, weekLabel: string): string {
   return `${phaseName} / ${weekLabel} / ${day.dayName}`;
+}
+
+export function coveredWeekCount(week: Week): number {
+  const rangeMatch = week.label.match(/weeks?\s+(\d+)\s*-\s*(\d+)/i);
+  if (rangeMatch) {
+    const start = Number.parseInt(rangeMatch[1], 10);
+    const end = Number.parseInt(rangeMatch[2], 10);
+    if (Number.isInteger(start) && Number.isInteger(end) && end >= start) {
+      return end - start + 1;
+    }
+  }
+
+  return 1;
+}
+
+export function phaseCoveredWeeks(phase: Phase): number {
+  return phase.weeks.reduce((sum, week) => sum + coveredWeekCount(week), 0);
 }
 
 export function summarizeBlock(block: WorkoutBlock): readonly string[] {

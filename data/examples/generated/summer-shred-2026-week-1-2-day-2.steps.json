@@ -1,0 +1,691 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on shoulders, chest, core, and hips."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "targets": [
+      {
+        "exerciseId": "offset-push-up",
+        "name": "Offset Push-Up",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean -> Squat",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions and quality movement.",
+      "Upper-body emphasis with hinge power and squat endurance."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "targets": [
+      {
+        "exerciseId": "offset-push-up",
+        "name": "Offset Push-Up",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean -> Squat",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce to 3 reps if you stop getting enough rest.",
+      "Upper-body emphasis with hinge power and squat endurance."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "targets": [
+      {
+        "exerciseId": "offset-push-up",
+        "name": "Offset Push-Up",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean -> Squat",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions and quality movement.",
+      "Upper-body emphasis with hinge power and squat endurance."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "targets": [
+      {
+        "exerciseId": "offset-push-up",
+        "name": "Offset Push-Up",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean -> Squat",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce to 3 reps if you stop getting enough rest.",
+      "Upper-body emphasis with hinge power and squat endurance."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "targets": [
+      {
+        "exerciseId": "offset-push-up",
+        "name": "Offset Push-Up",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean -> Squat",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions and quality movement.",
+      "Upper-body emphasis with hinge power and squat endurance."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "targets": [
+      {
+        "exerciseId": "offset-push-up",
+        "name": "Offset Push-Up",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean -> Squat",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce to 3 reps if you stop getting enough rest.",
+      "Upper-body emphasis with hinge power and squat endurance."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "targets": [
+      {
+        "exerciseId": "offset-push-up",
+        "name": "Offset Push-Up",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean -> Squat",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions and quality movement.",
+      "Upper-body emphasis with hinge power and squat endurance."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "targets": [
+      {
+        "exerciseId": "offset-push-up",
+        "name": "Offset Push-Up",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean -> Squat",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce to 3 reps if you stop getting enough rest.",
+      "Upper-body emphasis with hinge power and squat endurance."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "targets": [
+      {
+        "exerciseId": "offset-push-up",
+        "name": "Offset Push-Up",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean -> Squat",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on smooth transitions and quality movement.",
+      "Upper-body emphasis with hinge power and squat endurance."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "targets": [
+      {
+        "exerciseId": "offset-push-up",
+        "name": "Offset Push-Up",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean -> Squat",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce to 3 reps if you stop getting enough rest.",
+      "Upper-body emphasis with hinge power and squat endurance."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Crush Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Crush Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Crush Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "summer-shred-2026-week-1-2-day-2",
+    "notes": [
+      "Daily stretch and mobility.",
+      "Focus on chest, shoulders, triceps, lats, and hip flexors."
+    ]
+  }
+]

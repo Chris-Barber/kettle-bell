@@ -4,6 +4,7 @@ import { patchState, signalStore, withComputed, withMethods, withState } from '@
 import { LoadingState } from '../models/loading-state.models';
 import { Day, Phase, Programme, Week } from '../models/programme.models';
 import { ProgrammeDataService } from '../services/programme-data.service';
+import { phaseCoveredWeeks } from '../utils/display-helpers';
 
 interface ProgrammeState {
   readonly status: LoadingState;
@@ -27,7 +28,7 @@ export const ProgrammeStore = signalStore(
       phases,
       isLoading: computed(() => store.status() === 'loading'),
       isReady: computed(() => store.status() === 'ready'),
-      totalWeeks: computed(() => phases().reduce((sum: number, phase: Phase) => sum + phase.weeks.length, 0)),
+      totalWeeks: computed(() => phases().reduce((sum: number, phase: Phase) => sum + phaseCoveredWeeks(phase), 0)),
       totalDays: computed(() => phases().reduce(
         (sum: number, phase: Phase) => sum + phase.weeks.reduce(
           (weekSum: number, week: Week) => weekSum + week.days.length,

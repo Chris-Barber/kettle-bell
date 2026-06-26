@@ -1,0 +1,790 @@
+{
+  "programmeId": "kettlebell-year-programme",
+  "programmeName": "Kettlebell Year Programme",
+  "programmeType": "Kettlebell and bodyweight training",
+  "equipment": [
+    "Kettlebell",
+    "Bodyweight",
+    "Jump Rope"
+  ],
+  "phases": [
+    {
+      "phaseId": "summer-shred-2026",
+      "phaseName": "Summer Shred 2026",
+      "notes": "Summer Shred blends EMOM complexes with 40/20 conditioning circuits and keeps the source wording for exercise names while reusing stable catalogue identifiers.",
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "label": "Weeks 1-2",
+          "days": [
+            {
+              "dayId": "summer-shred-2026-week-1-2-day-1",
+              "dayName": "Summer Shred 2026 Week 1-2 Day 1",
+              "estimatedMinutes": 49,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Summer Shred 2026 Week 1-2 Day 1 Coach Video",
+                  "url": "https://youtu.be/zmpM9CWLmP4?si=fEumwKYV7fa7bulg"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Part 1 EMOM", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1.5 },
+                { "label": "Part 2 Circuit", "durationText": "15 min", "durationMinutes": 15 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~49 min", "durationMinutes": null }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Full body stretch.",
+                  "Focus on hip flexors, hamstrings, glutes, chest, and shoulders."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "summer-shred-2026-week-1-2-day-1-part-1",
+                  "name": "Clean, Squat and Swing Complex",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "restAfterBlockSeconds": 90,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Right Side Complex",
+                      "notes": "Complete the work then rest for the remainder of the minute.",
+                      "exercises": [
+                        { "exerciseId": "clean-to-press", "name": "Clean & Press", "order": 1, "repetitions": "3 total", "side": "right" },
+                        { "exerciseId": "clean-to-squat", "name": "Clean & Squat", "order": 2, "repetitions": "3 total", "side": "right" },
+                        { "exerciseId": "kettlebell-swing", "name": "Swing", "order": 3, "repetitions": "3 total", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Left Side Complex",
+                      "notes": "Reduce to 2-3 reps if recovery gets too short.",
+                      "exercises": [
+                        { "exerciseId": "clean-to-press", "name": "Clean & Press", "order": 1, "repetitions": "3 total", "side": "left" },
+                        { "exerciseId": "clean-to-squat", "name": "Clean & Squat", "order": 2, "repetitions": "3 total", "side": "left" },
+                        { "exerciseId": "kettlebell-swing", "name": "Swing", "order": 3, "repetitions": "3 total", "side": "left" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Focus on smooth transitions between the press, squat, and swing pieces.",
+                  "optional": false
+                },
+                {
+                  "id": "summer-shred-2026-week-1-2-day-1-part-2",
+                  "name": "Conditioning Circuit",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "clean-to-alternating-lunge", "name": "Dead Clean -> Lunge", "order": 1, "durationSeconds": 40, "side": "alternating", "notes": "Alternating back lunge is the written variation." },
+                    { "exerciseId": "push-up-to-climber", "name": "Push-Up -> Climber", "order": 2, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "row-to-dead-clean", "name": "Row -> Dead Clean", "order": 3, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "row-to-dead-clean", "name": "Row -> Dead Clean", "order": 4, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "skipping", "name": "Skipping", "order": 5, "durationSeconds": 40, "side": "bilateral", "notes": "Jog on the spot or plank are scale options." }
+                  ],
+                  "notes": "This block builds conditioning, core stability, and single-arm control.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Reduce reps in the EMOM complex if you start losing recovery time.",
+                "Switch the circuit to 30 seconds on and 30 seconds off if needed.",
+                "Use a lighter kettlebell and replace skipping with jogging on the spot or plank holds."
+              ],
+              "coachingNotes": [
+                "Day 1 mixes EMOM strength work with a 40/20 conditioning circuit.",
+                "The first block should feel coordinated and technically clean rather than frantic.",
+                "The second block layers conditioning on top of single-arm kettlebell control."
+              ]
+            },
+            {
+              "dayId": "summer-shred-2026-week-1-2-day-2",
+              "dayName": "Summer Shred 2026 Week 1-2 Day 2",
+              "estimatedMinutes": 46,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Summer Shred 2026 Week 1-2 Day 2 Coach Video",
+                  "url": "https://youtu.be/iHKryRTdxDU?si=oU99HX6wV48WlJDr"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Part 1 EMOM", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1.5 },
+                { "label": "Part 2 Circuit", "durationText": "15 min", "durationMinutes": 15 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~46 min", "durationMinutes": null }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on shoulders, chest, core, and hips."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on chest, shoulders, triceps, lats, and hip flexors."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "summer-shred-2026-week-1-2-day-2-part-1",
+                  "name": "Push, Hinge and Squat Complex",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "restAfterBlockSeconds": 90,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Right Side Complex",
+                      "notes": "Focus on smooth transitions and quality movement.",
+                      "exercises": [
+                        { "exerciseId": "offset-push-up", "name": "Offset Push-Up", "order": 1, "repetitions": "4 total", "side": "right" },
+                        { "exerciseId": "kettlebell-swing", "name": "Swing", "order": 2, "repetitions": "4 total", "side": "right" },
+                        { "exerciseId": "clean-to-squat", "name": "Clean -> Squat", "order": 3, "repetitions": "4 total", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Left Side Complex",
+                      "notes": "Reduce to 3 reps if you stop getting enough rest.",
+                      "exercises": [
+                        { "exerciseId": "offset-push-up", "name": "Offset Push-Up", "order": 1, "repetitions": "4 total", "side": "left" },
+                        { "exerciseId": "kettlebell-swing", "name": "Swing", "order": 2, "repetitions": "4 total", "side": "left" },
+                        { "exerciseId": "clean-to-squat", "name": "Clean -> Squat", "order": 3, "repetitions": "4 total", "side": "left" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Upper-body emphasis with hinge power and squat endurance.",
+                  "optional": false
+                },
+                {
+                  "id": "summer-shred-2026-week-1-2-day-2-part-2",
+                  "name": "Upper Body Conditioning Circuit",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean -> Push Press", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean -> Push Press", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "kettlebell-pullover", "name": "Kettlebell Pullover", "order": 3, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "crush-chest-press", "name": "Crush Press", "order": 4, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "skipping", "name": "Skipping", "order": 5, "durationSeconds": 40, "side": "bilateral", "notes": "Jog on the spot or plank are scale options." }
+                  ],
+                  "notes": "Pressing endurance, chest strength, shoulder stability, and conditioning.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Reduce reps in the EMOM complex if needed.",
+                "Use a lighter kettlebell or replace skipping with jogging on the spot or plank holds.",
+                "Take extra rest if the quality of the press or squat starts to drop."
+              ],
+              "coachingNotes": [
+                "This session leans more upper-body than Day 1 while keeping some hinge and squat work.",
+                "The EMOM should feel strong but sustainable.",
+                "The second block adds chest and shoulder volume without losing the conditioning focus."
+              ]
+            },
+            {
+              "dayId": "summer-shred-2026-week-1-2-day-3",
+              "dayName": "Summer Shred 2026 Week 1-2 Day 3",
+              "estimatedMinutes": 47,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Summer Shred 2026 Week 1-2 Day 3 Coach Video",
+                  "url": "https://youtu.be/cdOhvUNQD2E?si=CQpsi6cH5Gdfcs3y"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Part 1 EMOM", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1.5 },
+                { "label": "Part 2 Circuit", "durationText": "15 min", "durationMinutes": 15 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~47 min", "durationMinutes": null }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, ankles, glutes, hamstrings, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hip flexors, quads, glutes, hamstrings, and lower back."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "summer-shred-2026-week-1-2-day-3-part-1",
+                  "name": "Lower Body Strength Complex",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "restAfterBlockSeconds": 90,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Right Side Complex",
+                      "notes": "Prioritise smooth transitions between the deadlift, clean, and squat.",
+                      "exercises": [
+                        { "exerciseId": "kettlebell-deadlift", "name": "Deadlift", "order": 1, "repetitions": "5 total", "side": "right" },
+                        { "exerciseId": "single-arm-clean", "name": "Dead Clean", "order": 2, "repetitions": "5 total", "side": "right" },
+                        { "exerciseId": "rack-squat", "name": "Squat", "order": 3, "repetitions": "5 total", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Left Side Complex",
+                      "notes": "Reduce reps if recovery becomes too short.",
+                      "exercises": [
+                        { "exerciseId": "kettlebell-deadlift", "name": "Deadlift", "order": 1, "repetitions": "5 total", "side": "left" },
+                        { "exerciseId": "single-arm-clean", "name": "Dead Clean", "order": 2, "repetitions": "5 total", "side": "left" },
+                        { "exerciseId": "rack-squat", "name": "Squat", "order": 3, "repetitions": "5 total", "side": "left" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "This block is the most lower-body-focused strength work in the first Summer Shred wave.",
+                  "optional": false
+                },
+                {
+                  "id": "summer-shred-2026-week-1-2-day-3-part-2",
+                  "name": "Lower Body Conditioning Circuit",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "back-lunge", "name": "Back Lunge", "order": 2, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "back-lunge", "name": "Back Lunge", "order": 3, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "plank-to-shoulder-tap", "name": "Plank -> Reach", "order": 4, "durationSeconds": 40, "side": "alternating", "notes": "Shoulder tap is the written alternative." },
+                    { "exerciseId": "bike-crunch-controlled", "name": "Bike Crunch", "order": 5, "durationSeconds": 40, "side": "alternating" }
+                  ],
+                  "notes": "Conditioning, single-leg stability, and core endurance.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Reduce reps in the EMOM complex if recovery becomes too short.",
+                "Switch the circuit to 30 seconds on and 30 seconds off if needed.",
+                "Use a lighter kettlebell or take extra rest between blocks."
+              ],
+              "coachingNotes": [
+                "This is the most lower-body-focused session in the first Summer Shred block.",
+                "The EMOM builds leg strength, hip power, and clean technique.",
+                "The circuit then adds lower-body conditioning and anti-rotation core work."
+              ]
+            },
+            {
+              "dayId": "summer-shred-2026-week-1-2-day-4",
+              "dayName": "Summer Shred 2026 Week 1-2 Day 4",
+              "estimatedMinutes": 44,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Summer Shred 2026 Week 1-2 Day 4 Coach Video",
+                  "url": "https://youtu.be/P0kODa_NlkE?si=UKnFoUcAODq5Q-CE"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Part 1 EMOM", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1.5 },
+                { "label": "Part 2 Circuit", "durationText": "15 min", "durationMinutes": 15 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~44 min", "durationMinutes": null }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, core, and ankles."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hip flexors, hamstrings, shoulders, chest, and core."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "summer-shred-2026-week-1-2-day-4-part-1",
+                  "name": "Row, Clean and Thruster Complex",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "restAfterBlockSeconds": 90,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Right Side Complex",
+                      "notes": "Focus on fluid transitions between the row, clean, and thruster.",
+                      "exercises": [
+                        { "exerciseId": "single-arm-row", "name": "Row", "order": 1, "repetitions": "3-4 total", "side": "right" },
+                        { "exerciseId": "single-arm-clean", "name": "Clean", "order": 2, "repetitions": "3-4 total", "side": "right" },
+                        { "exerciseId": "single-arm-thruster", "name": "Thruster", "order": 3, "repetitions": "3-4 total", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Left Side Complex",
+                      "notes": "Reduce reps if you begin losing recovery time.",
+                      "exercises": [
+                        { "exerciseId": "single-arm-row", "name": "Row", "order": 1, "repetitions": "3-4 total", "side": "left" },
+                        { "exerciseId": "single-arm-clean", "name": "Clean", "order": 2, "repetitions": "3-4 total", "side": "left" },
+                        { "exerciseId": "single-arm-thruster", "name": "Thruster", "order": 3, "repetitions": "3-4 total", "side": "left" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "This is the most athletic and conditioning-oriented complex in Weeks 1-2.",
+                  "optional": false
+                },
+                {
+                  "id": "summer-shred-2026-week-1-2-day-4-part-2",
+                  "name": "Conditioning Circuit",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "walkout-push-up", "name": "Walkout Push-Up", "order": 2, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "forward-lunge", "name": "Forward Lunge", "order": 3, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "walking-plank", "name": "Walking Plank", "order": 4, "durationSeconds": 40, "side": "alternating", "notes": "Standard plank is the scale option." },
+                    { "exerciseId": "skipping", "name": "Skipping", "order": 5, "durationSeconds": 40, "side": "bilateral", "notes": "Jog on the spot or plank are scale options." }
+                  ],
+                  "notes": "Conditioning, core stability, and lower-body endurance under fatigue.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Reduce complex reps from 4 to 3 if needed.",
+                "Switch the circuit to 30 seconds on and 30 seconds off or use a lighter kettlebell.",
+                "Replace skipping with jogging on the spot or plank holds if needed."
+              ],
+              "coachingNotes": [
+                "This day combines pulling strength, explosive power, and full-body endurance.",
+                "The complex should stay technically clean rather than rushed.",
+                "The second block is intentionally athletic and conditioning-focused."
+              ]
+            }
+          ]
+        },
+        {
+          "weekNumber": 3,
+          "label": "Weeks 3-4",
+          "days": [
+            {
+              "dayId": "summer-shred-2026-week-3-4-day-1",
+              "dayName": "Summer Shred 2026 Week 3-4 Day 1",
+              "estimatedMinutes": 34,
+              "intensity": "80% max effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Summer Shred 2026 Week 3-4 Day 1 Coach Video",
+                  "url": "https://youtu.be/mIXOfTVv5lE?si=cv5VDIDEJv1gZmiT"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-Up & Mobility", "durationText": "Controlled prep", "durationMinutes": null },
+                { "label": "Part 1", "durationText": "10 min EMOM Complex", "durationMinutes": 10 },
+                { "label": "Part 2", "durationText": "40/20 Conditioning Circuit", "durationMinutes": 15 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "34 min", "durationMinutes": 34 }
+              ],
+              "warmup": {
+                "durationMinutes": 0,
+                "notes": [
+                  "Full-body mobility.",
+                  "Prepare shoulders, hips, hamstrings, and core."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Full body stretch.",
+                  "Focus on shoulders, hamstrings, hips, glutes, lower back, and quads."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "summer-shred-2026-week-3-4-day-1-part-1",
+                  "name": "10 Minute EMOM Complex",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Right Side Complex",
+                      "notes": "Aim to finish with enough time to breathe and reset.",
+                      "exercises": [
+                        { "exerciseId": "half-snatch", "name": "Half Snatch", "order": 1, "repetitions": "4 total", "side": "right" },
+                        { "exerciseId": "push-press", "name": "Push Press", "order": 2, "repetitions": "4 total", "side": "right" },
+                        { "exerciseId": "single-arm-row", "name": "Row", "order": 3, "repetitions": "4 total", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Left Side Complex",
+                      "notes": "Scale down to 3 reps per movement if needed.",
+                      "exercises": [
+                        { "exerciseId": "half-snatch", "name": "Half Snatch", "order": 1, "repetitions": "4 total", "side": "left" },
+                        { "exerciseId": "push-press", "name": "Push Press", "order": 2, "repetitions": "4 total", "side": "left" },
+                        { "exerciseId": "single-arm-row", "name": "Row", "order": 3, "repetitions": "4 total", "side": "left" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Strong but sustainable EMOM work.",
+                  "optional": false
+                },
+                {
+                  "id": "summer-shred-2026-week-3-4-day-1-part-2",
+                  "name": "15 Minute Conditioning Block",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "burpee", "name": "Burpee", "order": 2, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "goblet-squat", "name": "Goblet Squat", "order": 3, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "butterfly-sit-up", "name": "Butterfly Sit-Up", "order": 4, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "skipping", "name": "Skipping", "order": 5, "durationSeconds": 40, "side": "bilateral", "notes": "Jog on the spot or plank are scale options." }
+                  ],
+                  "notes": "Consistent effort across all three rounds matters more than sprinting.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Scale the EMOM down to 3 reps per movement if needed.",
+                "Adjust reps or rest time where needed and keep the session controlled.",
+                "Swap skipping for jogging on the spot or plank if needed."
+              ],
+              "coachingNotes": [
+                "The EMOM should feel smooth and technically clean at about 80 percent effort.",
+                "The conditioning block is about repeatable output across all three rounds.",
+                "This session blends power, pull strength, and aerobic conditioning."
+              ]
+            },
+            {
+              "dayId": "summer-shred-2026-week-3-4-day-2",
+              "dayName": "Summer Shred 2026 Week 3-4 Day 2",
+              "estimatedMinutes": 39,
+              "intensity": "80% max effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Summer Shred 2026 Week 3-4 Day 2 Coach Video",
+                  "url": "https://youtu.be/58eV3LGQZco?si=UJ-BcWzn7HhpJoc5"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-Up & Mobility", "durationText": "Controlled prep", "durationMinutes": null },
+                { "label": "Part 1", "durationText": "10 min EMOM Complex", "durationMinutes": 10 },
+                { "label": "Part 2", "durationText": "40/20 Conditioning Circuit", "durationMinutes": 15 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "39 min", "durationMinutes": 39 }
+              ],
+              "warmup": {
+                "durationMinutes": 0,
+                "notes": [
+                  "Full-body mobility.",
+                  "Prepare hips, knees, ankles, shoulders, and core."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Full body stretch.",
+                  "Focus on quads, hamstrings, glutes, hips, lower back, and shoulders."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "summer-shred-2026-week-3-4-day-2-part-1",
+                  "name": "10 Minute EMOM Complex",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Lower Body Kettlebell Complex",
+                      "notes": "If skipping affects the quality of the complex, use the even minutes as full rest.",
+                      "exercises": [
+                        { "exerciseId": "clean-to-squat", "name": "Clean + Squat", "order": 1, "repetitions": "2-3 total", "side": "right" },
+                        { "exerciseId": "single-arm-thruster", "name": "Thruster", "order": 2, "repetitions": "2-3 total", "side": "right" },
+                        { "exerciseId": "clean-to-squat", "name": "Clean + Squat", "order": 3, "repetitions": "2-3 total", "side": "left" },
+                        { "exerciseId": "single-arm-thruster", "name": "Thruster", "order": 4, "repetitions": "2-3 total", "side": "left" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Skipping or Rest",
+                      "notes": "Use 40-60 seconds of skipping or take full rest.",
+                      "exercises": [
+                        { "exerciseId": "skipping", "name": "Skipping", "order": 1, "durationSeconds": 50, "side": "bilateral", "notes": "Source range is 40-60 seconds." }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Alternate the lower-body kettlebell complex with skipping or rest.",
+                  "optional": false
+                },
+                {
+                  "id": "summer-shred-2026-week-3-4-day-2-part-2",
+                  "name": "15 Minute Conditioning Block",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "goblet-back-lunge", "name": "Goblet Back Lunge", "order": 1, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "kettlebell-swing", "name": "Hand-to-Hand Swing", "order": 2, "durationSeconds": 40, "side": "bilateral", "notes": "Hand-to-hand swing variation." },
+                    { "exerciseId": "gun-slinger-right", "name": "Gun Slinger", "order": 3, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "gun-slinger-left", "name": "Gun Slinger", "order": 4, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "deep-squat-to-bicep-curl", "name": "Deep Squat Curl", "order": 5, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Consistent movement quality matters more than chasing speed.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Scale down to 2 reps per exercise in the complex if needed.",
+                "Use the even minutes as rest if skipping causes your form to break down.",
+                "Keep the session challenging but controlled."
+              ],
+              "coachingNotes": [
+                "The complex builds squat depth, overhead stability, and coordination under fatigue.",
+                "The second block layers lower-body conditioning with rotational control.",
+                "This is a strong lower-body-and-core complement to Week 3-4 Day 1."
+              ]
+            },
+            {
+              "dayId": "summer-shred-2026-week-3-4-day-3",
+              "dayName": "Summer Shred 2026 Week 3-4 Day 3",
+              "estimatedMinutes": 52,
+              "intensity": "80% max effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Summer Shred 2026 Week 3-4 Day 3 Coach Video",
+                  "url": "https://youtu.be/clT0tjfEoqw?si=d3XL8d4LEoSYVMMZ"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-Up & Mobility", "durationText": "Controlled prep", "durationMinutes": null },
+                { "label": "Part 1", "durationText": "10 min EMOM Complex", "durationMinutes": 10 },
+                { "label": "Part 2", "durationText": "40/20 Core & Carry Circuit", "durationMinutes": 15 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "52 min", "durationMinutes": 52 }
+              ],
+              "warmup": {
+                "durationMinutes": 0,
+                "notes": [
+                  "Full-body mobility.",
+                  "Prepare shoulders, hips, hamstrings, back, and core."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on shoulders, lats, upper back, hips, hamstrings, glutes, and lower back."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "summer-shred-2026-week-3-4-day-3-part-1",
+                  "name": "10 Minute EMOM Complex",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Right Side Complex",
+                      "notes": "Prioritise clean form over speed.",
+                      "exercises": [
+                        { "exerciseId": "single-arm-row", "name": "Bent-Over Row", "order": 1, "repetitions": "4-5 total", "side": "right" },
+                        { "exerciseId": "single-arm-clean", "name": "Clean", "order": 2, "repetitions": "4-5 total", "side": "right" },
+                        { "exerciseId": "single-arm-thruster", "name": "Thruster", "order": 3, "repetitions": "4-5 total", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Left Side Complex",
+                      "notes": "Scale down to 3-4 reps per exercise if needed.",
+                      "exercises": [
+                        { "exerciseId": "single-arm-row", "name": "Bent-Over Row", "order": 1, "repetitions": "4-5 total", "side": "left" },
+                        { "exerciseId": "single-arm-clean", "name": "Clean", "order": 2, "repetitions": "4-5 total", "side": "left" },
+                        { "exerciseId": "single-arm-thruster", "name": "Thruster", "order": 3, "repetitions": "4-5 total", "side": "left" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Strict rows, sharp cleans, and powerful thrusters.",
+                  "optional": false
+                },
+                {
+                  "id": "summer-shred-2026-week-3-4-day-3-part-2",
+                  "name": "15 Minute Core and Carry Conditioning Block",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "plank-to-pull-through", "name": "Plank to Pull Through", "order": 1, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "dead-bug-to-pullover", "name": "Dead Bug + Pull Over", "order": 2, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "butterfly-sit-up", "name": "Butterfly Sit-Up", "order": 3, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "farmer-carry", "name": "Single-Arm Farmer Walk", "order": 4, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "farmer-carry", "name": "Single-Arm Farmer Walk", "order": 5, "durationSeconds": 40, "side": "left" }
+                  ],
+                  "notes": "Farmer walk can be done walking, marching on the spot, or standing tall and braced if space is limited.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Scale down to 3-4 reps per exercise in the complex if needed.",
+                "Keep the session technically clean rather than rushing to beat the minute.",
+                "Move with control in the core block instead of trying to maximize reps."
+              ],
+              "coachingNotes": [
+                "The row, clean, and thruster complex is demanding enough that pacing matters.",
+                "The second block shifts into anti-rotation, trunk stiffness, and loaded carry work.",
+                "During farmer walks, brace hard and avoid leaning to one side."
+              ]
+            },
+            {
+              "dayId": "summer-shred-2026-week-3-4-day-4",
+              "dayName": "Summer Shred 2026 Week 3-4 Day 4",
+              "estimatedMinutes": 50,
+              "intensity": "80% max effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Summer Shred 2026 Week 3-4 Day 4 Coach Video",
+                  "url": "https://youtu.be/iXsJusqxbwA?si=QizGCQ1UGXC2sKWq"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-Up & Mobility", "durationText": "Controlled prep", "durationMinutes": null },
+                { "label": "Part 1", "durationText": "10 min EMOM Upper Body Strength & Power Complex", "durationMinutes": 10 },
+                { "label": "Part 2", "durationText": "40/20 Upper Body Conditioning Circuit", "durationMinutes": 15 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "50 min", "durationMinutes": 50 }
+              ],
+              "warmup": {
+                "durationMinutes": 0,
+                "notes": [
+                  "Full-body mobility.",
+                  "Prepare shoulders, chest, wrists, hips, hamstrings, and core."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on shoulders, chest, lats, upper back, hips, hamstrings, and lower back."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "summer-shred-2026-week-3-4-day-4-part-1",
+                  "name": "10 Minute EMOM Upper Body Strength and Power Complex",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Right Side Complex",
+                      "notes": "Keep the push-ups controlled and the kettlebell reps sharp.",
+                      "exercises": [
+                        { "exerciseId": "offset-push-up", "name": "Offset Push-Up", "order": 1, "repetitions": "3-4 total", "side": "right" },
+                        { "exerciseId": "single-arm-clean", "name": "Clean", "order": 2, "repetitions": "3-4 total", "side": "right" },
+                        { "exerciseId": "half-snatch", "name": "Half Snatch", "order": 3, "repetitions": "3-4 total", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Left Side Complex",
+                      "notes": "Scale between 3 and 5 reps per exercise depending on ability.",
+                      "exercises": [
+                        { "exerciseId": "offset-push-up", "name": "Offset Push-Up", "order": 1, "repetitions": "3-4 total", "side": "left" },
+                        { "exerciseId": "single-arm-clean", "name": "Clean", "order": 2, "repetitions": "3-4 total", "side": "left" },
+                        { "exerciseId": "half-snatch", "name": "Half Snatch", "order": 3, "repetitions": "3-4 total", "side": "left" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Strong, controlled, and technically clean upper-body power work.",
+                  "optional": false
+                },
+                {
+                  "id": "summer-shred-2026-week-3-4-day-4-part-2",
+                  "name": "15 Minute Upper Body Conditioning Block",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "clean-to-waiter-press", "name": "Clean to Waiter Press", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "clean-to-waiter-press", "name": "Clean to Waiter Press", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "split-stance-row", "name": "Split Stance Row", "order": 3, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "split-stance-row", "name": "Split Stance Row", "order": 4, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "skipping", "name": "Skipping", "order": 5, "durationSeconds": 40, "side": "bilateral", "notes": "Jog on the spot or plank are scale options." }
+                  ],
+                  "notes": "Upper-body conditioning with overhead stability and controlled pulling.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Scale between 3 and 5 reps per exercise depending on ability.",
+                "Drop reps if you are struggling to get enough rest before the next minute starts.",
+                "Use the skipping station as conditioning or swap it out if it compromises recovery."
+              ],
+              "coachingNotes": [
+                "Keep the offset push-ups strict, the cleans crisp, and the half snatches clean overhead.",
+                "Avoid rushing the waiter press and stabilize the kettlebell before finishing each rep.",
+                "This day closes the phase with a strong upper-body conditioning emphasis."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -15,7 +15,7 @@ Pop-Location
 
 Use `npm run build` inside `apps/web` to produce a production build.
 
-The app automatically runs `npm run sync:data` before `start`, `start:host`, `build`, and `watch`. That script copies the repo JSON into `apps/web/public/data` because Angular cannot serve assets from outside the app workspace.
+The app automatically runs `npm run sync:data` before `start`, `start:host`, `build`, and `watch`. That script copies the repo JSON into `apps/web/public/data` because Angular cannot serve assets from outside the app workspace. It also writes `public/data/programmes/manifest.json` so the app can discover all imported programme JSON files automatically.
 
 `start:host` binds to `0.0.0.0` so you can open the dev server from another device on the same network.
 

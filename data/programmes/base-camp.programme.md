@@ -9,7 +9,7 @@
 
 - Phase ID: base-camp
 
-### Week 1: Base Camp Week 1
+### Week 1: Weeks 1-2
 
 #### Base Camp Day 1
 

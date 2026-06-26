@@ -1,5 +1,446 @@
 [
   {
+    "exerciseId": "ballistic-row",
+    "name": "Ballistic Row",
+    "aliases": [],
+    "movementPatterns": [
+      "row",
+      "ballistic"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "upper-back",
+      "lats",
+      "core",
+      "posterior-chain"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Drive the row with intent but keep the torso quiet.",
+      "Stay hinged and let the back finish the pull instead of snapping upright."
+    ],
+    "commonMistakes": [
+      "Turning the rep into a shrug.",
+      "Using the lower back to create speed."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026"
+    ],
+    "usageCount": 1,
+    "firstSeenPhase": "april-2026"
+  },
+  {
+    "exerciseId": "bulgarian-split-squat",
+    "name": "Bulgarian Split Squat",
+    "aliases": [],
+    "movementPatterns": [
+      "split-squat"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the front foot rooted and control the descent.",
+      "Stay tall through the torso instead of folding over the front thigh."
+    ],
+    "commonMistakes": [
+      "Letting the front knee cave inward.",
+      "Bouncing out of the bottom instead of staying controlled."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026"
+    ],
+    "usageCount": 2,
+    "firstSeenPhase": "april-2026"
+  },
+  {
+    "exerciseId": "clean-squat-press",
+    "name": "Clean Squat Press",
+    "aliases": [
+      "Cluster"
+    ],
+    "movementPatterns": [
+      "clean",
+      "squat",
+      "press"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "legs",
+      "glutes",
+      "shoulders",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Move from clean to squat to press as one smooth sequence.",
+      "Stay braced so the press finishes from a strong rack."
+    ],
+    "commonMistakes": [
+      "Rushing the transition out of the squat.",
+      "Pressing with the ribs flared after the clean."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026"
+    ],
+    "usageCount": 2,
+    "firstSeenPhase": "april-2026"
+  },
+  {
+    "exerciseId": "horn-row",
+    "name": "Horn Row",
+    "aliases": [],
+    "movementPatterns": [
+      "row"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "upper-back",
+      "lats",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Stay hinged and pull with the elbows without twisting the chest.",
+      "Move the bell under control rather than yanking it upward.",
+      "Stay hinged and pull with the elbows.",
+      "Move the bell under control."
+    ],
+    "commonMistakes": [
+      "Standing up between reps.",
+      "Using momentum instead of a clean row."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026",
+      "june-2026"
+    ],
+    "usageCount": 2,
+    "firstSeenPhase": "april-2026"
+  },
+  {
+    "exerciseId": "mountain-climber-twist",
+    "name": "Mountain Climber Twist",
+    "aliases": [],
+    "movementPatterns": [
+      "core",
+      "conditioning",
+      "anti-rotation"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "core",
+      "shoulders",
+      "obliques"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Drive the knee across without bouncing the hips around.",
+      "Keep the shoulders over the hands and the trunk braced."
+    ],
+    "commonMistakes": [
+      "Twisting through the lower back instead of the torso.",
+      "Shortening the range just to move faster."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026"
+    ],
+    "usageCount": 1,
+    "firstSeenPhase": "april-2026"
+  },
+  {
+    "exerciseId": "plank-jacks",
+    "name": "Plank Jacks",
+    "aliases": [],
+    "movementPatterns": [
+      "plank",
+      "core",
+      "conditioning"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "core",
+      "shoulders",
+      "hips"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the shoulders stacked and the hips quiet.",
+      "Jump the feet only as wide as you can without losing the plank."
+    ],
+    "commonMistakes": [
+      "Piking the hips up.",
+      "Letting the lower back sag under fatigue."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026"
+    ],
+    "usageCount": 1,
+    "firstSeenPhase": "april-2026"
+  },
+  {
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "aliases": [
+      "Jump Rope"
+    ],
+    "movementPatterns": [
+      "conditioning"
+    ],
+    "equipment": [
+      "Jump Rope",
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "calves",
+      "cardio",
+      "coordination"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Stay light and rhythmic instead of turning it into a sprint.",
+      "Use it as steady breathing-reset cardio when fatigue rises.",
+      "Stay light and rhythmic.",
+      "Use it as steady breathing-reset cardio rather than a sprint."
+    ],
+    "commonMistakes": [
+      "Jumping too high and wasting energy.",
+      "Tensing the shoulders while the rope speed climbs."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [
+      {
+        "name": "Jumping jacks"
+      },
+      {
+        "name": "Mountain climbers"
+      },
+      {
+        "name": "Jog on the spot"
+      },
+      {
+        "name": "Plank"
+      }
+    ],
+    "usedInPhases": [
+      "april-2026",
+      "may-2026",
+      "summer-shred-2026"
+    ],
+    "usageCount": 16,
+    "firstSeenPhase": "april-2026"
+  },
+  {
+    "exerciseId": "staggered-deadlift",
+    "name": "Staggered Deadlift",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "posterior-chain",
+      "glutes",
+      "hamstrings",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Shift most of the load into the front leg while keeping both feet connected.",
+      "Hinge from the hips and keep the bell close to the body."
+    ],
+    "commonMistakes": [
+      "Turning it into a squat.",
+      "Letting the back round as the bell lowers."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026"
+    ],
+    "usageCount": 2,
+    "firstSeenPhase": "april-2026"
+  },
+  {
+    "exerciseId": "suitcase-offset-march",
+    "name": "Suitcase Offset March",
+    "aliases": [],
+    "movementPatterns": [
+      "carry",
+      "march",
+      "anti-rotation"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "core",
+      "obliques",
+      "grip",
+      "hips"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Stand tall and resist the kettlebell pulling you off-center.",
+      "March slowly enough to keep the ribs stacked over the pelvis."
+    ],
+    "commonMistakes": [
+      "Leaning away from the load.",
+      "Turning the march into fast uncontrolled steps."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026"
+    ],
+    "usageCount": 2,
+    "firstSeenPhase": "april-2026"
+  },
+  {
+    "exerciseId": "swing-to-squat",
+    "name": "Swing to Squat",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "squat",
+      "ballistic"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "legs",
+      "glutes",
+      "core",
+      "posterior-chain"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Finish the swing before settling into the squat.",
+      "Stay braced through the transition instead of collapsing into the rack."
+    ],
+    "commonMistakes": [
+      "Rushing from the hinge into the squat.",
+      "Letting the bell pull the torso forward."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026"
+    ],
+    "usageCount": 2,
+    "firstSeenPhase": "april-2026"
+  },
+  {
+    "exerciseId": "t-push-up",
+    "name": "T Push-Up",
+    "aliases": [],
+    "movementPatterns": [
+      "push-up",
+      "rotation",
+      "anti-rotation"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "chest",
+      "shoulders",
+      "core",
+      "obliques"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Earn the rotation by finishing a clean push-up first.",
+      "Open into the side plank under control and keep the shoulders stacked."
+    ],
+    "commonMistakes": [
+      "Rushing the rotation and losing the plank.",
+      "Letting the supporting shoulder collapse."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026"
+    ],
+    "usageCount": 1,
+    "firstSeenPhase": "april-2026"
+  },
+  {
     "exerciseId": "alternating-dead-clean",
     "name": "Alternating Dead Clean",
     "aliases": [],
@@ -138,10 +579,12 @@
       "april-2026",
       "base-camp",
       "build-burn",
+      "june-2026",
       "may-2026",
-      "shred"
+      "shred",
+      "summer-shred-2026"
     ],
-    "usageCount": 9,
+    "usageCount": 12,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -174,9 +617,11 @@
       "april-2026",
       "base-camp",
       "build-burn",
-      "may-2026"
+      "june-2026",
+      "may-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 6,
+    "usageCount": 9,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -212,10 +657,11 @@
       "april-2026",
       "base-camp",
       "build-burn",
+      "june-2026",
       "may-2026",
       "shred"
     ],
-    "usageCount": 6,
+    "usageCount": 7,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -281,9 +727,10 @@
     "variations": [],
     "usedInPhases": [
       "base-camp",
-      "build-burn"
+      "build-burn",
+      "summer-shred-2026"
     ],
-    "usageCount": 3,
+    "usageCount": 4,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -316,9 +763,11 @@
     "usedInPhases": [
       "base-camp",
       "build-burn",
-      "shred"
+      "june-2026",
+      "shred",
+      "summer-shred-2026"
     ],
-    "usageCount": 7,
+    "usageCount": 11,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -352,10 +801,12 @@
       "april-2026",
       "base-camp",
       "build-burn",
+      "june-2026",
       "may-2026",
-      "shred"
+      "shred",
+      "summer-shred-2026"
     ],
-    "usageCount": 11,
+    "usageCount": 15,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -379,7 +830,8 @@
     "difficulty": "intermediate",
     "coachingCues": [
       "Keep the ribs down.",
-      "Rotate through the thoracic spine, not the lower back."
+      "Rotate through the thoracic spine, not the lower back.",
+      "Rotate through the thoracic spine rather than the lower back."
     ],
     "commonMistakes": [],
     "media": {
@@ -390,9 +842,11 @@
     "variations": [],
     "usedInPhases": [
       "base-camp",
-      "build-burn"
+      "build-burn",
+      "june-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 2,
+    "usageCount": 4,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -416,7 +870,8 @@
     "difficulty": "intermediate",
     "coachingCues": [
       "Keep the ribs down.",
-      "Rotate through the thoracic spine, not the lower back."
+      "Rotate through the thoracic spine, not the lower back.",
+      "Rotate through the thoracic spine rather than the lower back."
     ],
     "commonMistakes": [],
     "media": {
@@ -427,9 +882,11 @@
     "variations": [],
     "usedInPhases": [
       "base-camp",
-      "build-burn"
+      "build-burn",
+      "june-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 2,
+    "usageCount": 4,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -463,9 +920,10 @@
     "usedInPhases": [
       "base-camp",
       "build-burn",
-      "may-2026"
+      "may-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 6,
+    "usageCount": 7,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -539,10 +997,12 @@
       "april-2026",
       "base-camp",
       "build-burn",
+      "june-2026",
       "may-2026",
-      "shred"
+      "shred",
+      "summer-shred-2026"
     ],
-    "usageCount": 21,
+    "usageCount": 33,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -613,10 +1073,12 @@
       "april-2026",
       "base-camp",
       "build-burn",
+      "june-2026",
       "may-2026",
-      "shred"
+      "shred",
+      "summer-shred-2026"
     ],
-    "usageCount": 6,
+    "usageCount": 9,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -647,9 +1109,10 @@
     },
     "variations": [],
     "usedInPhases": [
-      "base-camp"
+      "base-camp",
+      "summer-shred-2026"
     ],
-    "usageCount": 1,
+    "usageCount": 2,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -684,10 +1147,11 @@
       "april-2026",
       "base-camp",
       "build-burn",
+      "june-2026",
       "may-2026",
       "shred"
     ],
-    "usageCount": 12,
+    "usageCount": 15,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -721,9 +1185,10 @@
     },
     "variations": [],
     "usedInPhases": [
-      "base-camp"
+      "base-camp",
+      "june-2026"
     ],
-    "usageCount": 1,
+    "usageCount": 2,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -757,9 +1222,10 @@
     },
     "variations": [],
     "usedInPhases": [
-      "base-camp"
+      "base-camp",
+      "june-2026"
     ],
-    "usageCount": 1,
+    "usageCount": 2,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -794,443 +1260,11 @@
       "april-2026",
       "base-camp",
       "build-burn",
+      "june-2026",
       "shred"
     ],
-    "usageCount": 6,
+    "usageCount": 7,
     "firstSeenPhase": "base-camp"
-  },
-  {
-    "exerciseId": "alternating-lunge",
-    "name": "Alternating Lunge",
-    "aliases": [],
-    "movementPatterns": [
-      "lunge"
-    ],
-    "equipment": [
-      "Bodyweight"
-    ],
-    "bodyRegions": [
-      "legs",
-      "glutes",
-      "core"
-    ],
-    "difficulty": "beginner",
-    "coachingCues": [
-      "Move smoothly rather than rushing.",
-      "Alternate sides under control."
-    ],
-    "commonMistakes": [],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026",
-      "build-burn",
-      "shred"
-    ],
-    "usageCount": 5,
-    "firstSeenPhase": "shred"
-  },
-  {
-    "exerciseId": "clean-to-waiter-press",
-    "name": "Clean to Waiter Press",
-    "aliases": [
-      "Clean to Waiter Press"
-    ],
-    "movementPatterns": [
-      "clean",
-      "vertical-push",
-      "shoulder-stability"
-    ],
-    "equipment": [
-      "Kettlebell"
-    ],
-    "bodyRegions": [
-      "shoulders",
-      "triceps",
-      "core"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Press slowly and under control.",
-      "Let shoulder stability set the pace."
-    ],
-    "commonMistakes": [],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026",
-      "shred"
-    ],
-    "usageCount": 4,
-    "firstSeenPhase": "shred"
-  },
-  {
-    "exerciseId": "dead-clean-to-push-press",
-    "name": "Dead Clean to Push Press",
-    "aliases": [],
-    "movementPatterns": [
-      "hinge",
-      "clean",
-      "vertical-push",
-      "power"
-    ],
-    "equipment": [
-      "Kettlebell"
-    ],
-    "bodyRegions": [
-      "shoulders",
-      "legs",
-      "core"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Alternate arms naturally to stay balanced.",
-      "Keep each clean and press smooth rather than rushed."
-    ],
-    "commonMistakes": [],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026",
-      "shred"
-    ],
-    "usageCount": 8,
-    "firstSeenPhase": "shred"
-  },
-  {
-    "exerciseId": "deep-squat-to-bicep-curl",
-    "name": "Deep Squat to Bicep Curl",
-    "aliases": [],
-    "movementPatterns": [
-      "squat",
-      "curl"
-    ],
-    "equipment": [
-      "Kettlebell"
-    ],
-    "bodyRegions": [
-      "legs",
-      "biceps",
-      "core"
-    ],
-    "difficulty": "beginner",
-    "coachingCues": [
-      "Stay tall in the squat.",
-      "Curl smoothly without losing trunk position."
-    ],
-    "commonMistakes": [],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "build-burn",
-      "shred"
-    ],
-    "usageCount": 4,
-    "firstSeenPhase": "shred"
-  },
-  {
-    "exerciseId": "offset-push-up",
-    "name": "Offset Push-Up",
-    "aliases": [],
-    "movementPatterns": [
-      "horizontal-push",
-      "anti-rotation"
-    ],
-    "equipment": [
-      "Bodyweight"
-    ],
-    "bodyRegions": [
-      "chest",
-      "shoulders",
-      "triceps",
-      "core"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Stay tight through the core.",
-      "Avoid hip rotation as the offset side changes."
-    ],
-    "commonMistakes": [],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026",
-      "build-burn",
-      "shred"
-    ],
-    "usageCount": 8,
-    "firstSeenPhase": "shred"
-  },
-  {
-    "exerciseId": "plank",
-    "name": "Plank",
-    "aliases": [],
-    "movementPatterns": [
-      "plank",
-      "anti-extension"
-    ],
-    "equipment": [
-      "Bodyweight"
-    ],
-    "bodyRegions": [
-      "core",
-      "shoulders"
-    ],
-    "difficulty": "beginner",
-    "coachingCues": [
-      "Keep the position quiet with no hip sag.",
-      "Breathe without holding tension in the face and neck."
-    ],
-    "commonMistakes": [],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026",
-      "build-burn",
-      "shred"
-    ],
-    "usageCount": 6,
-    "firstSeenPhase": "shred"
-  },
-  {
-    "exerciseId": "row-staggered-deadlift",
-    "name": "Row + Staggered Deadlift",
-    "aliases": [],
-    "movementPatterns": [
-      "hinge",
-      "horizontal-pull"
-    ],
-    "equipment": [
-      "Kettlebell"
-    ],
-    "bodyRegions": [
-      "back",
-      "posterior-chain",
-      "grip"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Stay stable through the stance.",
-      "Keep the hinge while you row and reset."
-    ],
-    "commonMistakes": [],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "build-burn",
-      "may-2026",
-      "shred"
-    ],
-    "usageCount": 5,
-    "firstSeenPhase": "shred"
-  },
-  {
-    "exerciseId": "single-arm-clean",
-    "name": "Single-Arm Clean",
-    "aliases": [],
-    "movementPatterns": [
-      "hinge",
-      "clean",
-      "power"
-    ],
-    "equipment": [
-      "Kettlebell"
-    ],
-    "bodyRegions": [
-      "posterior-chain",
-      "shoulders",
-      "core"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Keep the bell path tight.",
-      "Receive the bell smoothly in the rack."
-    ],
-    "commonMistakes": [],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026",
-      "build-burn",
-      "may-2026",
-      "shred"
-    ],
-    "usageCount": 16,
-    "firstSeenPhase": "shred"
-  },
-  {
-    "exerciseId": "single-arm-row",
-    "name": "Single-Arm Row",
-    "aliases": [],
-    "movementPatterns": [
-      "horizontal-pull"
-    ],
-    "equipment": [
-      "Kettlebell"
-    ],
-    "bodyRegions": [
-      "back",
-      "grip",
-      "core"
-    ],
-    "difficulty": "beginner",
-    "coachingCues": [
-      "Keep the pull crisp even late in the session.",
-      "Do not let the torso twist."
-    ],
-    "commonMistakes": [],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026",
-      "build-burn",
-      "may-2026",
-      "shred"
-    ],
-    "usageCount": 13,
-    "firstSeenPhase": "shred"
-  },
-  {
-    "exerciseId": "split-stance-row",
-    "name": "Split-Stance Row",
-    "aliases": [],
-    "movementPatterns": [
-      "horizontal-pull"
-    ],
-    "equipment": [
-      "Kettlebell"
-    ],
-    "bodyRegions": [
-      "back",
-      "grip",
-      "core"
-    ],
-    "difficulty": "beginner",
-    "coachingCues": [
-      "Brace in the split stance.",
-      "Row without twisting the torso."
-    ],
-    "commonMistakes": [],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "build-burn",
-      "shred"
-    ],
-    "usageCount": 6,
-    "firstSeenPhase": "shred"
-  },
-  {
-    "exerciseId": "switch-clean-to-push-press",
-    "name": "Switch Clean to Push Press",
-    "aliases": [
-      "Switch Clean to Press"
-    ],
-    "movementPatterns": [
-      "hinge",
-      "clean",
-      "vertical-push",
-      "power"
-    ],
-    "equipment": [
-      "Kettlebell"
-    ],
-    "bodyRegions": [
-      "shoulders",
-      "legs",
-      "core"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Prioritise smooth hand changes over speed.",
-      "Stay technically clean as fatigue builds."
-    ],
-    "commonMistakes": [],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "shred"
-    ],
-    "usageCount": 1,
-    "firstSeenPhase": "shred"
-  },
-  {
-    "exerciseId": "walking-plank",
-    "name": "Walking Plank",
-    "aliases": [],
-    "movementPatterns": [
-      "plank",
-      "anti-rotation"
-    ],
-    "equipment": [
-      "Bodyweight"
-    ],
-    "bodyRegions": [
-      "core",
-      "shoulders",
-      "chest"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Move slowly and deliberately.",
-      "Keep stability ahead of speed."
-    ],
-    "commonMistakes": [],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "shred"
-    ],
-    "usageCount": 1,
-    "firstSeenPhase": "shred"
   },
   {
     "exerciseId": "back-lunge",
@@ -1268,9 +1302,10 @@
       }
     ],
     "usedInPhases": [
-      "may-2026"
+      "may-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 4,
+    "usageCount": 6,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1289,16 +1324,21 @@
       "full-body",
       "chest",
       "legs",
-      "core"
+      "core",
+      "cardio"
     ],
     "difficulty": "intermediate",
     "coachingCues": [
       "Keep the movement rhythmic and controlled.",
-      "Land softly and maintain a strong plank position."
+      "Land softly and maintain a strong plank position.",
+      "Stay organized through the sprawl and jump.",
+      "Keep the pace repeatable rather than frantic."
     ],
     "commonMistakes": [
       "Dropping into a loose plank.",
-      "Letting technique break down while chasing speed."
+      "Letting technique break down while chasing speed.",
+      "Letting each rep turn into a loose collapse.",
+      "Starting too hard and fading badly."
     ],
     "media": {
       "imageUrls": [],
@@ -1316,9 +1356,10 @@
     "usedInPhases": [
       "april-2026",
       "build-burn",
-      "may-2026"
+      "may-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 7,
+    "usageCount": 8,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1341,11 +1382,15 @@
     "difficulty": "intermediate",
     "coachingCues": [
       "Stabilise the rack before stepping into the lunge.",
-      "Alternate sides without rushing the transition."
+      "Alternate sides without rushing the transition.",
+      "Clean smoothly and stay balanced through the lunge.",
+      "Keep the rack position organized."
     ],
     "commonMistakes": [
       "Stepping into the lunge before owning the rack position.",
-      "Leaning forward into the lunge."
+      "Leaning forward into the lunge.",
+      "Rushing the clean into a sloppy lunge.",
+      "Losing balance at the bottom."
     ],
     "media": {
       "imageUrls": [],
@@ -1358,9 +1403,10 @@
       }
     ],
     "usedInPhases": [
-      "build-burn"
+      "build-burn",
+      "summer-shred-2026"
     ],
-    "usageCount": 1,
+    "usageCount": 2,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1371,7 +1417,8 @@
     ],
     "movementPatterns": [
       "clean",
-      "press"
+      "press",
+      "vertical-push"
     ],
     "equipment": [
       "Kettlebell"
@@ -1380,16 +1427,21 @@
       "shoulders",
       "upper-back",
       "core",
-      "legs"
+      "legs",
+      "triceps"
     ],
     "difficulty": "intermediate",
     "coachingCues": [
       "Clean smoothly into the rack.",
-      "Finish the press with ribs down and wrist stacked."
+      "Finish the press with ribs down and wrist stacked.",
+      "Make the clean efficient before pressing.",
+      "Finish tall without leaning back."
     ],
     "commonMistakes": [
       "Crashing the bell into the rack.",
-      "Leaning back to finish the press."
+      "Leaning back to finish the press.",
+      "Rushing the clean into a loose rack.",
+      "Overpressing with poor lockout."
     ],
     "media": {
       "imageUrls": [],
@@ -1406,9 +1458,10 @@
     ],
     "usedInPhases": [
       "build-burn",
-      "may-2026"
+      "may-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 10,
+    "usageCount": 12,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1435,11 +1488,15 @@
     "difficulty": "intermediate",
     "coachingCues": [
       "Receive the kettlebell cleanly before the squat.",
-      "Stay tall and braced through the squat."
+      "Stay tall and braced through the squat.",
+      "Set the rack before descending into the squat.",
+      "Stay tall and controlled at the bottom."
     ],
     "commonMistakes": [
       "Crashing into the rack before the squat.",
-      "Letting the chest collapse at the bottom."
+      "Letting the chest collapse at the bottom.",
+      "Dropping into the squat before the rack is stable.",
+      "Letting the chest collapse."
     ],
     "media": {
       "imageUrls": [],
@@ -1457,9 +1514,10 @@
     "usedInPhases": [
       "april-2026",
       "build-burn",
-      "may-2026"
+      "may-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 11,
+    "usageCount": 17,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1470,7 +1528,8 @@
       "Crush Press"
     ],
     "movementPatterns": [
-      "press"
+      "press",
+      "horizontal-push"
     ],
     "equipment": [
       "Kettlebell"
@@ -1483,11 +1542,15 @@
     "difficulty": "beginner",
     "coachingCues": [
       "Squeeze the kettlebell through the whole rep.",
-      "Press and lower with control while keeping the shoulders set."
+      "Press and lower with control while keeping the shoulders set.",
+      "Squeeze the bell and press with tension.",
+      "Control the lowering phase."
     ],
     "commonMistakes": [
       "Relaxing the grip and losing tension.",
-      "Letting the shoulders shrug forward."
+      "Letting the shoulders shrug forward.",
+      "Relaxing the crush grip.",
+      "Dropping the bell too quickly."
     ],
     "media": {
       "imageUrls": [],
@@ -1502,18 +1565,22 @@
     "usedInPhases": [
       "april-2026",
       "build-burn",
-      "may-2026"
+      "may-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 8,
+    "usageCount": 9,
     "firstSeenPhase": "build-burn"
   },
   {
     "exerciseId": "dead-bug-to-pullover",
     "name": "Dead Bug to Pullover",
-    "aliases": [],
+    "aliases": [
+      "Dead Bug + Pull Over"
+    ],
     "movementPatterns": [
       "core",
-      "pullover"
+      "pullover",
+      "shoulder-extension"
     ],
     "equipment": [
       "Bodyweight",
@@ -1522,16 +1589,21 @@
     "bodyRegions": [
       "core",
       "shoulders",
-      "lats"
+      "lats",
+      "abs"
     ],
     "difficulty": "intermediate",
     "coachingCues": [
       "Keep the lower back pressed down as the bell travels overhead.",
-      "Move the limbs slowly and stay braced."
+      "Move the limbs slowly and stay braced.",
+      "Keep the ribs down while the bell moves overhead.",
+      "Move slowly and stay braced."
     ],
     "commonMistakes": [
       "Arching the lower back.",
-      "Rushing the pullover."
+      "Rushing the pullover.",
+      "Arching the lower back during the pullover.",
+      "Rushing the dead bug pattern."
     ],
     "media": {
       "imageUrls": [],
@@ -1541,17 +1613,21 @@
     "variations": [],
     "usedInPhases": [
       "april-2026",
-      "build-burn"
+      "build-burn",
+      "summer-shred-2026"
     ],
-    "usageCount": 2,
+    "usageCount": 3,
     "firstSeenPhase": "build-burn"
   },
   {
     "exerciseId": "farmer-carry",
     "name": "Farmer Carry",
-    "aliases": [],
+    "aliases": [
+      "Single-Arm Farmer Walk"
+    ],
     "movementPatterns": [
-      "carry"
+      "carry",
+      "anti-lateral-flexion"
     ],
     "equipment": [
       "Kettlebell"
@@ -1560,16 +1636,21 @@
       "grip",
       "core",
       "upper-back",
-      "legs"
+      "legs",
+      "shoulders"
     ],
     "difficulty": "beginner",
     "coachingCues": [
       "Walk tall with the ribs down and shoulders packed.",
-      "Take short controlled steps and breathe behind the brace."
+      "Take short controlled steps and breathe behind the brace.",
+      "Stand tall and stay braced.",
+      "Avoid leaning toward or away from the load."
     ],
     "commonMistakes": [
       "Shrugging the shoulders upward.",
-      "Leaning side to side as fatigue builds."
+      "Leaning side to side as fatigue builds.",
+      "Shrugging the loaded shoulder.",
+      "Letting the torso drift sideways."
     ],
     "media": {
       "imageUrls": [],
@@ -1579,9 +1660,10 @@
     "variations": [],
     "usedInPhases": [
       "april-2026",
-      "build-burn"
+      "build-burn",
+      "summer-shred-2026"
     ],
-    "usageCount": 4,
+    "usageCount": 6,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1642,7 +1724,8 @@
     "difficulty": "advanced",
     "coachingCues": [
       "Guide the bell overhead cleanly and reset smoothly.",
-      "Use hip drive rather than muscling the pull."
+      "Use hip drive rather than muscling the pull.",
+      "Guide the bell overhead cleanly."
     ],
     "commonMistakes": [
       "Casting the bell too far from the body.",
@@ -1659,9 +1742,11 @@
       }
     ],
     "usedInPhases": [
-      "build-burn"
+      "build-burn",
+      "june-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 3,
+    "usageCount": 9,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1685,7 +1770,8 @@
     "difficulty": "beginner",
     "coachingCues": [
       "Push the hips back and keep the kettlebell close.",
-      "Stand tall without leaning back at the top."
+      "Stand tall without leaning back at the top.",
+      "Push the hips back and keep the bell close."
     ],
     "commonMistakes": [
       "Squatting the movement instead of hinging.",
@@ -1706,9 +1792,11 @@
     ],
     "usedInPhases": [
       "april-2026",
-      "build-burn"
+      "build-burn",
+      "june-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 4,
+    "usageCount": 7,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1880,7 +1968,9 @@
     "name": "Push Press",
     "aliases": [],
     "movementPatterns": [
-      "press"
+      "press",
+      "vertical-push",
+      "power"
     ],
     "equipment": [
       "Kettlebell"
@@ -1894,11 +1984,15 @@
     "difficulty": "intermediate",
     "coachingCues": [
       "Dip straight down and drive vertically.",
-      "Finish with the arm stacked and ribs down."
+      "Finish with the arm stacked and ribs down.",
+      "Use the legs to start the press.",
+      "Finish tall and stable overhead."
     ],
     "commonMistakes": [
       "Turning it into a squat.",
-      "Leaning back to lock out overhead."
+      "Leaning back to lock out overhead.",
+      "Pressing only with the arms.",
+      "Arching hard to finish the lockout."
     ],
     "media": {
       "imageUrls": [],
@@ -1908,9 +2002,10 @@
     "variations": [],
     "usedInPhases": [
       "build-burn",
-      "may-2026"
+      "may-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 11,
+    "usageCount": 13,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1951,9 +2046,10 @@
     "usedInPhases": [
       "april-2026",
       "build-burn",
-      "may-2026"
+      "may-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 3,
+    "usageCount": 4,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -2101,11 +2197,15 @@
     "difficulty": "intermediate",
     "coachingCues": [
       "Keep the rack position tight and stay upright.",
-      "Brace before every descent."
+      "Brace before every descent.",
+      "Keep the rack stable through the whole squat.",
+      "Stay tall and balanced."
     ],
     "commonMistakes": [
       "Letting the rack collapse forward.",
-      "Relaxing the trunk at the bottom."
+      "Relaxing the trunk at the bottom.",
+      "Letting the bell pull you sideways.",
+      "Losing torso position at the bottom."
     ],
     "media": {
       "imageUrls": [],
@@ -2119,9 +2219,10 @@
     ],
     "usedInPhases": [
       "april-2026",
-      "build-burn"
+      "build-burn",
+      "summer-shred-2026"
     ],
-    "usageCount": 4,
+    "usageCount": 6,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -2226,7 +2327,9 @@
     "difficulty": "advanced",
     "coachingCues": [
       "Finish the row without twisting before moving into the clean.",
-      "Keep the bell close in the transition to the rack."
+      "Keep the bell close in the transition to the rack.",
+      "Finish the row before moving into the clean.",
+      "Keep the bell close to the rack transition."
     ],
     "commonMistakes": [
       "Ripping the bell away from the body.",
@@ -2239,9 +2342,11 @@
     },
     "variations": [],
     "usedInPhases": [
-      "build-burn"
+      "build-burn",
+      "june-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 3,
+    "usageCount": 7,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -2474,9 +2579,10 @@
     "variations": [],
     "usedInPhases": [
       "build-burn",
-      "may-2026"
+      "may-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 5,
+    "usageCount": 11,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -2750,389 +2856,75 @@
     ],
     "usedInPhases": [
       "april-2026",
-      "build-burn"
+      "build-burn",
+      "june-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 7,
+    "usageCount": 9,
     "firstSeenPhase": "build-burn"
   },
   {
-    "exerciseId": "ballistic-row",
-    "name": "Ballistic Row",
-    "aliases": [],
-    "movementPatterns": [
-      "row",
-      "ballistic"
-    ],
-    "equipment": [
-      "Kettlebell"
-    ],
-    "bodyRegions": [
-      "upper-back",
-      "lats",
-      "core",
-      "posterior-chain"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Drive the row with intent but keep the torso quiet.",
-      "Stay hinged and let the back finish the pull instead of snapping upright."
-    ],
-    "commonMistakes": [
-      "Turning the rep into a shrug.",
-      "Using the lower back to create speed."
-    ],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026"
-    ],
-    "usageCount": 1,
-    "firstSeenPhase": "april-2026"
-  },
-  {
-    "exerciseId": "bulgarian-split-squat",
-    "name": "Bulgarian Split Squat",
-    "aliases": [],
-    "movementPatterns": [
-      "split-squat"
-    ],
-    "equipment": [
-      "Kettlebell",
-      "Bodyweight"
-    ],
-    "bodyRegions": [
-      "legs",
-      "glutes",
-      "core"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Keep the front foot rooted and control the descent.",
-      "Stay tall through the torso instead of folding over the front thigh."
-    ],
-    "commonMistakes": [
-      "Letting the front knee cave inward.",
-      "Bouncing out of the bottom instead of staying controlled."
-    ],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026"
-    ],
-    "usageCount": 2,
-    "firstSeenPhase": "april-2026"
-  },
-  {
-    "exerciseId": "clean-squat-press",
-    "name": "Clean Squat Press",
-    "aliases": [
-      "Cluster"
-    ],
-    "movementPatterns": [
-      "clean",
-      "squat",
-      "press"
-    ],
-    "equipment": [
-      "Kettlebell"
-    ],
-    "bodyRegions": [
-      "legs",
-      "glutes",
-      "shoulders",
-      "core"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Move from clean to squat to press as one smooth sequence.",
-      "Stay braced so the press finishes from a strong rack."
-    ],
-    "commonMistakes": [
-      "Rushing the transition out of the squat.",
-      "Pressing with the ribs flared after the clean."
-    ],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026"
-    ],
-    "usageCount": 2,
-    "firstSeenPhase": "april-2026"
-  },
-  {
-    "exerciseId": "horn-row",
-    "name": "Horn Row",
-    "aliases": [],
-    "movementPatterns": [
-      "row"
-    ],
-    "equipment": [
-      "Kettlebell"
-    ],
-    "bodyRegions": [
-      "upper-back",
-      "lats",
-      "core"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Stay hinged and pull with the elbows without twisting the chest.",
-      "Move the bell under control rather than yanking it upward."
-    ],
-    "commonMistakes": [
-      "Standing up between reps.",
-      "Using momentum instead of a clean row."
-    ],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026"
-    ],
-    "usageCount": 1,
-    "firstSeenPhase": "april-2026"
-  },
-  {
-    "exerciseId": "mountain-climber-twist",
-    "name": "Mountain Climber Twist",
-    "aliases": [],
-    "movementPatterns": [
-      "core",
-      "conditioning",
-      "anti-rotation"
-    ],
-    "equipment": [
-      "Bodyweight"
-    ],
-    "bodyRegions": [
-      "core",
-      "shoulders",
-      "obliques"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Drive the knee across without bouncing the hips around.",
-      "Keep the shoulders over the hands and the trunk braced."
-    ],
-    "commonMistakes": [
-      "Twisting through the lower back instead of the torso.",
-      "Shortening the range just to move faster."
-    ],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026"
-    ],
-    "usageCount": 1,
-    "firstSeenPhase": "april-2026"
-  },
-  {
-    "exerciseId": "plank-jacks",
-    "name": "Plank Jacks",
-    "aliases": [],
-    "movementPatterns": [
-      "plank",
-      "core",
-      "conditioning"
-    ],
-    "equipment": [
-      "Bodyweight"
-    ],
-    "bodyRegions": [
-      "core",
-      "shoulders",
-      "hips"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Keep the shoulders stacked and the hips quiet.",
-      "Jump the feet only as wide as you can without losing the plank."
-    ],
-    "commonMistakes": [
-      "Piking the hips up.",
-      "Letting the lower back sag under fatigue."
-    ],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026"
-    ],
-    "usageCount": 1,
-    "firstSeenPhase": "april-2026"
-  },
-  {
-    "exerciseId": "skipping",
-    "name": "Skipping",
-    "aliases": [
-      "Jump Rope"
-    ],
-    "movementPatterns": [
-      "conditioning"
-    ],
-    "equipment": [
-      "Jump Rope",
-      "Bodyweight"
-    ],
-    "bodyRegions": [
-      "calves",
-      "cardio",
-      "coordination"
-    ],
-    "difficulty": "beginner",
-    "coachingCues": [
-      "Stay light and rhythmic instead of turning it into a sprint.",
-      "Use it as steady breathing-reset cardio when fatigue rises."
-    ],
-    "commonMistakes": [
-      "Jumping too high and wasting energy.",
-      "Tensing the shoulders while the rope speed climbs."
-    ],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [
-      {
-        "name": "Jumping jacks"
-      },
-      {
-        "name": "Mountain climbers"
-      }
-    ],
-    "usedInPhases": [
-      "april-2026",
-      "may-2026"
-    ],
-    "usageCount": 10,
-    "firstSeenPhase": "april-2026"
-  },
-  {
-    "exerciseId": "staggered-deadlift",
-    "name": "Staggered Deadlift",
-    "aliases": [],
-    "movementPatterns": [
-      "hinge"
-    ],
-    "equipment": [
-      "Kettlebell"
-    ],
-    "bodyRegions": [
-      "posterior-chain",
-      "glutes",
-      "hamstrings",
-      "core"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Shift most of the load into the front leg while keeping both feet connected.",
-      "Hinge from the hips and keep the bell close to the body."
-    ],
-    "commonMistakes": [
-      "Turning it into a squat.",
-      "Letting the back round as the bell lowers."
-    ],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026"
-    ],
-    "usageCount": 2,
-    "firstSeenPhase": "april-2026"
-  },
-  {
-    "exerciseId": "suitcase-offset-march",
-    "name": "Suitcase Offset March",
-    "aliases": [],
-    "movementPatterns": [
-      "carry",
-      "march",
-      "anti-rotation"
-    ],
-    "equipment": [
-      "Kettlebell"
-    ],
-    "bodyRegions": [
-      "core",
-      "obliques",
-      "grip",
-      "hips"
-    ],
-    "difficulty": "intermediate",
-    "coachingCues": [
-      "Stand tall and resist the kettlebell pulling you off-center.",
-      "March slowly enough to keep the ribs stacked over the pelvis."
-    ],
-    "commonMistakes": [
-      "Leaning away from the load.",
-      "Turning the march into fast uncontrolled steps."
-    ],
-    "media": {
-      "imageUrls": [],
-      "gifUrls": [],
-      "videoUrls": []
-    },
-    "variations": [],
-    "usedInPhases": [
-      "april-2026"
-    ],
-    "usageCount": 2,
-    "firstSeenPhase": "april-2026"
-  },
-  {
-    "exerciseId": "swing-to-squat",
-    "name": "Swing to Squat",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Dead Clean to Push Press",
     "aliases": [],
     "movementPatterns": [
       "hinge",
+      "clean",
+      "vertical-push",
+      "power"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "shoulders",
+      "legs",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep each clean and press smooth rather than rushed.",
+      "Use the legs to help finish the press.",
+      "Alternate arms naturally to stay balanced."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026",
+      "june-2026",
+      "shred",
+      "summer-shred-2026"
+    ],
+    "usageCount": 16,
+    "firstSeenPhase": "june-2026"
+  },
+  {
+    "exerciseId": "deep-squat-to-bicep-curl",
+    "name": "Deep Squat to Bicep Curl",
+    "aliases": [],
+    "movementPatterns": [
       "squat",
-      "ballistic"
+      "curl"
     ],
     "equipment": [
       "Kettlebell"
     ],
     "bodyRegions": [
       "legs",
-      "glutes",
-      "core",
-      "posterior-chain"
+      "biceps",
+      "core"
     ],
-    "difficulty": "intermediate",
+    "difficulty": "beginner",
     "coachingCues": [
-      "Finish the swing before settling into the squat.",
-      "Stay braced through the transition instead of collapsing into the rack."
+      "Stay tall in the squat.",
+      "Curl smoothly without losing trunk position."
     ],
-    "commonMistakes": [
-      "Rushing from the hinge into the squat.",
-      "Letting the bell pull the torso forward."
-    ],
+    "commonMistakes": [],
     "media": {
       "imageUrls": [],
       "gifUrls": [],
@@ -3140,38 +2932,35 @@
     },
     "variations": [],
     "usedInPhases": [
-      "april-2026"
+      "build-burn",
+      "june-2026",
+      "shred",
+      "summer-shred-2026"
     ],
-    "usageCount": 2,
-    "firstSeenPhase": "april-2026"
+    "usageCount": 7,
+    "firstSeenPhase": "june-2026"
   },
   {
-    "exerciseId": "t-push-up",
-    "name": "T Push-Up",
+    "exerciseId": "plank",
+    "name": "Plank",
     "aliases": [],
     "movementPatterns": [
-      "push-up",
-      "rotation",
-      "anti-rotation"
+      "plank",
+      "anti-extension"
     ],
     "equipment": [
       "Bodyweight"
     ],
     "bodyRegions": [
-      "chest",
-      "shoulders",
       "core",
-      "obliques"
+      "shoulders"
     ],
-    "difficulty": "intermediate",
+    "difficulty": "beginner",
     "coachingCues": [
-      "Earn the rotation by finishing a clean push-up first.",
-      "Open into the side plank under control and keep the shoulders stacked."
+      "Keep the position quiet with no hip sag.",
+      "Breathe without holding tension in the face and neck."
     ],
-    "commonMistakes": [
-      "Rushing the rotation and losing the plank.",
-      "Letting the supporting shoulder collapse."
-    ],
+    "commonMistakes": [],
     "media": {
       "imageUrls": [],
       "gifUrls": [],
@@ -3179,10 +2968,50 @@
     },
     "variations": [],
     "usedInPhases": [
-      "april-2026"
+      "april-2026",
+      "build-burn",
+      "june-2026",
+      "shred"
     ],
-    "usageCount": 1,
-    "firstSeenPhase": "april-2026"
+    "usageCount": 7,
+    "firstSeenPhase": "june-2026"
+  },
+  {
+    "exerciseId": "row-staggered-deadlift",
+    "name": "Row + Staggered Deadlift",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "horizontal-pull"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "back",
+      "posterior-chain",
+      "grip"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Stay stable through the stance.",
+      "Keep the hinge while you row and reset."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "build-burn",
+      "june-2026",
+      "may-2026",
+      "shred"
+    ],
+    "usageCount": 7,
+    "firstSeenPhase": "june-2026"
   },
   {
     "exerciseId": "air-squat",
@@ -3569,5 +3398,303 @@
     ],
     "usageCount": 2,
     "firstSeenPhase": "may-2026"
+  },
+  {
+    "exerciseId": "alternating-lunge",
+    "name": "Alternating Lunge",
+    "aliases": [],
+    "movementPatterns": [
+      "lunge"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "legs",
+      "glutes",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Move smoothly rather than rushing.",
+      "Alternate sides under control."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026",
+      "build-burn",
+      "shred"
+    ],
+    "usageCount": 5,
+    "firstSeenPhase": "shred"
+  },
+  {
+    "exerciseId": "clean-to-waiter-press",
+    "name": "Clean to Waiter Press",
+    "aliases": [
+      "Clean to Waiter Press"
+    ],
+    "movementPatterns": [
+      "clean",
+      "vertical-push",
+      "shoulder-stability"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "shoulders",
+      "triceps",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Press slowly and under control.",
+      "Let shoulder stability set the pace."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026",
+      "shred",
+      "summer-shred-2026"
+    ],
+    "usageCount": 6,
+    "firstSeenPhase": "shred"
+  },
+  {
+    "exerciseId": "offset-push-up",
+    "name": "Offset Push-Up",
+    "aliases": [],
+    "movementPatterns": [
+      "horizontal-push",
+      "anti-rotation"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "chest",
+      "shoulders",
+      "triceps",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Stay tight through the core.",
+      "Avoid hip rotation as the offset side changes."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026",
+      "build-burn",
+      "shred",
+      "summer-shred-2026"
+    ],
+    "usageCount": 12,
+    "firstSeenPhase": "shred"
+  },
+  {
+    "exerciseId": "single-arm-clean",
+    "name": "Single-Arm Clean",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "clean",
+      "power"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "posterior-chain",
+      "shoulders",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the bell path tight.",
+      "Receive the bell smoothly in the rack."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026",
+      "build-burn",
+      "may-2026",
+      "shred",
+      "summer-shred-2026"
+    ],
+    "usageCount": 24,
+    "firstSeenPhase": "shred"
+  },
+  {
+    "exerciseId": "single-arm-row",
+    "name": "Single-Arm Row",
+    "aliases": [],
+    "movementPatterns": [
+      "horizontal-pull"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "back",
+      "grip",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Keep the pull crisp even late in the session.",
+      "Do not let the torso twist.",
+      "Keep the pull crisp without twisting the torso.",
+      "Stay braced through the hinge."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "april-2026",
+      "build-burn",
+      "may-2026",
+      "shred",
+      "summer-shred-2026"
+    ],
+    "usageCount": 19,
+    "firstSeenPhase": "shred"
+  },
+  {
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "aliases": [],
+    "movementPatterns": [
+      "horizontal-pull"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "back",
+      "grip",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Brace in the split stance.",
+      "Row without twisting the torso."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "build-burn",
+      "shred",
+      "summer-shred-2026"
+    ],
+    "usageCount": 8,
+    "firstSeenPhase": "shred"
+  },
+  {
+    "exerciseId": "switch-clean-to-push-press",
+    "name": "Switch Clean to Push Press",
+    "aliases": [
+      "Switch Clean to Press"
+    ],
+    "movementPatterns": [
+      "hinge",
+      "clean",
+      "vertical-push",
+      "power"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "shoulders",
+      "legs",
+      "core"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Prioritise smooth hand changes over speed.",
+      "Stay technically clean as fatigue builds."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "shred"
+    ],
+    "usageCount": 1,
+    "firstSeenPhase": "shred"
+  },
+  {
+    "exerciseId": "walking-plank",
+    "name": "Walking Plank",
+    "aliases": [],
+    "movementPatterns": [
+      "plank",
+      "anti-rotation"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "core",
+      "shoulders",
+      "chest"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Move slowly and deliberately.",
+      "Keep stability ahead of speed."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "shred",
+      "summer-shred-2026"
+    ],
+    "usageCount": 2,
+    "firstSeenPhase": "shred"
   }
 ]

@@ -1,0 +1,691 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, thoracic spine, and core activation."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean & Press",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean & Squat",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete the work then rest for the remainder of the minute.",
+      "Focus on smooth transitions between the press, squat, and swing pieces."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean & Press",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean & Squat",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce to 2-3 reps if recovery gets too short.",
+      "Focus on smooth transitions between the press, squat, and swing pieces."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean & Press",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean & Squat",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete the work then rest for the remainder of the minute.",
+      "Focus on smooth transitions between the press, squat, and swing pieces."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean & Press",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean & Squat",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce to 2-3 reps if recovery gets too short.",
+      "Focus on smooth transitions between the press, squat, and swing pieces."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean & Press",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean & Squat",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete the work then rest for the remainder of the minute.",
+      "Focus on smooth transitions between the press, squat, and swing pieces."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean & Press",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean & Squat",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce to 2-3 reps if recovery gets too short.",
+      "Focus on smooth transitions between the press, squat, and swing pieces."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean & Press",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean & Squat",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete the work then rest for the remainder of the minute.",
+      "Focus on smooth transitions between the press, squat, and swing pieces."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean & Press",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean & Squat",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce to 2-3 reps if recovery gets too short.",
+      "Focus on smooth transitions between the press, squat, and swing pieces."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean & Press",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean & Squat",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "3 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Complete the work then rest for the remainder of the minute.",
+      "Focus on smooth transitions between the press, squat, and swing pieces."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean & Press",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean & Squat",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce to 2-3 reps if recovery gets too short.",
+      "Focus on smooth transitions between the press, squat, and swing pieces."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-1"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-alternating-lunge",
+    "name": "Dead Clean -> Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-climber",
+    "name": "Push-Up -> Climber",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-dead-clean",
+    "name": "Row -> Dead Clean",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-dead-clean",
+    "name": "Row -> Dead Clean",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-alternating-lunge",
+    "name": "Dead Clean -> Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-climber",
+    "name": "Push-Up -> Climber",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-dead-clean",
+    "name": "Row -> Dead Clean",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-dead-clean",
+    "name": "Row -> Dead Clean",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "clean-to-alternating-lunge",
+    "name": "Dead Clean -> Lunge",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-climber",
+    "name": "Push-Up -> Climber",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-dead-clean",
+    "name": "Row -> Dead Clean",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-dead-clean",
+    "name": "Row -> Dead Clean",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "summer-shred-2026-week-1-2-day-1",
+    "notes": [
+      "Full body stretch.",
+      "Focus on hip flexors, hamstrings, glutes, chest, and shoulders."
+    ]
+  }
+]

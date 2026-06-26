@@ -7,14 +7,6 @@ const repoRoot = path.resolve(__dirname, '..', '..');
 const exercisesDir = path.join(repoRoot, 'data', 'exercises');
 const programmesDir = path.join(repoRoot, 'data', 'programmes');
 
-const phaseSources = [
-  { phaseId: 'base-camp', fileName: 'base-camp.exercises.json' },
-  { phaseId: 'shred', fileName: 'shred.exercises.json' },
-  { phaseId: 'build-burn', fileName: 'build-burn.exercises.json' },
-  { phaseId: 'april-2026', fileName: 'april-2026.exercises.json' },
-  { phaseId: 'may-2026', fileName: 'may-2026.exercises.json' }
-];
-
 const masterCataloguePath = path.join(exercisesDir, 'exercises.json');
 const mergeReportPath = path.join(exercisesDir, 'exercises.merge-report.json');
 
@@ -38,11 +30,13 @@ function main() {
 }
 
 function buildMergeArtifacts() {
-  const sourceEntries = loadPhaseEntries();
+  const phaseSources = discoverPhaseSources();
+  const sourceEntries = loadPhaseEntries(phaseSources);
   const usageByExerciseId = collectProgrammeUsage();
-  const mergeState = buildMergedCatalogue(sourceEntries, usageByExerciseId);
+  const mergeState = buildMergedCatalogue(sourceEntries, usageByExerciseId, phaseSources);
 
   return {
+    phaseSources,
     sourceEntries,
     mergeState,
     catalogue: mergeState.catalogue,
@@ -51,7 +45,21 @@ function buildMergeArtifacts() {
   };
 }
 
-function loadPhaseEntries() {
+function discoverPhaseSources() {
+  if (!fs.existsSync(exercisesDir)) {
+    return [];
+  }
+
+  return fs.readdirSync(exercisesDir)
+    .filter((fileName) => fileName.endsWith('.exercises.json'))
+    .sort((left, right) => left.localeCompare(right))
+    .map((fileName) => ({
+      phaseId: fileName.replace(/\.exercises\.json$/u, ''),
+      fileName
+    }));
+}
+
+function loadPhaseEntries(phaseSources) {
   return phaseSources.flatMap((source) => {
     const filePath = path.join(exercisesDir, source.fileName);
     const data = JSON.parse(fs.readFileSync(filePath, 'utf8'));
@@ -125,10 +133,11 @@ function recordExerciseRefs(exercises, phaseId, usageByExerciseId) {
   }
 }
 
-function buildMergedCatalogue(sourceEntries, usageByExerciseId) {
+function buildMergedCatalogue(sourceEntries, usageByExerciseId, phaseSources) {
   const mergedByExerciseId = new Map();
   const duplicateSources = [];
   const conflicts = [];
+  const phaseOrder = new Map(phaseSources.map((source, index) => [source.phaseId, index]));
 
   for (const entry of sourceEntries) {
     const { exercise } = entry;
@@ -164,7 +173,7 @@ function buildMergedCatalogue(sourceEntries, usageByExerciseId) {
         firstSeenPhase: record.firstSeenPhase
       };
     })
-    .sort(compareExercises);
+    .sort((left, right) => compareExercises(left, right, phaseOrder));
 
   return {
     catalogue,
@@ -336,10 +345,11 @@ function getMediaScore(media) {
   return ((media.imageUrls || []).length + (media.gifUrls || []).length + (media.videoUrls || []).length);
 }
 
-function compareExercises(left, right) {
+function compareExercises(left, right, phaseOrder) {
   if (left.firstSeenPhase !== right.firstSeenPhase) {
-    return phaseSources.findIndex((source) => source.phaseId === left.firstSeenPhase)
-      - phaseSources.findIndex((source) => source.phaseId === right.firstSeenPhase);
+    const leftIndex = phaseOrder.get(left.firstSeenPhase) ?? Number.MAX_SAFE_INTEGER;
+    const rightIndex = phaseOrder.get(right.firstSeenPhase) ?? Number.MAX_SAFE_INTEGER;
+    return leftIndex - rightIndex;
   }
 
   return left.exerciseId.localeCompare(right.exerciseId);

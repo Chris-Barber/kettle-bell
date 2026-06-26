@@ -1,4 +1,4 @@
-import { copyFile, mkdir, readdir, rm } from 'node:fs/promises';
+import { copyFile, mkdir, readdir, rm, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -24,7 +24,11 @@ const copyJobs = [
   }
 ];
 
-await Promise.all(copyJobs.map(copyDirectory));
+const copiedFilesByTargetDirectory = new Map(
+  await Promise.all(copyJobs.map(async (job) => [job.targetDirectory, await copyDirectory(job)]))
+);
+
+await writeProgrammeManifest(copiedFilesByTargetDirectory.get(resolve(appRoot, 'public', 'data', 'programmes')) ?? []);
 
 async function copyDirectory(job) {
   await rm(job.targetDirectory, { recursive: true, force: true });
@@ -47,4 +51,20 @@ async function copyDirectory(job) {
   await Promise.all(
     fileNames.map((fileName) => copyFile(resolve(job.sourceDirectory, fileName), resolve(job.targetDirectory, fileName)))
   );
+
+  return fileNames.sort((left, right) => left.localeCompare(right));
+}
+
+async function writeProgrammeManifest(programmeFiles) {
+  const manifestPath = resolve(appRoot, 'public', 'data', 'programmes', 'manifest.json');
+  const manifest = {
+    programmeFiles
+  };
+
+  await copyJson(manifestPath, manifest);
+}
+
+async function copyJson(filePath, value) {
+  await mkdir(dirname(filePath), { recursive: true });
+  await writeFile(filePath, `${JSON.stringify(value, null, 2)}\n`, 'utf8');
 }

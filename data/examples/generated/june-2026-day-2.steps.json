@@ -1,0 +1,551 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "june-2026-day-2",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on shoulders, upper back, hips, and thoracic rotation."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-staggered-deadlift",
+    "name": "Staggered Row -> Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-staggered-deadlift",
+    "name": "Staggered Row -> Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-staggered-deadlift",
+    "name": "Staggered Row -> Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-staggered-deadlift",
+    "name": "Staggered Row -> Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-staggered-deadlift",
+    "name": "Staggered Row -> Deadlift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-staggered-deadlift",
+    "name": "Staggered Row -> Deadlift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "june-2026-day-2-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "horn-row",
+    "name": "Horn Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "horn-row",
+    "name": "Horn Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "horn-row",
+    "name": "Horn Row",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "june-2026-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-right",
+    "name": "Gunslinger",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-left",
+    "name": "Gunslinger",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-right",
+    "name": "Gunslinger",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-left",
+    "name": "Gunslinger",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-right",
+    "name": "Gunslinger",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-left",
+    "name": "Gunslinger",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-2-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "june-2026-day-2",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on lats, chest, shoulders, and hip flexors."
+    ]
+  }
+]

@@ -1,0 +1,551 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "june-2026-day-1",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, thoracic spine, and ankles."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "june-2026-day-1-part-1",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-back-lunge",
+    "name": "Goblet Back Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-back-lunge",
+    "name": "Goblet Back Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-back-lunge",
+    "name": "Goblet Back Lunge",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 60,
+    "blockId": "june-2026-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift-right",
+    "name": "Row -> Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift-left",
+    "name": "Row -> Deadlift",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "deep-squat-to-bicep-curl",
+    "name": "Deep Squat Curl",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift-right",
+    "name": "Row -> Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift-left",
+    "name": "Row -> Deadlift",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "deep-squat-to-bicep-curl",
+    "name": "Deep Squat Curl",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift-right",
+    "name": "Row -> Deadlift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-deadlift-left",
+    "name": "Row -> Deadlift",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "deep-squat-to-bicep-curl",
+    "name": "Deep Squat Curl",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "june-2026-day-1-part-3",
+    "blockType": "circuit",
+    "dayId": "june-2026-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "june-2026-day-1",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on hamstrings, hip flexors, glutes, chest, and shoulders."
+    ]
+  }
+]

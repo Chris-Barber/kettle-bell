@@ -1,0 +1,638 @@
+[
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Kettlebell Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean + Squat",
+        "repetitions": "2-3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "2-3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean + Squat",
+        "repetitions": "2-3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "2-3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "If skipping affects the quality of the complex, use the even minutes as full rest.",
+      "Alternate the lower-body kettlebell complex with skipping or rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping or Rest",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use 40-60 seconds of skipping or take full rest.",
+      "Alternate the lower-body kettlebell complex with skipping or rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Kettlebell Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean + Squat",
+        "repetitions": "2-3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "2-3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean + Squat",
+        "repetitions": "2-3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "2-3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "If skipping affects the quality of the complex, use the even minutes as full rest.",
+      "Alternate the lower-body kettlebell complex with skipping or rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping or Rest",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use 40-60 seconds of skipping or take full rest.",
+      "Alternate the lower-body kettlebell complex with skipping or rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Kettlebell Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean + Squat",
+        "repetitions": "2-3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "2-3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean + Squat",
+        "repetitions": "2-3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "2-3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "If skipping affects the quality of the complex, use the even minutes as full rest.",
+      "Alternate the lower-body kettlebell complex with skipping or rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping or Rest",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use 40-60 seconds of skipping or take full rest.",
+      "Alternate the lower-body kettlebell complex with skipping or rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Kettlebell Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean + Squat",
+        "repetitions": "2-3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "2-3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean + Squat",
+        "repetitions": "2-3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "2-3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "If skipping affects the quality of the complex, use the even minutes as full rest.",
+      "Alternate the lower-body kettlebell complex with skipping or rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping or Rest",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use 40-60 seconds of skipping or take full rest.",
+      "Alternate the lower-body kettlebell complex with skipping or rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Lower Body Kettlebell Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean + Squat",
+        "repetitions": "2-3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "2-3 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "clean-to-squat",
+        "name": "Clean + Squat",
+        "repetitions": "2-3 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "2-3 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "If skipping affects the quality of the complex, use the even minutes as full rest.",
+      "Alternate the lower-body kettlebell complex with skipping or rest."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Skipping or Rest",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "targets": [
+      {
+        "exerciseId": "skipping",
+        "name": "Skipping",
+        "repetitions": null,
+        "side": "bilateral",
+        "notes": "Source range is 40-60 seconds."
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Use 40-60 seconds of skipping or take full rest.",
+      "Alternate the lower-body kettlebell complex with skipping or rest."
+    ]
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-back-lunge",
+    "name": "Goblet Back Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-right",
+    "name": "Gun Slinger",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-left",
+    "name": "Gun Slinger",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "deep-squat-to-bicep-curl",
+    "name": "Deep Squat Curl",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-back-lunge",
+    "name": "Goblet Back Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-right",
+    "name": "Gun Slinger",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-left",
+    "name": "Gun Slinger",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "deep-squat-to-bicep-curl",
+    "name": "Deep Squat Curl",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-back-lunge",
+    "name": "Goblet Back Lunge",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Hand-to-Hand Swing",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-right",
+    "name": "Gun Slinger",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "gun-slinger-left",
+    "name": "Gun Slinger",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "deep-squat-to-bicep-curl",
+    "name": "Deep Squat Curl",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-3-4-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "summer-shred-2026-week-3-4-day-2",
+    "notes": [
+      "Full body stretch.",
+      "Focus on quads, hamstrings, glutes, hips, lower back, and shoulders."
+    ]
+  }
+]

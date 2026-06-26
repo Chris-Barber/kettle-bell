@@ -1,0 +1,691 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, core, and ankles."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on fluid transitions between the row, clean, and thruster.",
+      "This is the most athletic and conditioning-oriented complex in Weeks 1-2."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if you begin losing recovery time.",
+      "This is the most athletic and conditioning-oriented complex in Weeks 1-2."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on fluid transitions between the row, clean, and thruster.",
+      "This is the most athletic and conditioning-oriented complex in Weeks 1-2."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if you begin losing recovery time.",
+      "This is the most athletic and conditioning-oriented complex in Weeks 1-2."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on fluid transitions between the row, clean, and thruster.",
+      "This is the most athletic and conditioning-oriented complex in Weeks 1-2."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if you begin losing recovery time.",
+      "This is the most athletic and conditioning-oriented complex in Weeks 1-2."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on fluid transitions between the row, clean, and thruster.",
+      "This is the most athletic and conditioning-oriented complex in Weeks 1-2."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if you begin losing recovery time.",
+      "This is the most athletic and conditioning-oriented complex in Weeks 1-2."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3-4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Focus on fluid transitions between the row, clean, and thruster.",
+      "This is the most athletic and conditioning-oriented complex in Weeks 1-2."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "3-4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if you begin losing recovery time.",
+      "This is the most athletic and conditioning-oriented complex in Weeks 1-2."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-1-2-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "forward-lunge",
+    "name": "Forward Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walking-plank",
+    "name": "Walking Plank",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "forward-lunge",
+    "name": "Forward Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walking-plank",
+    "name": "Walking Plank",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walkout-push-up",
+    "name": "Walkout Push-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "forward-lunge",
+    "name": "Forward Lunge",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "walking-plank",
+    "name": "Walking Plank",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "skipping",
+    "name": "Skipping",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-1-2-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "summer-shred-2026-week-1-2-day-4",
+    "notes": [
+      "Daily stretch and mobility.",
+      "Focus on hip flexors, hamstrings, shoulders, chest, and core."
+    ]
+  }
+]

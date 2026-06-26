@@ -3,6 +3,7 @@ import { RouterLink } from '@angular/router';
 
 import { Phase } from '../../shared/models/programme.models';
 import { ProgrammeStore } from '../../shared/stores/programme.store';
+import { phaseCoveredWeeks } from '../../shared/utils/display-helpers';
 
 @Component({
   standalone: true,
@@ -31,7 +32,7 @@ import { ProgrammeStore } from '../../shared/stores/programme.store';
             </div>
 
             <div class="pill-row">
-              <span class="pill">{{ phase.weeks.length }} weeks</span>
+              <span class="pill">{{ coveredWeeks(phase) }} weeks</span>
               <span class="pill">{{ dayCount(phase) }} days</span>
             </div>
 
@@ -61,5 +62,9 @@ export class PhaseListPageComponent {
 
   protected dayCount(phase: Phase): number {
     return phase.weeks.reduce((sum, week) => sum + week.days.length, 0);
+  }
+
+  protected coveredWeeks(phase: Phase): number {
+    return phaseCoveredWeeks(phase);
   }
 }

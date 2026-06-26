@@ -18,8 +18,10 @@ The import process should stay disciplined and reversible.
 - Keep the raw notes untouched.
 - Convert source text into structured JSON manually at first if needed.
 - Keep the generated `.programme.md` files deterministic and do not hand-edit them.
+- Programme Markdown generation discovers every `data/programmes/*.programme.json` file automatically.
 - Prefer explicit fields over hidden assumptions.
 - Add missing exercises to the phase import file as soon as they appear in a programme, then merge them into the master catalogue.
+- Exercise merging discovers every `data/exercises/*.exercises.json` file automatically.
 - Preserve original source links at the day level when they appear in the notes.
 - Preserve session summary tables using `durationText`, and only add `durationMinutes` when the value is clearly numeric.
 - Validate examples whenever a schema changes.
@@ -28,6 +30,7 @@ The import process should stay disciplined and reversible.
 - If a phase-specific exercise file changes, validation will fail until `npm run merge:exercises` regenerates both the master catalogue and the merge report.
 - Treat `data/examples/generated/*.steps.json` as deterministic generated artifacts. Do not hand-edit them unless you also update the generator; validation will fail if they are missing or stale.
 - Treat `data/programmes/*.programme.md` as deterministic reference artifacts. Regenerate them from JSON instead of editing them manually.
+- The Angular app data sync generates `apps/web/public/data/programmes/manifest.json` automatically so newly imported programme JSON files are available without updating a TypeScript list.
 - Step generation uses explicit `durationSeconds` where present. For reps-only round blocks, it may derive per-exercise seconds from numeric session-summary part durations so the live timer can remain deterministic.
 
 ## Future Tooling

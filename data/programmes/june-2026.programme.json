@@ -1,0 +1,414 @@
+{
+  "programmeId": "kettlebell-year-programme",
+  "programmeName": "Kettlebell Year Programme",
+  "programmeType": "Kettlebell and bodyweight training",
+  "equipment": [
+    "Kettlebell",
+    "Bodyweight"
+  ],
+  "phases": [
+    {
+      "phaseId": "june-2026",
+      "phaseName": "June 2026",
+      "notes": "June captures four balanced 14-week programme sessions using explicit timed circuits for playback while keeping the source totals as reference text.",
+      "weeks": [
+        {
+          "weekNumber": 1,
+          "label": "Weeks 1-2",
+          "days": [
+            {
+              "dayId": "june-2026-day-1",
+              "dayName": "June 2026 Day 1",
+              "estimatedMinutes": 37,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "June 2026 Day 1 Coach Video",
+                  "url": "https://youtu.be/o3GkZJYm68w?si=8RI7ZiEuygg9vbH_"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Part 1", "durationText": "~9 min", "durationMinutes": 8.5 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1 },
+                { "label": "Part 2", "durationText": "~9 min", "durationMinutes": 8.5 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1 },
+                { "label": "Part 3", "durationText": "~9 min", "durationMinutes": 8.5 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~37 min", "durationMinutes": null }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, and ankles."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on hamstrings, hip flexors, glutes, chest, and shoulders."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "june-2026-day-1-part-1",
+                  "name": "Power + Squat + Push",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "goblet-squat", "name": "Goblet Squat", "order": 2, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "push-up", "name": "Push-Up", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Explosive hip drive on swings, controlled squat depth, and a strong plank on push-ups.",
+                  "optional": false
+                },
+                {
+                  "id": "june-2026-day-1-part-2",
+                  "name": "Press + Lunge",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean -> Push Press", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean -> Push Press", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "goblet-back-lunge", "name": "Goblet Back Lunge", "order": 3, "durationSeconds": 40, "side": "alternating" }
+                  ],
+                  "notes": "Smooth clean into press, stable lockout, and controlled lunges.",
+                  "optional": false
+                },
+                {
+                  "id": "june-2026-day-1-part-3",
+                  "name": "Pull + Hinge",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "row-deadlift-right", "name": "Row -> Deadlift", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "row-deadlift-left", "name": "Row -> Deadlift", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "deep-squat-to-bicep-curl", "name": "Deep Squat Curl", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Pull first, hinge second, and keep the spine neutral.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Default format is 40 seconds on and 20 seconds off.",
+                "Scale down to 30 seconds on and 30 seconds off if needed.",
+                "Use a lighter kettlebell, reduce range of motion, or add extra rest between rounds."
+              ],
+              "coachingNotes": [
+                "This is a balanced full-body session built on hinge, squat, and push patterns.",
+                "Part 2 adds unilateral leg work and overhead coordination without excessive complexity.",
+                "Part 3 keeps the pull and hinge work controlled rather than rushed."
+              ]
+            },
+            {
+              "dayId": "june-2026-day-2",
+              "dayName": "June 2026 Day 2",
+              "estimatedMinutes": 48,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "June 2026 Day 2 Coach Video",
+                  "url": "https://youtu.be/SZGK_zBPKRw?si=p9GQo7No9rhlegZW"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Part 1", "durationText": "~9 min", "durationMinutes": 8.5 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1 },
+                { "label": "Part 2", "durationText": "~9 min", "durationMinutes": 8.5 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1 },
+                { "label": "Part 3", "durationText": "~9 min", "durationMinutes": 8.5 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~48 min", "durationMinutes": null }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on shoulders, upper back, hips, and thoracic rotation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on lats, chest, shoulders, and hip flexors."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "june-2026-day-2-part-1",
+                  "name": "Pull + Hinge Foundation",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "row-staggered-deadlift", "name": "Staggered Row -> Deadlift", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "row-staggered-deadlift", "name": "Staggered Row -> Deadlift", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "push-up", "name": "Push-Up", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Keep hips square, row before hinging, and stay stable through the push-up.",
+                  "optional": false
+                },
+                {
+                  "id": "june-2026-day-2-part-2",
+                  "name": "Power Pull + Press",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean -> Push Press", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean -> Push Press", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "horn-row", "name": "Horn Row", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Use leg drive efficiently and keep the row crisp and controlled.",
+                  "optional": false
+                },
+                {
+                  "id": "june-2026-day-2-part-3",
+                  "name": "Athletic Finisher",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "gun-slinger-right", "name": "Gunslinger", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "gun-slinger-left", "name": "Gunslinger", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "walkout-push-up", "name": "Walkout Push-Up", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Stay coordinated and controlled during the gunslinger pattern and keep the walkout braced.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Default format is 40 seconds on and 20 seconds off.",
+                "Scale down to 30 seconds on and 30 seconds off, use a lighter bell, or slow the pace of each movement.",
+                "Take extra rest between rounds if technique starts to slip."
+              ],
+              "coachingNotes": [
+                "This day shifts the emphasis toward upper-body pulling and pressing without removing hinge work.",
+                "The horn row and gunslinger add upper-back and shoulder demand after the first block.",
+                "The pairing works well around running because the lower-body fatigue stays moderate."
+              ]
+            },
+            {
+              "dayId": "june-2026-day-3",
+              "dayName": "June 2026 Day 3",
+              "estimatedMinutes": 39,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "June 2026 Day 3 Coach Video",
+                  "url": "https://youtu.be/b_R41K4qHm0?si=vJxSRWjoTcQqgoYK"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Part 1", "durationText": "~8-9 min", "durationMinutes": 9.5 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1 },
+                { "label": "Part 2", "durationText": "~8-9 min", "durationMinutes": 9.5 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1 },
+                { "label": "Part 3", "durationText": "~8-9 min", "durationMinutes": 9.5 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~39 min", "durationMinutes": null }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on hip flexors, hamstrings, shoulders, chest, and core."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "june-2026-day-3-part-1",
+                  "name": "Power + Pull Complex",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean -> Push Press", "order": 2, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean -> Push Press", "order": 3, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "row-to-dead-clean", "name": "Row -> Dead Clean", "order": 4, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "row-to-dead-clean", "name": "Row -> Dead Clean", "order": 5, "durationSeconds": 40, "side": "left" }
+                  ],
+                  "notes": "Explosive hip drive, smooth cleans, and strong pulling patterns.",
+                  "optional": false
+                },
+                {
+                  "id": "june-2026-day-3-part-2",
+                  "name": "Lower Body + Core",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "goblet-back-lunge", "name": "Goblet Back Lunge", "order": 1, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "plank-to-pull-through", "name": "Plank -> Pull Through", "order": 2, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "goblet-squat", "name": "Goblet Squat", "order": 3, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "bike-crunch-controlled", "name": "Bike Crunch", "order": 4, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "deep-squat-to-bicep-curl", "name": "Squat -> Bicep Curl", "order": 5, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Lower-body strength, anti-rotation, and controlled core work.",
+                  "optional": false
+                },
+                {
+                  "id": "june-2026-day-3-part-3",
+                  "name": "Conditioning Finisher",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Hand-to-Hand Swing", "order": 1, "durationSeconds": 40, "side": "bilateral", "notes": "Hand-to-hand swing variation." },
+                    { "exerciseId": "push-up", "name": "Push-Up", "order": 2, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "half-snatch", "name": "Half Snatch", "order": 3, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "half-snatch", "name": "Half Snatch", "order": 4, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "butterfly-sit-up", "name": "Butterfly Sit-Up", "order": 5, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Power endurance, conditioning, and core engagement under fatigue.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Default format is 40 seconds on and 20 seconds off.",
+                "Scale down to 30 seconds on and 30 seconds off or use a lighter kettlebell.",
+                "Add extra rest between rounds if output drops sharply."
+              ],
+              "coachingNotes": [
+                "This is the most varied session in the June block and combines power, pull, squat, push, and core patterns.",
+                "The first block is technical enough that smooth transitions matter more than speed.",
+                "The final block should feel athletic and controlled rather than frantic."
+              ]
+            },
+            {
+              "dayId": "june-2026-day-4",
+              "dayName": "June 2026 Day 4",
+              "estimatedMinutes": 48,
+              "intensity": "80% effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "June 2026 Day 4 Coach Video",
+                  "url": "https://youtu.be/bH8qA0UMgR0?si=C_ozXt5OcMIH3jlv"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-up", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Part 1", "durationText": "~9 min", "durationMinutes": 8.5 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1 },
+                { "label": "Part 2", "durationText": "~9 min", "durationMinutes": 8.5 },
+                { "label": "Rest", "durationText": "~1-2 min", "durationMinutes": 1 },
+                { "label": "Part 3", "durationText": "~9 min", "durationMinutes": 8.5 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~48 min", "durationMinutes": null }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, glutes, hamstrings, ankles, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hip flexors, glutes, hamstrings, lower back, and shoulders."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "june-2026-day-4-part-1",
+                  "name": "Foundation Strength",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "goblet-squat", "name": "Goblet Squat", "order": 2, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "plank", "name": "Plank", "order": 3, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Explosive hinge power, squat strength, and trunk stability.",
+                  "optional": false
+                },
+                {
+                  "id": "june-2026-day-4-part-2",
+                  "name": "Leg Strength + Core",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "restAfterBlockSeconds": 60,
+                  "exercises": [
+                    { "exerciseId": "goblet-back-lunge", "name": "Goblet Back Lunge", "order": 1, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "dead-clean-double-hands", "name": "Double-Hand Clean", "order": 2, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "bike-crunch-controlled", "name": "Bike Crunch", "order": 3, "durationSeconds": 40, "side": "alternating" }
+                  ],
+                  "notes": "Unilateral leg work, clean coordination, and controlled core endurance.",
+                  "optional": false
+                },
+                {
+                  "id": "june-2026-day-4-part-3",
+                  "name": "Strength Finisher",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "thruster-double-hand", "name": "Thruster", "order": 1, "durationSeconds": 40, "side": "bilateral", "notes": "Double-hand kettlebell variation." },
+                    { "exerciseId": "kettlebell-deadlift", "name": "Deadlift", "order": 2, "durationSeconds": 40, "side": "bilateral", "notes": "Single or double kettlebell variation." },
+                    { "exerciseId": "plank-to-pull-through", "name": "Plank -> Pull Through", "order": 3, "durationSeconds": 40, "side": "alternating" }
+                  ],
+                  "notes": "Drive from the legs in the thruster and keep the pull-through anti-rotational.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Default format is 40 seconds on and 20 seconds off.",
+                "Scale down to 30 seconds on and 30 seconds off, use a lighter kettlebell, or shorten the range of motion as needed.",
+                "Take extra rest between rounds if quality starts to drop."
+              ],
+              "coachingNotes": [
+                "This is the most lower-body-focused day in the June set.",
+                "Part 1 builds hinge and squat endurance before Part 2 adds unilateral work and coordination.",
+                "The final block emphasizes full-body power and anti-rotation under fatigue."
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

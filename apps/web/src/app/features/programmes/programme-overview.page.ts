@@ -4,6 +4,7 @@ import { RouterLink } from '@angular/router';
 import { Phase } from '../../shared/models/programme.models';
 import { ExerciseStore } from '../../shared/stores/exercise.store';
 import { ProgrammeStore } from '../../shared/stores/programme.store';
+import { phaseCoveredWeeks } from '../../shared/utils/display-helpers';
 
 interface PhaseSummary {
   readonly phase: Phase;
@@ -425,7 +426,7 @@ export class ProgrammeOverviewPageComponent {
   protected readonly equipment = computed(() => this.programmeStore.programme()?.equipment ?? []);
   protected readonly phases = computed(() => this.programmeStore.phases());
   protected readonly phaseSummaries = computed<readonly PhaseSummary[]>(() => this.phases().map((phase) => {
-    const weekCount = phase.weeks.length;
+    const weekCount = phaseCoveredWeeks(phase);
     const dayCount = phase.weeks.reduce((sum, week) => sum + week.days.length, 0);
     const estimatedMinutes = phase.weeks.reduce(
       (phaseTotal, week) => phaseTotal + week.days.reduce((weekTotal, day) => weekTotal + (day.estimatedMinutes ?? 0), 0),

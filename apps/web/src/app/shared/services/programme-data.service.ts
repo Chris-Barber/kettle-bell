@@ -2,7 +2,6 @@ import { HttpClient } from '@angular/common/http';
 import { inject, Injectable } from '@angular/core';
 import { firstValueFrom } from 'rxjs';
 
-import { PROGRAMME_PHASE_FILES } from '../models/data-manifest';
 import { Programme } from '../models/programme.models';
 import { WorkoutStep } from '../models/workout-step.models';
 import { mergeProgrammeFiles } from '../utils/programme-merge';
@@ -12,8 +11,9 @@ export class ProgrammeDataService {
   private readonly httpClient = inject(HttpClient);
 
   async loadProgramme(): Promise<Programme> {
+    const manifest = await firstValueFrom(this.httpClient.get<ProgrammeManifest>('/data/programmes/manifest.json'));
     const programmeFiles = await Promise.all(
-      PROGRAMME_PHASE_FILES.map((fileName) =>
+      manifest.programmeFiles.map((fileName) =>
         firstValueFrom(this.httpClient.get<Programme>(`/data/programmes/${fileName}`))
       )
     );
@@ -30,4 +30,8 @@ export class ProgrammeDataService {
       return null;
     }
   }
+}
+
+interface ProgrammeManifest {
+  readonly programmeFiles: readonly string[];
 }
