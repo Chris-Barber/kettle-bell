@@ -1,0 +1,791 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on shoulders, upper back, thoracic spine, wrists, hips, and core activation."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Aim for consistent performance across the full 10 minutes.",
+      "Upper-body pulling and overhead power with a full kettlebell snatch finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if you stop getting enough rest before the next minute.",
+      "Upper-body pulling and overhead power with a full kettlebell snatch finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Aim for consistent performance across the full 10 minutes.",
+      "Upper-body pulling and overhead power with a full kettlebell snatch finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if you stop getting enough rest before the next minute.",
+      "Upper-body pulling and overhead power with a full kettlebell snatch finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Aim for consistent performance across the full 10 minutes.",
+      "Upper-body pulling and overhead power with a full kettlebell snatch finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if you stop getting enough rest before the next minute.",
+      "Upper-body pulling and overhead power with a full kettlebell snatch finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Aim for consistent performance across the full 10 minutes.",
+      "Upper-body pulling and overhead power with a full kettlebell snatch finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if you stop getting enough rest before the next minute.",
+      "Upper-body pulling and overhead power with a full kettlebell snatch finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Aim for consistent performance across the full 10 minutes.",
+      "Upper-body pulling and overhead power with a full kettlebell snatch finish."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "targets": [
+      {
+        "exerciseId": "single-arm-row",
+        "name": "Row",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "kettlebell-snatch",
+        "name": "Snatch",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps if you stop getting enough rest before the next minute.",
+      "Upper-body pulling and overhead power with a full kettlebell snatch finish."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-4"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-shoulder-tap",
+    "name": "Push-Up -> Shoulder Tap",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "ballistic-row",
+    "name": "Ballistic Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-hold-to-leg-raise",
+    "name": "Kettlebell Hold -> Leg Raise",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-dead-clean",
+    "name": "Row -> Dead Clean",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-dead-clean",
+    "name": "Row -> Dead Clean",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Crush Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "sprinter-crunch",
+    "name": "Sprinter Crunch",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-shoulder-tap",
+    "name": "Push-Up -> Shoulder Tap",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-pullover",
+    "name": "Kettlebell Pullover",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "butterfly-sit-up",
+    "name": "Butterfly Sit-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "ballistic-row",
+    "name": "Ballistic Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-hold-to-leg-raise",
+    "name": "Kettlebell Hold -> Leg Raise",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-dead-clean",
+    "name": "Row -> Dead Clean",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "row-to-dead-clean",
+    "name": "Row -> Dead Clean",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Crush Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "sprinter-crunch",
+    "name": "Sprinter Crunch",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-4-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "side": "alternating"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "summer-shred-2026-week-5-6-day-4",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on chest, shoulders, lats, upper back, hip flexors, and core."
+    ]
+  }
+]

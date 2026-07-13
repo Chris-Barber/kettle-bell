@@ -783,6 +783,426 @@
               ]
             }
           ]
+        },
+        {
+          "weekNumber": 5,
+          "label": "Weeks 5-6",
+          "days": [
+            {
+              "dayId": "summer-shred-2026-week-5-6-day-1",
+              "dayName": "Summer Shred 2026 Week 5-6 Day 1",
+              "estimatedMinutes": 38,
+              "intensity": "80% max effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Summer Shred 2026 Week 5-6 Day 1 Coach Video",
+                  "url": "https://youtu.be/cviZM9N6-Uk?si=Ow-Y0780Q-7TtJB3"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-Up", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Part 1 EMOM", "durationText": "15 min", "durationMinutes": 15 },
+                { "label": "Rest", "durationText": "1-2 min", "durationMinutes": 1.5 },
+                { "label": "Part 2 Circuit", "durationText": "15 min", "durationMinutes": 15 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~38-45 min", "durationMinutes": null }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, thoracic spine, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hip flexors, glutes, hamstrings, chest, shoulders, and upper back."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "summer-shred-2026-week-5-6-day-1-part-1",
+                  "name": "Clean, Press, Squat and Swing EMOM",
+                  "type": "emom",
+                  "durationSeconds": 900,
+                  "restAfterBlockSeconds": 90,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "custom",
+                      "minuteNumbers": [1, 4, 7, 10, 13],
+                      "label": "Minute 1 - Right Side",
+                      "notes": "Adjust reps to match the kettlebell weight and finish with time to reset.",
+                      "exercises": [
+                        { "exerciseId": "clean-to-press", "name": "Clean -> Press", "order": 1, "repetitions": "4 total", "side": "right", "notes": "Push press is the written scale option." },
+                        { "exerciseId": "rack-squat", "name": "Squat", "order": 2, "repetitions": "4 total", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "custom",
+                      "minuteNumbers": [2, 5, 8, 11, 14],
+                      "label": "Minute 2 - Left Side",
+                      "notes": "Keep the clean smooth and the squat upright.",
+                      "exercises": [
+                        { "exerciseId": "clean-to-press", "name": "Clean -> Press", "order": 1, "repetitions": "4 total", "side": "left", "notes": "Push press is the written scale option." },
+                        { "exerciseId": "rack-squat", "name": "Squat", "order": 2, "repetitions": "4 total", "side": "left" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "custom",
+                      "minuteNumbers": [3, 6, 9, 12, 15],
+                      "label": "Minute 3 - Swings",
+                      "notes": "Aim for consistent sets of 20 across all five cycles.",
+                      "exercises": [
+                        { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "repetitions": "20 total", "side": "bilateral" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Five cycles of strength work on each side plus a dedicated swing minute.",
+                  "optional": false
+                },
+                {
+                  "id": "summer-shred-2026-week-5-6-day-1-part-2",
+                  "name": "Full Body Strength Circuit",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "kneeling-get-up", "name": "Kneeling Get-Up", "order": 1, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "kneeling-get-up", "name": "Kneeling Get-Up", "order": 2, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "split-stance-row", "name": "Split-Stance Row", "order": 3, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "split-stance-row", "name": "Split-Stance Row", "order": 4, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "crush-chest-press", "name": "Crush Press", "order": 5, "durationSeconds": 40, "side": "bilateral" }
+                  ],
+                  "notes": "Unilateral lower-body strength paired with rowing and chest pressing.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Reduce the EMOM reps if you stop getting enough recovery before the next minute starts.",
+                "Use a lighter kettlebell or switch the circuit to 30 seconds on and 30 seconds off if needed.",
+                "Take additional rest between parts if movement quality starts to drop."
+              ],
+              "coachingNotes": [
+                "The three-minute EMOM wave blends press, squat, and swing work without turning the session into a sprint.",
+                "Keep the kettlebell stable in the rack during kneeling get-ups and rows.",
+                "Compared with the earlier phase, this day leans a little more toward strength than pure conditioning."
+              ]
+            },
+            {
+              "dayId": "summer-shred-2026-week-5-6-day-2",
+              "dayName": "Summer Shred 2026 Week 5-6 Day 2",
+              "estimatedMinutes": 37,
+              "intensity": "80% max effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Summer Shred 2026 Week 5-6 Day 2 Coach Video",
+                  "url": "https://youtu.be/AU0UW7LcmJ0?si=Bqbfjki-6FND8X5b"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-Up", "durationText": "5 min", "durationMinutes": 5 },
+                { "label": "Part 1 EMOM", "durationText": "15 min", "durationMinutes": 15 },
+                { "label": "Rest", "durationText": "1-2 min", "durationMinutes": 1.5 },
+                { "label": "Part 2 Circuit", "durationText": "15 min", "durationMinutes": 15 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~37-44 min", "durationMinutes": null }
+              ],
+              "warmup": {
+                "durationMinutes": 5,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, shoulders, wrists, thoracic spine, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on hip flexors, abdominals, chest, shoulders, upper back, and lower back."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "summer-shred-2026-week-5-6-day-2-part-1",
+                  "name": "Swing, Clean and Thruster EMOM",
+                  "type": "emom",
+                  "durationSeconds": 900,
+                  "restAfterBlockSeconds": 90,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "custom",
+                      "minuteNumbers": [1, 4, 7, 10, 13],
+                      "label": "Minute 1 - Right Side",
+                      "notes": "Generate power from the hips and avoid rushing the sequence.",
+                      "exercises": [
+                        { "exerciseId": "kettlebell-swing", "name": "Swing", "order": 1, "repetitions": "4 total", "side": "right" },
+                        { "exerciseId": "single-arm-clean", "name": "Clean", "order": 2, "repetitions": "4 total", "side": "right" },
+                        { "exerciseId": "single-arm-thruster", "name": "Thruster", "order": 3, "repetitions": "4 total", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "custom",
+                      "minuteNumbers": [2, 5, 8, 11, 14],
+                      "label": "Minute 2 - Left Side",
+                      "notes": "Reduce reps before the complex gets sloppy.",
+                      "exercises": [
+                        { "exerciseId": "kettlebell-swing", "name": "Swing", "order": 1, "repetitions": "4 total", "side": "left" },
+                        { "exerciseId": "single-arm-clean", "name": "Clean", "order": 2, "repetitions": "4 total", "side": "left" },
+                        { "exerciseId": "single-arm-thruster", "name": "Thruster", "order": 3, "repetitions": "4 total", "side": "left" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "custom",
+                      "minuteNumbers": [3, 6, 9, 12, 15],
+                      "label": "Minute 3 - Push-Ups",
+                      "notes": "Keep the plank position strong and cut reps before form breaks.",
+                      "exercises": [
+                        { "exerciseId": "push-up", "name": "Push-Up", "order": 1, "repetitions": "15 total", "side": "bilateral" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Five three-minute cycles that pair kettlebell power work with push-up density.",
+                  "optional": false
+                },
+                {
+                  "id": "summer-shred-2026-week-5-6-day-2-part-2",
+                  "name": "Core Strength and Stability Circuit",
+                  "type": "circuit",
+                  "rounds": 3,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "push-up-to-kb-pull-through", "name": "Push-Up -> Kettlebell Pull Through", "order": 1, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "dead-bug-to-pullover", "name": "Dead Bug -> Pullover", "order": 2, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "farmer-carry", "name": "Suitcase March", "order": 3, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "farmer-carry", "name": "Suitcase March", "order": 4, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "bike-crunch-controlled", "name": "Bike Crunch", "order": 5, "durationSeconds": 40, "side": "alternating" }
+                  ],
+                  "notes": "Core and anti-rotation work under controlled 40/20 pacing.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Reduce the EMOM reps or the push-up count before technique deteriorates.",
+                "Use a lighter kettlebell or switch the circuit to 30 seconds on and 30 seconds off if needed.",
+                "Take extra rest between parts if the thruster or pull-through pattern gets loose."
+              ],
+              "coachingNotes": [
+                "This day shifts toward conditioning and core stability while keeping the whole session full-body.",
+                "The swing, clean, and thruster sequence should stay smooth rather than frantic.",
+                "Suitcase marches and pull-throughs are there to keep the trunk braced under asymmetrical load."
+              ]
+            },
+            {
+              "dayId": "summer-shred-2026-week-5-6-day-3",
+              "dayName": "Summer Shred 2026 Week 5-6 Day 3",
+              "estimatedMinutes": 50,
+              "intensity": "80% max effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Summer Shred 2026 Week 5-6 Day 3 Coach Video",
+                  "url": "https://youtu.be/dlzonY92mpM?si=Nxq3dvmj4lWgCQdy"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-Up", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Part 1 EMOM", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Rest", "durationText": "1-2 min", "durationMinutes": 1.5 },
+                { "label": "Part 2 Circuit", "durationText": "20 min", "durationMinutes": 20 },
+                { "label": "Cool Down", "durationText": "7 min", "durationMinutes": 7 },
+                { "label": "Total", "durationText": "~45-50 min", "durationMinutes": null }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on hips, glutes, hamstrings, ankles, shoulders, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 7,
+                "notes": [
+                  "Daily stretch and mobility.",
+                  "Focus on hip flexors, quads, glutes, hamstrings, chest, shoulders, and upper back."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "summer-shred-2026-week-5-6-day-3-part-1",
+                  "name": "Lower Body Strength Complex",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "restAfterBlockSeconds": 90,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Right Side Complex",
+                      "notes": "Scale between 3 and 5 reps per exercise if recovery gets too short.",
+                      "exercises": [
+                        { "exerciseId": "kettlebell-deadlift", "name": "Deadlift", "order": 1, "repetitions": "5 total", "side": "right" },
+                        { "exerciseId": "single-arm-clean", "name": "Dead Clean", "order": 2, "repetitions": "5 total", "side": "right" },
+                        { "exerciseId": "rack-squat", "name": "Squat", "order": 3, "repetitions": "5 total", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Left Side Complex",
+                      "notes": "Maintain a strong rack position before squatting.",
+                      "exercises": [
+                        { "exerciseId": "kettlebell-deadlift", "name": "Deadlift", "order": 1, "repetitions": "5 total", "side": "left" },
+                        { "exerciseId": "single-arm-clean", "name": "Dead Clean", "order": 2, "repetitions": "5 total", "side": "left" },
+                        { "exerciseId": "rack-squat", "name": "Squat", "order": 3, "repetitions": "5 total", "side": "left" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "The same lower-body strength complex returns with a heavier conditioning follow-up.",
+                  "optional": false
+                },
+                {
+                  "id": "summer-shred-2026-week-5-6-day-3-part-2",
+                  "name": "Full Body Conditioning Circuit",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "kettlebell-swing", "name": "Kettlebell Swing", "order": 1, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "back-lunge", "name": "Back Lunge", "order": 2, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "back-lunge", "name": "Back Lunge", "order": 3, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean -> Push Press", "order": 4, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "dead-clean-to-push-press", "name": "Clean -> Push Press", "order": 5, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "goblet-squat", "name": "Goblet Squat", "order": 6, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "split-stance-row", "name": "Split-Stance Row", "order": 7, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "split-stance-row", "name": "Split-Stance Row", "order": 8, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "push-up", "name": "Push-Up", "order": 9, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "bike-crunch-controlled", "name": "Bike Crunch", "order": 10, "durationSeconds": 40, "side": "alternating" }
+                  ],
+                  "notes": "Two long rounds that cover hinge, lunge, push, squat, pull, and trunk work.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Reduce the EMOM complex from 5 reps to 3-4 reps if needed.",
+                "Use a lighter kettlebell or switch the conditioning block from 40/20 to 30/30 if movement quality drops.",
+                "Take additional rest between parts if the leg and conditioning fatigue compounds too hard."
+              ],
+              "coachingNotes": [
+                "This is the most demanding session of the Week 5-6 block because the long circuit follows a lower-body EMOM.",
+                "Keep the dead clean tight and the squat organized before chasing pace.",
+                "For running alongside the programme, this is the day most likely to interfere with harder run sessions if it is placed badly."
+              ]
+            },
+            {
+              "dayId": "summer-shred-2026-week-5-6-day-4",
+              "dayName": "Summer Shred 2026 Week 5-6 Day 4",
+              "estimatedMinutes": 34,
+              "intensity": "80% max effort",
+              "sourceLinks": [
+                {
+                  "type": "youtube",
+                  "label": "Summer Shred 2026 Week 5-6 Day 4 Coach Video",
+                  "url": "https://youtu.be/wmT66trHgv0?si=EfXfFaG9lV0jQ9Ek"
+                }
+              ],
+              "sessionSummary": [
+                { "label": "Warm-Up", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Part 1 EMOM", "durationText": "10 min", "durationMinutes": 10 },
+                { "label": "Rest", "durationText": "1-2 min", "durationMinutes": 1.5 },
+                { "label": "Part 2 Circuit", "durationText": "20 min", "durationMinutes": 20 },
+                { "label": "Cool Down", "durationText": "5-7 min", "durationMinutes": 6 },
+                { "label": "Total", "durationText": "~41-46 min", "durationMinutes": null }
+              ],
+              "warmup": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Warm-up and mobility.",
+                  "Focus on shoulders, upper back, thoracic spine, wrists, hips, and core activation."
+                ]
+              },
+              "cooldown": {
+                "durationMinutes": 6,
+                "notes": [
+                  "Stretch and mobility.",
+                  "Focus on chest, shoulders, lats, upper back, hip flexors, and core."
+                ]
+              },
+              "blocks": [
+                {
+                  "id": "summer-shred-2026-week-5-6-day-4-part-1",
+                  "name": "Row, Clean and Snatch Complex",
+                  "type": "emom",
+                  "durationSeconds": 600,
+                  "restAfterBlockSeconds": 90,
+                  "minutePattern": [
+                    {
+                      "appliesTo": "odd",
+                      "label": "Right Side Complex",
+                      "notes": "Aim for consistent performance across the full 10 minutes.",
+                      "exercises": [
+                        { "exerciseId": "single-arm-row", "name": "Row", "order": 1, "repetitions": "4 total", "side": "right" },
+                        { "exerciseId": "single-arm-clean", "name": "Clean", "order": 2, "repetitions": "4 total", "side": "right" },
+                        { "exerciseId": "kettlebell-snatch", "name": "Snatch", "order": 3, "repetitions": "4 total", "side": "right" }
+                      ]
+                    },
+                    {
+                      "appliesTo": "even",
+                      "label": "Left Side Complex",
+                      "notes": "Reduce reps if you stop getting enough rest before the next minute.",
+                      "exercises": [
+                        { "exerciseId": "single-arm-row", "name": "Row", "order": 1, "repetitions": "4 total", "side": "left" },
+                        { "exerciseId": "single-arm-clean", "name": "Clean", "order": 2, "repetitions": "4 total", "side": "left" },
+                        { "exerciseId": "kettlebell-snatch", "name": "Snatch", "order": 3, "repetitions": "4 total", "side": "left" }
+                      ]
+                    }
+                  ],
+                  "exercises": [],
+                  "notes": "Upper-body pulling and overhead power with a full kettlebell snatch finish.",
+                  "optional": false
+                },
+                {
+                  "id": "summer-shred-2026-week-5-6-day-4-part-2",
+                  "name": "Upper Body and Core Conditioning Circuit",
+                  "type": "circuit",
+                  "rounds": 2,
+                  "workSeconds": 40,
+                  "restSeconds": 20,
+                  "exercises": [
+                    { "exerciseId": "push-up-to-shoulder-tap", "name": "Push-Up -> Shoulder Tap", "order": 1, "durationSeconds": 40, "side": "alternating" },
+                    { "exerciseId": "kettlebell-pullover", "name": "Kettlebell Pullover", "order": 2, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "butterfly-sit-up", "name": "Butterfly Sit-Up", "order": 3, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "goblet-squat", "name": "Goblet Squat", "order": 4, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "ballistic-row", "name": "Ballistic Row", "order": 5, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "kettlebell-hold-to-leg-raise", "name": "Kettlebell Hold -> Leg Raise", "order": 6, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "row-to-dead-clean", "name": "Row -> Dead Clean", "order": 7, "durationSeconds": 40, "side": "right" },
+                    { "exerciseId": "row-to-dead-clean", "name": "Row -> Dead Clean", "order": 8, "durationSeconds": 40, "side": "left" },
+                    { "exerciseId": "crush-chest-press", "name": "Crush Press", "order": 9, "durationSeconds": 40, "side": "bilateral" },
+                    { "exerciseId": "sprinter-crunch", "name": "Sprinter Crunch", "order": 10, "durationSeconds": 40, "side": "alternating" }
+                  ],
+                  "notes": "Two dense rounds of upper-body and trunk work under 40/20 pacing.",
+                  "optional": false
+                }
+              ],
+              "scalingNotes": [
+                "Reduce the EMOM reps or use a lighter kettlebell if the snatch path starts to get sloppy.",
+                "Switch the circuit from 40 seconds on and 20 seconds off to 30/30 if needed.",
+                "Take extra rest between parts if the overhead and core work stop feeling controlled."
+              ],
+              "coachingNotes": [
+                "Despite the upper-body label, this day still trains the whole body through squat, hinge, pull, press, and trunk work.",
+                "Keep the row and clean organized so the snatch finishes from hip power rather than arm pull.",
+                "The second circuit is core-heavy and should stay crisp rather than rushed."
+              ]
+            }
+          ]
         }
       ]
     }

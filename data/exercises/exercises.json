@@ -32,9 +32,10 @@
     },
     "variations": [],
     "usedInPhases": [
-      "april-2026"
+      "april-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 1,
+    "usageCount": 2,
     "firstSeenPhase": "april-2026"
   },
   {
@@ -589,7 +590,7 @@
       "shred",
       "summer-shred-2026"
     ],
-    "usageCount": 16,
+    "usageCount": 18,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -627,7 +628,7 @@
       "runner-strength-shred-12-week",
       "summer-shred-2026"
     ],
-    "usageCount": 13,
+    "usageCount": 14,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -816,7 +817,7 @@
       "shred",
       "summer-shred-2026"
     ],
-    "usageCount": 16,
+    "usageCount": 18,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -934,7 +935,7 @@
       "runner-strength-shred-12-week",
       "summer-shred-2026"
     ],
-    "usageCount": 13,
+    "usageCount": 14,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -1015,7 +1016,7 @@
       "shred",
       "summer-shred-2026"
     ],
-    "usageCount": 38,
+    "usageCount": 42,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -1165,9 +1166,10 @@
       "june-2026",
       "may-2026",
       "runner-strength-shred-12-week",
-      "shred"
+      "shred",
+      "summer-shred-2026"
     ],
-    "usageCount": 21,
+    "usageCount": 23,
     "firstSeenPhase": "base-camp"
   },
   {
@@ -1321,7 +1323,7 @@
       "may-2026",
       "summer-shred-2026"
     ],
-    "usageCount": 6,
+    "usageCount": 8,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1479,7 +1481,7 @@
       "runner-strength-shred-12-week",
       "summer-shred-2026"
     ],
-    "usageCount": 18,
+    "usageCount": 20,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1587,7 +1589,7 @@
       "runner-strength-shred-12-week",
       "summer-shred-2026"
     ],
-    "usageCount": 14,
+    "usageCount": 16,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1636,7 +1638,7 @@
       "runner-strength-shred-12-week",
       "summer-shred-2026"
     ],
-    "usageCount": 11,
+    "usageCount": 12,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1684,7 +1686,7 @@
       "runner-strength-shred-12-week",
       "summer-shred-2026"
     ],
-    "usageCount": 30,
+    "usageCount": 32,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1818,7 +1820,7 @@
       "june-2026",
       "summer-shred-2026"
     ],
-    "usageCount": 7,
+    "usageCount": 9,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1900,9 +1902,10 @@
     "usedInPhases": [
       "april-2026",
       "build-burn",
-      "may-2026"
+      "may-2026",
+      "summer-shred-2026"
     ],
-    "usageCount": 5,
+    "usageCount": 7,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -1942,9 +1945,10 @@
       }
     ],
     "usedInPhases": [
-      "build-burn"
+      "build-burn",
+      "summer-shred-2026"
     ],
-    "usageCount": 4,
+    "usageCount": 6,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -2114,9 +2118,10 @@
     "variations": [],
     "usedInPhases": [
       "april-2026",
-      "build-burn"
+      "build-burn",
+      "summer-shred-2026"
     ],
-    "usageCount": 3,
+    "usageCount": 4,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -2160,9 +2165,10 @@
     "usedInPhases": [
       "build-burn",
       "may-2026",
-      "runner-strength-shred-12-week"
+      "runner-strength-shred-12-week",
+      "summer-shred-2026"
     ],
-    "usageCount": 4,
+    "usageCount": 5,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -2249,7 +2255,7 @@
       "runner-strength-shred-12-week",
       "summer-shred-2026"
     ],
-    "usageCount": 10,
+    "usageCount": 14,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -2374,7 +2380,7 @@
       "june-2026",
       "summer-shred-2026"
     ],
-    "usageCount": 7,
+    "usageCount": 9,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -2614,7 +2620,7 @@
       "runner-strength-shred-12-week",
       "summer-shred-2026"
     ],
-    "usageCount": 17,
+    "usageCount": 19,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -2760,9 +2766,10 @@
     },
     "variations": [],
     "usedInPhases": [
-      "build-burn"
+      "build-burn",
+      "summer-shred-2026"
     ],
-    "usageCount": 1,
+    "usageCount": 2,
     "firstSeenPhase": "build-burn"
   },
   {
@@ -2933,7 +2940,7 @@
       "shred",
       "summer-shred-2026"
     ],
-    "usageCount": 16,
+    "usageCount": 18,
     "firstSeenPhase": "june-2026"
   },
   {
@@ -3991,7 +3998,7 @@
       "shred",
       "summer-shred-2026"
     ],
-    "usageCount": 48,
+    "usageCount": 54,
     "firstSeenPhase": "shred"
   },
   {
@@ -4031,7 +4038,7 @@
       "shred",
       "summer-shred-2026"
     ],
-    "usageCount": 41,
+    "usageCount": 43,
     "firstSeenPhase": "shred"
   },
   {
@@ -4067,7 +4074,7 @@
       "shred",
       "summer-shred-2026"
     ],
-    "usageCount": 12,
+    "usageCount": 16,
     "firstSeenPhase": "shred"
   },
   {
@@ -4142,5 +4149,46 @@
     ],
     "usageCount": 2,
     "firstSeenPhase": "shred"
+  },
+  {
+    "exerciseId": "kettlebell-hold-to-leg-raise",
+    "name": "Kettlebell Hold to Leg Raise",
+    "aliases": [
+      "Kettlebell Hold -> Leg Raise"
+    ],
+    "movementPatterns": [
+      "core",
+      "shoulder-stability",
+      "hip-flexion"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "core",
+      "hip-flexors",
+      "shoulders"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the kettlebell stable while the legs move.",
+      "Brace the trunk so the lower back does not arch."
+    ],
+    "commonMistakes": [
+      "Letting the bell drift while raising the legs.",
+      "Swinging the legs instead of controlling the rep."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [],
+    "usedInPhases": [
+      "summer-shred-2026"
+    ],
+    "usageCount": 1,
+    "firstSeenPhase": "summer-shred-2026"
   }
 ]

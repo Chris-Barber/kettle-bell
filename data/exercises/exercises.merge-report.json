@@ -1,11 +1,18 @@
 {
-  "scannedEntries": 161,
-  "uniqueMasterExercises": 103,
+  "scannedEntries": 169,
+  "uniqueMasterExercises": 104,
   "duplicateExerciseIds": [
     {
       "exerciseId": "back-lunge",
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#22",
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#1"
+      ]
+    },
+    {
+      "exerciseId": "ballistic-row",
+      "sources": [
+        "april-2026:data/exercises/april-2026.exercises.json#8",
         "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#0"
       ]
     },
@@ -14,14 +21,14 @@
       "sources": [
         "base-camp:data/exercises/base-camp.exercises.json#9",
         "june-2026:data/exercises/june-2026.exercises.json#0",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#1"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#2"
       ]
     },
     {
       "exerciseId": "burpee",
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#10",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#2"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#3"
       ]
     },
     {
@@ -29,49 +36,49 @@
       "sources": [
         "base-camp:data/exercises/base-camp.exercises.json#20",
         "june-2026:data/exercises/june-2026.exercises.json#1",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#3"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#4"
       ]
     },
     {
       "exerciseId": "clean-to-alternating-lunge",
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#32",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#4"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#5"
       ]
     },
     {
       "exerciseId": "clean-to-press",
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#1",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#5"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#6"
       ]
     },
     {
       "exerciseId": "clean-to-squat",
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#17",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#6"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#7"
       ]
     },
     {
       "exerciseId": "clean-to-waiter-press",
       "sources": [
         "shred:data/exercises/shred.exercises.json#2",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#7"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#8"
       ]
     },
     {
       "exerciseId": "crush-chest-press",
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#13",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#8"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#9"
       ]
     },
     {
       "exerciseId": "dead-bug-to-pullover",
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#19",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#9"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#10"
       ]
     },
     {
@@ -86,7 +93,7 @@
       "sources": [
         "june-2026:data/exercises/june-2026.exercises.json#3",
         "shred:data/exercises/shred.exercises.json#5",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#10"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#11"
       ]
     },
     {
@@ -94,21 +101,21 @@
       "sources": [
         "june-2026:data/exercises/june-2026.exercises.json#4",
         "shred:data/exercises/shred.exercises.json#8",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#11"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#12"
       ]
     },
     {
       "exerciseId": "farmer-carry",
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#20",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#12"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#13"
       ]
     },
     {
       "exerciseId": "forward-lunge",
       "sources": [
         "base-camp:data/exercises/base-camp.exercises.json#19",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#13"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#14"
       ]
     },
     {
@@ -116,7 +123,7 @@
       "sources": [
         "base-camp:data/exercises/base-camp.exercises.json#10",
         "june-2026:data/exercises/june-2026.exercises.json#5",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#14"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#15"
       ]
     },
     {
@@ -124,7 +131,7 @@
       "sources": [
         "base-camp:data/exercises/base-camp.exercises.json#5",
         "june-2026:data/exercises/june-2026.exercises.json#6",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#15"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#16"
       ]
     },
     {
@@ -132,7 +139,7 @@
       "sources": [
         "base-camp:data/exercises/base-camp.exercises.json#17",
         "june-2026:data/exercises/june-2026.exercises.json#7",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#16"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#17"
       ]
     },
     {
@@ -140,7 +147,7 @@
       "sources": [
         "base-camp:data/exercises/base-camp.exercises.json#16",
         "june-2026:data/exercises/june-2026.exercises.json#8",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#17"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#18"
       ]
     },
     {
@@ -148,7 +155,7 @@
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#33",
         "june-2026:data/exercises/june-2026.exercises.json#9",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#18"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#19"
       ]
     },
     {
@@ -163,14 +170,21 @@
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#15",
         "june-2026:data/exercises/june-2026.exercises.json#11",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#19"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#20"
       ]
     },
     {
       "exerciseId": "kettlebell-pullover",
       "sources": [
         "base-camp:data/exercises/base-camp.exercises.json#8",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#20"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#22"
+      ]
+    },
+    {
+      "exerciseId": "kettlebell-snatch",
+      "sources": [
+        "build-burn:data/exercises/build-burn.exercises.json#27",
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#23"
       ]
     },
     {
@@ -178,14 +192,21 @@
       "sources": [
         "base-camp:data/exercises/base-camp.exercises.json#0",
         "june-2026:data/exercises/june-2026.exercises.json#12",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#21"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#25"
+      ]
+    },
+    {
+      "exerciseId": "kneeling-get-up",
+      "sources": [
+        "build-burn:data/exercises/build-burn.exercises.json#3",
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#24"
       ]
     },
     {
       "exerciseId": "offset-push-up",
       "sources": [
         "shred:data/exercises/shred.exercises.json#0",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#22"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#26"
       ]
     },
     {
@@ -200,42 +221,57 @@
       "sources": [
         "base-camp:data/exercises/base-camp.exercises.json#12",
         "june-2026:data/exercises/june-2026.exercises.json#14",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#23"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#27"
       ]
     },
     {
       "exerciseId": "plank-to-shoulder-tap",
       "sources": [
         "base-camp:data/exercises/base-camp.exercises.json#21",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#24"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#28"
       ]
     },
     {
       "exerciseId": "push-press",
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#34",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#25"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#29"
       ]
     },
     {
       "exerciseId": "push-up",
       "sources": [
         "base-camp:data/exercises/base-camp.exercises.json#1",
-        "june-2026:data/exercises/june-2026.exercises.json#15"
+        "june-2026:data/exercises/june-2026.exercises.json#15",
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#30"
       ]
     },
     {
       "exerciseId": "push-up-to-climber",
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#29",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#26"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#31"
+      ]
+    },
+    {
+      "exerciseId": "push-up-to-kb-pull-through",
+      "sources": [
+        "build-burn:data/exercises/build-burn.exercises.json#16",
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#32"
+      ]
+    },
+    {
+      "exerciseId": "push-up-to-shoulder-tap",
+      "sources": [
+        "build-burn:data/exercises/build-burn.exercises.json#5",
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#33"
       ]
     },
     {
       "exerciseId": "rack-squat",
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#24",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#27"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#34"
       ]
     },
     {
@@ -264,42 +300,49 @@
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#35",
         "june-2026:data/exercises/june-2026.exercises.json#19",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#28"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#35"
       ]
     },
     {
       "exerciseId": "single-arm-clean",
       "sources": [
         "shred:data/exercises/shred.exercises.json#1",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#29"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#36"
       ]
     },
     {
       "exerciseId": "single-arm-row",
       "sources": [
         "shred:data/exercises/shred.exercises.json#10",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#30"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#37"
       ]
     },
     {
       "exerciseId": "single-arm-thruster",
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#31",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#31"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#38"
       ]
     },
     {
       "exerciseId": "skipping",
       "sources": [
         "april-2026:data/exercises/april-2026.exercises.json#6",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#32"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#39"
       ]
     },
     {
       "exerciseId": "split-stance-row",
       "sources": [
         "shred:data/exercises/shred.exercises.json#7",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#33"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#41"
+      ]
+    },
+    {
+      "exerciseId": "sprinter-crunch",
+      "sources": [
+        "build-burn:data/exercises/build-burn.exercises.json#9",
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#40"
       ]
     },
     {
@@ -313,7 +356,7 @@
       "exerciseId": "walking-plank",
       "sources": [
         "shred:data/exercises/shred.exercises.json#9",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#35"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#43"
       ]
     },
     {
@@ -321,7 +364,7 @@
       "sources": [
         "build-burn:data/exercises/build-burn.exercises.json#6",
         "june-2026:data/exercises/june-2026.exercises.json#21",
-        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#34"
+        "summer-shred-2026:data/exercises/summer-shred-2026.exercises.json#42"
       ]
     }
   ],

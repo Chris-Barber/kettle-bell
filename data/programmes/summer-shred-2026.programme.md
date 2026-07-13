@@ -685,3 +685,357 @@
 - Keep the offset push-ups strict, the cleans crisp, and the half snatches clean overhead.
 - Avoid rushing the waiter press and stabilize the kettlebell before finishing each rep.
 - This day closes the phase with a strong upper-body conditioning emphasis.
+
+### Week 5: Weeks 5-6
+
+#### Summer Shred 2026 Week 5-6 Day 1
+
+- Day ID: summer-shred-2026-week-5-6-day-1
+- Estimated Duration: 38 min
+- Intensity: 80% max effort
+
+##### Source Links
+
+- [Summer Shred 2026 Week 5-6 Day 1 Coach Video](https://youtu.be/cviZM9N6-Uk?si=Ow-Y0780Q-7TtJB3) (youtube)
+
+##### Session Summary
+
+| Segment | Duration | Minutes |
+| --- | --- | --- |
+| Warm-Up | 5-7 min | 6 min |
+| Part 1 EMOM | 15 min | 15 min |
+| Rest | 1-2 min | 1.5 min |
+| Part 2 Circuit | 15 min | 15 min |
+| Cool Down | 7 min | 7 min |
+| Total | ~38-45 min |  |
+
+##### Warm-up
+
+- Duration: 6 min
+
+- Warm-up and mobility.
+- Focus on hips, shoulders, thoracic spine, and core activation.
+
+##### Cool Down
+
+- Duration: 7 min
+
+- Daily stretch and mobility.
+- Focus on hip flexors, glutes, hamstrings, chest, shoulders, and upper back.
+
+##### Blocks
+
+###### Clean, Press, Squat and Swing EMOM
+
+- Block ID: summer-shred-2026-week-5-6-day-1-part-1
+- Type: emom
+- Duration: 900 sec (15 min)
+- Rest After Block: 90 sec (1.5 min)
+- Optional: No
+- Notes: Five cycles of strength work on each side plus a dedicated swing minute.
+
+**Minute Pattern**
+
+| Applies To | Minute Numbers | Label | Exercises | Notes |
+| --- | --- | --- | --- | --- |
+| custom | 1, 4, 7, 10, 13 | Minute 1 - Right Side | 1. Clean -> Press (right, 4 total); 2. Squat (right, 4 total) | Adjust reps to match the kettlebell weight and finish with time to reset. |
+| custom | 2, 5, 8, 11, 14 | Minute 2 - Left Side | 1. Clean -> Press (left, 4 total); 2. Squat (left, 4 total) | Keep the clean smooth and the squat upright. |
+| custom | 3, 6, 9, 12, 15 | Minute 3 - Swings | 1. Kettlebell Swing (bilateral, 20 total) | Aim for consistent sets of 20 across all five cycles. |
+
+###### Full Body Strength Circuit
+
+- Block ID: summer-shred-2026-week-5-6-day-1-part-2
+- Type: circuit
+- Rounds: 3
+- Work Interval: 40 sec
+- Rest Interval: 20 sec
+- Optional: No
+- Notes: Unilateral lower-body strength paired with rowing and chest pressing.
+
+**Exercises**
+
+| Order | Exercise | Exercise ID | Side | Duration | Repetitions | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Kneeling Get-Up | kneeling-get-up | right | 40 sec |  |  |
+| 2 | Kneeling Get-Up | kneeling-get-up | left | 40 sec |  |  |
+| 3 | Split-Stance Row | split-stance-row | right | 40 sec |  |  |
+| 4 | Split-Stance Row | split-stance-row | left | 40 sec |  |  |
+| 5 | Crush Press | crush-chest-press | bilateral | 40 sec |  |  |
+
+##### Scaling Notes
+
+- Reduce the EMOM reps if you stop getting enough recovery before the next minute starts.
+- Use a lighter kettlebell or switch the circuit to 30 seconds on and 30 seconds off if needed.
+- Take additional rest between parts if movement quality starts to drop.
+
+##### Coaching Notes
+
+- The three-minute EMOM wave blends press, squat, and swing work without turning the session into a sprint.
+- Keep the kettlebell stable in the rack during kneeling get-ups and rows.
+- Compared with the earlier phase, this day leans a little more toward strength than pure conditioning.
+
+#### Summer Shred 2026 Week 5-6 Day 2
+
+- Day ID: summer-shred-2026-week-5-6-day-2
+- Estimated Duration: 37 min
+- Intensity: 80% max effort
+
+##### Source Links
+
+- [Summer Shred 2026 Week 5-6 Day 2 Coach Video](https://youtu.be/AU0UW7LcmJ0?si=Bqbfjki-6FND8X5b) (youtube)
+
+##### Session Summary
+
+| Segment | Duration | Minutes |
+| --- | --- | --- |
+| Warm-Up | 5 min | 5 min |
+| Part 1 EMOM | 15 min | 15 min |
+| Rest | 1-2 min | 1.5 min |
+| Part 2 Circuit | 15 min | 15 min |
+| Cool Down | 5-7 min | 6 min |
+| Total | ~37-44 min |  |
+
+##### Warm-up
+
+- Duration: 5 min
+
+- Warm-up and mobility.
+- Focus on hips, shoulders, wrists, thoracic spine, and core activation.
+
+##### Cool Down
+
+- Duration: 6 min
+
+- Stretch and mobility.
+- Focus on hip flexors, abdominals, chest, shoulders, upper back, and lower back.
+
+##### Blocks
+
+###### Swing, Clean and Thruster EMOM
+
+- Block ID: summer-shred-2026-week-5-6-day-2-part-1
+- Type: emom
+- Duration: 900 sec (15 min)
+- Rest After Block: 90 sec (1.5 min)
+- Optional: No
+- Notes: Five three-minute cycles that pair kettlebell power work with push-up density.
+
+**Minute Pattern**
+
+| Applies To | Minute Numbers | Label | Exercises | Notes |
+| --- | --- | --- | --- | --- |
+| custom | 1, 4, 7, 10, 13 | Minute 1 - Right Side | 1. Swing (right, 4 total); 2. Clean (right, 4 total); 3. Thruster (right, 4 total) | Generate power from the hips and avoid rushing the sequence. |
+| custom | 2, 5, 8, 11, 14 | Minute 2 - Left Side | 1. Swing (left, 4 total); 2. Clean (left, 4 total); 3. Thruster (left, 4 total) | Reduce reps before the complex gets sloppy. |
+| custom | 3, 6, 9, 12, 15 | Minute 3 - Push-Ups | 1. Push-Up (bilateral, 15 total) | Keep the plank position strong and cut reps before form breaks. |
+
+###### Core Strength and Stability Circuit
+
+- Block ID: summer-shred-2026-week-5-6-day-2-part-2
+- Type: circuit
+- Rounds: 3
+- Work Interval: 40 sec
+- Rest Interval: 20 sec
+- Optional: No
+- Notes: Core and anti-rotation work under controlled 40/20 pacing.
+
+**Exercises**
+
+| Order | Exercise | Exercise ID | Side | Duration | Repetitions | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Push-Up -> Kettlebell Pull Through | push-up-to-kb-pull-through | alternating | 40 sec |  |  |
+| 2 | Dead Bug -> Pullover | dead-bug-to-pullover | bilateral | 40 sec |  |  |
+| 3 | Suitcase March | farmer-carry | right | 40 sec |  |  |
+| 4 | Suitcase March | farmer-carry | left | 40 sec |  |  |
+| 5 | Bike Crunch | bike-crunch-controlled | alternating | 40 sec |  |  |
+
+##### Scaling Notes
+
+- Reduce the EMOM reps or the push-up count before technique deteriorates.
+- Use a lighter kettlebell or switch the circuit to 30 seconds on and 30 seconds off if needed.
+- Take extra rest between parts if the thruster or pull-through pattern gets loose.
+
+##### Coaching Notes
+
+- This day shifts toward conditioning and core stability while keeping the whole session full-body.
+- The swing, clean, and thruster sequence should stay smooth rather than frantic.
+- Suitcase marches and pull-throughs are there to keep the trunk braced under asymmetrical load.
+
+#### Summer Shred 2026 Week 5-6 Day 3
+
+- Day ID: summer-shred-2026-week-5-6-day-3
+- Estimated Duration: 50 min
+- Intensity: 80% max effort
+
+##### Source Links
+
+- [Summer Shred 2026 Week 5-6 Day 3 Coach Video](https://youtu.be/dlzonY92mpM?si=Nxq3dvmj4lWgCQdy) (youtube)
+
+##### Session Summary
+
+| Segment | Duration | Minutes |
+| --- | --- | --- |
+| Warm-Up | 5-7 min | 6 min |
+| Part 1 EMOM | 10 min | 10 min |
+| Rest | 1-2 min | 1.5 min |
+| Part 2 Circuit | 20 min | 20 min |
+| Cool Down | 7 min | 7 min |
+| Total | ~45-50 min |  |
+
+##### Warm-up
+
+- Duration: 6 min
+
+- Warm-up and mobility.
+- Focus on hips, glutes, hamstrings, ankles, shoulders, and core activation.
+
+##### Cool Down
+
+- Duration: 7 min
+
+- Daily stretch and mobility.
+- Focus on hip flexors, quads, glutes, hamstrings, chest, shoulders, and upper back.
+
+##### Blocks
+
+###### Lower Body Strength Complex
+
+- Block ID: summer-shred-2026-week-5-6-day-3-part-1
+- Type: emom
+- Duration: 600 sec (10 min)
+- Rest After Block: 90 sec (1.5 min)
+- Optional: No
+- Notes: The same lower-body strength complex returns with a heavier conditioning follow-up.
+
+**Minute Pattern**
+
+| Applies To | Minute Numbers | Label | Exercises | Notes |
+| --- | --- | --- | --- | --- |
+| odd |  | Right Side Complex | 1. Deadlift (right, 5 total); 2. Dead Clean (right, 5 total); 3. Squat (right, 5 total) | Scale between 3 and 5 reps per exercise if recovery gets too short. |
+| even |  | Left Side Complex | 1. Deadlift (left, 5 total); 2. Dead Clean (left, 5 total); 3. Squat (left, 5 total) | Maintain a strong rack position before squatting. |
+
+###### Full Body Conditioning Circuit
+
+- Block ID: summer-shred-2026-week-5-6-day-3-part-2
+- Type: circuit
+- Rounds: 2
+- Work Interval: 40 sec
+- Rest Interval: 20 sec
+- Optional: No
+- Notes: Two long rounds that cover hinge, lunge, push, squat, pull, and trunk work.
+
+**Exercises**
+
+| Order | Exercise | Exercise ID | Side | Duration | Repetitions | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Kettlebell Swing | kettlebell-swing | bilateral | 40 sec |  |  |
+| 2 | Back Lunge | back-lunge | right | 40 sec |  |  |
+| 3 | Back Lunge | back-lunge | left | 40 sec |  |  |
+| 4 | Clean -> Push Press | dead-clean-to-push-press | right | 40 sec |  |  |
+| 5 | Clean -> Push Press | dead-clean-to-push-press | left | 40 sec |  |  |
+| 6 | Goblet Squat | goblet-squat | bilateral | 40 sec |  |  |
+| 7 | Split-Stance Row | split-stance-row | right | 40 sec |  |  |
+| 8 | Split-Stance Row | split-stance-row | left | 40 sec |  |  |
+| 9 | Push-Up | push-up | bilateral | 40 sec |  |  |
+| 10 | Bike Crunch | bike-crunch-controlled | alternating | 40 sec |  |  |
+
+##### Scaling Notes
+
+- Reduce the EMOM complex from 5 reps to 3-4 reps if needed.
+- Use a lighter kettlebell or switch the conditioning block from 40/20 to 30/30 if movement quality drops.
+- Take additional rest between parts if the leg and conditioning fatigue compounds too hard.
+
+##### Coaching Notes
+
+- This is the most demanding session of the Week 5-6 block because the long circuit follows a lower-body EMOM.
+- Keep the dead clean tight and the squat organized before chasing pace.
+- For running alongside the programme, this is the day most likely to interfere with harder run sessions if it is placed badly.
+
+#### Summer Shred 2026 Week 5-6 Day 4
+
+- Day ID: summer-shred-2026-week-5-6-day-4
+- Estimated Duration: 34 min
+- Intensity: 80% max effort
+
+##### Source Links
+
+- [Summer Shred 2026 Week 5-6 Day 4 Coach Video](https://youtu.be/wmT66trHgv0?si=EfXfFaG9lV0jQ9Ek) (youtube)
+
+##### Session Summary
+
+| Segment | Duration | Minutes |
+| --- | --- | --- |
+| Warm-Up | 5-7 min | 6 min |
+| Part 1 EMOM | 10 min | 10 min |
+| Rest | 1-2 min | 1.5 min |
+| Part 2 Circuit | 20 min | 20 min |
+| Cool Down | 5-7 min | 6 min |
+| Total | ~41-46 min |  |
+
+##### Warm-up
+
+- Duration: 6 min
+
+- Warm-up and mobility.
+- Focus on shoulders, upper back, thoracic spine, wrists, hips, and core activation.
+
+##### Cool Down
+
+- Duration: 6 min
+
+- Stretch and mobility.
+- Focus on chest, shoulders, lats, upper back, hip flexors, and core.
+
+##### Blocks
+
+###### Row, Clean and Snatch Complex
+
+- Block ID: summer-shred-2026-week-5-6-day-4-part-1
+- Type: emom
+- Duration: 600 sec (10 min)
+- Rest After Block: 90 sec (1.5 min)
+- Optional: No
+- Notes: Upper-body pulling and overhead power with a full kettlebell snatch finish.
+
+**Minute Pattern**
+
+| Applies To | Minute Numbers | Label | Exercises | Notes |
+| --- | --- | --- | --- | --- |
+| odd |  | Right Side Complex | 1. Row (right, 4 total); 2. Clean (right, 4 total); 3. Snatch (right, 4 total) | Aim for consistent performance across the full 10 minutes. |
+| even |  | Left Side Complex | 1. Row (left, 4 total); 2. Clean (left, 4 total); 3. Snatch (left, 4 total) | Reduce reps if you stop getting enough rest before the next minute. |
+
+###### Upper Body and Core Conditioning Circuit
+
+- Block ID: summer-shred-2026-week-5-6-day-4-part-2
+- Type: circuit
+- Rounds: 2
+- Work Interval: 40 sec
+- Rest Interval: 20 sec
+- Optional: No
+- Notes: Two dense rounds of upper-body and trunk work under 40/20 pacing.
+
+**Exercises**
+
+| Order | Exercise | Exercise ID | Side | Duration | Repetitions | Notes |
+| --- | --- | --- | --- | --- | --- | --- |
+| 1 | Push-Up -> Shoulder Tap | push-up-to-shoulder-tap | alternating | 40 sec |  |  |
+| 2 | Kettlebell Pullover | kettlebell-pullover | bilateral | 40 sec |  |  |
+| 3 | Butterfly Sit-Up | butterfly-sit-up | bilateral | 40 sec |  |  |
+| 4 | Goblet Squat | goblet-squat | bilateral | 40 sec |  |  |
+| 5 | Ballistic Row | ballistic-row | bilateral | 40 sec |  |  |
+| 6 | Kettlebell Hold -> Leg Raise | kettlebell-hold-to-leg-raise | bilateral | 40 sec |  |  |
+| 7 | Row -> Dead Clean | row-to-dead-clean | right | 40 sec |  |  |
+| 8 | Row -> Dead Clean | row-to-dead-clean | left | 40 sec |  |  |
+| 9 | Crush Press | crush-chest-press | bilateral | 40 sec |  |  |
+| 10 | Sprinter Crunch | sprinter-crunch | alternating | 40 sec |  |  |
+
+##### Scaling Notes
+
+- Reduce the EMOM reps or use a lighter kettlebell if the snatch path starts to get sloppy.
+- Switch the circuit from 40 seconds on and 20 seconds off to 30/30 if needed.
+- Take extra rest between parts if the overhead and core work stop feeling controlled.
+
+##### Coaching Notes
+
+- Despite the upper-body label, this day still trains the whole body through squat, hinge, pull, press, and trunk work.
+- Keep the row and clean organized so the snatch finishes from hip power rather than arm pull.
+- The second circuit is core-heavy and should stay crisp rather than rushed.

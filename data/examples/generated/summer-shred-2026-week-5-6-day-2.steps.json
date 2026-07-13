@@ -1,0 +1,806 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 300,
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, wrists, thoracic spine, and core activation."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Generate power from the hips and avoid rushing the sequence.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps before the complex gets sloppy.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Push-Ups",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "15 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the plank position strong and cut reps before form breaks.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Generate power from the hips and avoid rushing the sequence.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps before the complex gets sloppy.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Push-Ups",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "15 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the plank position strong and cut reps before form breaks.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Generate power from the hips and avoid rushing the sequence.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps before the complex gets sloppy.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Push-Ups",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "15 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the plank position strong and cut reps before form breaks.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Generate power from the hips and avoid rushing the sequence.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 11,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps before the complex gets sloppy.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Push-Ups",
+    "durationSeconds": 60,
+    "minuteNumber": 12,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "15 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the plank position strong and cut reps before form breaks.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 13,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Generate power from the hips and avoid rushing the sequence.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 14,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Swing",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Clean",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-thruster",
+        "name": "Thruster",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Reduce reps before the complex gets sloppy.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Push-Ups",
+    "durationSeconds": 60,
+    "minuteNumber": 15,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "targets": [
+      {
+        "exerciseId": "push-up",
+        "name": "Push-Up",
+        "repetitions": "15 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the plank position strong and cut reps before form breaks.",
+      "Five three-minute cycles that pair kettlebell power work with push-up density."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-2"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-kb-pull-through",
+    "name": "Push-Up -> Kettlebell Pull Through",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-bug-to-pullover",
+    "name": "Dead Bug -> Pullover",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-kb-pull-through",
+    "name": "Push-Up -> Kettlebell Pull Through",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-bug-to-pullover",
+    "name": "Dead Bug -> Pullover",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up-to-kb-pull-through",
+    "name": "Push-Up -> Kettlebell Pull Through",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-bug-to-pullover",
+    "name": "Dead Bug -> Pullover",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "farmer-carry",
+    "name": "Suitcase March",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-5-6-day-2-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "side": "alternating"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 360,
+    "dayId": "summer-shred-2026-week-5-6-day-2",
+    "notes": [
+      "Stretch and mobility.",
+      "Focus on hip flexors, abdominals, chest, shoulders, upper back, and lower back."
+    ]
+  }
+]

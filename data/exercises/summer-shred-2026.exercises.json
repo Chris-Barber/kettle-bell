@@ -1,5 +1,38 @@
 [
   {
+    "exerciseId": "ballistic-row",
+    "name": "Ballistic Row",
+    "aliases": [],
+    "movementPatterns": [
+      "row",
+      "ballistic"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "upper-back",
+      "lats",
+      "core",
+      "posterior-chain"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Drive the row with intent but keep the torso quiet.",
+      "Stay hinged and let the back finish the pull instead of snapping upright."
+    ],
+    "commonMistakes": [
+      "Turning the rep into a shrug.",
+      "Using the lower back to create speed."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
     "exerciseId": "back-lunge",
     "name": "Back Lunge",
     "aliases": [],
@@ -640,6 +673,42 @@
     ]
   },
   {
+    "exerciseId": "kettlebell-hold-to-leg-raise",
+    "name": "Kettlebell Hold to Leg Raise",
+    "aliases": [
+      "Kettlebell Hold -> Leg Raise"
+    ],
+    "movementPatterns": [
+      "core",
+      "shoulder-stability",
+      "hip-flexion"
+    ],
+    "equipment": [
+      "Kettlebell",
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "core",
+      "hip-flexors",
+      "shoulders"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the kettlebell stable while the legs move.",
+      "Brace the trunk so the lower back does not arch."
+    ],
+    "commonMistakes": [
+      "Letting the bell drift while raising the legs.",
+      "Swinging the legs instead of controlling the rep."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
     "exerciseId": "kettlebell-pullover",
     "name": "Kettlebell Pullover",
     "aliases": [],
@@ -667,6 +736,80 @@
       "videoUrls": []
     },
     "variations": []
+  },
+  {
+    "exerciseId": "kettlebell-snatch",
+    "name": "Kettlebell Snatch",
+    "aliases": [],
+    "movementPatterns": [
+      "hinge",
+      "snatch"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "posterior-chain",
+      "shoulders",
+      "upper-back",
+      "grip"
+    ],
+    "difficulty": "advanced",
+    "coachingCues": [
+      "Use the hips to float the bell and punch through cleanly overhead.",
+      "Switch hands before grip failure shows up."
+    ],
+    "commonMistakes": [
+      "Casting the bell away from the body.",
+      "Slamming the bell onto the forearm."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [
+      {
+        "name": "Half snatch"
+      }
+    ]
+  },
+  {
+    "exerciseId": "kneeling-get-up",
+    "name": "Kneeling Get-Up",
+    "aliases": [],
+    "movementPatterns": [
+      "get-up",
+      "lunge",
+      "shoulder-stability"
+    ],
+    "equipment": [
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "shoulders",
+      "core",
+      "legs"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Move deliberately and keep the shoulder packed.",
+      "Use the torso and hips together rather than yanking the bell."
+    ],
+    "commonMistakes": [
+      "Rushing through the transition.",
+      "Letting the kettlebell drift away from the shoulder."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [
+      {
+        "name": "Half get-up to kneeling"
+      }
+    ]
   },
   {
     "exerciseId": "kettlebell-swing",
@@ -821,6 +964,35 @@
     "variations": []
   },
   {
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "aliases": [],
+    "movementPatterns": [
+      "horizontal-push"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "chest",
+      "shoulders",
+      "triceps",
+      "core"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Keep a straight line from head to heel.",
+      "Lower and press under control."
+    ],
+    "commonMistakes": [],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
     "exerciseId": "push-up-to-climber",
     "name": "Push-Up to Climber",
     "aliases": [
@@ -855,6 +1027,82 @@
       "videoUrls": []
     },
     "variations": []
+  },
+  {
+    "exerciseId": "push-up-to-kb-pull-through",
+    "name": "Push-Up to Kettlebell Pull Through",
+    "aliases": [
+      "Push-Up + Kettlebell Pull Through"
+    ],
+    "movementPatterns": [
+      "push-up",
+      "anti-rotation",
+      "pull"
+    ],
+    "equipment": [
+      "Bodyweight",
+      "Kettlebell"
+    ],
+    "bodyRegions": [
+      "chest",
+      "shoulders",
+      "core",
+      "upper-back"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the hips square as you drag the kettlebell.",
+      "Make the push-up controlled and stable."
+    ],
+    "commonMistakes": [
+      "Twisting the hips on the pull-through.",
+      "Rushing the push-up setup."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
+  },
+  {
+    "exerciseId": "push-up-to-shoulder-tap",
+    "name": "Push-Up to Shoulder Tap",
+    "aliases": [
+      "Push-Up + Shoulder Tap"
+    ],
+    "movementPatterns": [
+      "push-up",
+      "anti-rotation"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "chest",
+      "shoulders",
+      "core",
+      "triceps"
+    ],
+    "difficulty": "intermediate",
+    "coachingCues": [
+      "Keep the hips quiet as you tap the shoulder.",
+      "Push the floor away at the top of each rep."
+    ],
+    "commonMistakes": [
+      "Rocking side to side.",
+      "Sagging through the lower back."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": [
+      {
+        "name": "Knee push-up to shoulder tap"
+      }
+    ]
   },
   {
     "exerciseId": "rack-squat",
@@ -1051,6 +1299,37 @@
         "name": "Plank"
       }
     ]
+  },
+  {
+    "exerciseId": "sprinter-crunch",
+    "name": "Sprinter Crunch",
+    "aliases": [],
+    "movementPatterns": [
+      "core",
+      "flexion"
+    ],
+    "equipment": [
+      "Bodyweight"
+    ],
+    "bodyRegions": [
+      "core",
+      "hip-flexors"
+    ],
+    "difficulty": "beginner",
+    "coachingCues": [
+      "Drive the knee and opposite elbow together with control.",
+      "Keep the low back from arching between reps."
+    ],
+    "commonMistakes": [
+      "Pulling on the neck.",
+      "Using momentum instead of abdominal control."
+    ],
+    "media": {
+      "imageUrls": [],
+      "gifUrls": [],
+      "videoUrls": []
+    },
+    "variations": []
   },
   {
     "exerciseId": "split-stance-row",

@@ -1,0 +1,736 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, shoulders, thoracic spine, and core activation."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean -> Press",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": "Push press is the written scale option."
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Adjust reps to match the kettlebell weight and finish with time to reset.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean -> Press",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": "Push press is the written scale option."
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the clean smooth and the squat upright.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Aim for consistent sets of 20 across all five cycles.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean -> Press",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": "Push press is the written scale option."
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Adjust reps to match the kettlebell weight and finish with time to reset.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean -> Press",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": "Push press is the written scale option."
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the clean smooth and the squat upright.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Aim for consistent sets of 20 across all five cycles.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean -> Press",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": "Push press is the written scale option."
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Adjust reps to match the kettlebell weight and finish with time to reset.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean -> Press",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": "Push press is the written scale option."
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the clean smooth and the squat upright.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Aim for consistent sets of 20 across all five cycles.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean -> Press",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": "Push press is the written scale option."
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Adjust reps to match the kettlebell weight and finish with time to reset.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 11,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean -> Press",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": "Push press is the written scale option."
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the clean smooth and the squat upright.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 12,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Aim for consistent sets of 20 across all five cycles.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 1 - Right Side",
+    "durationSeconds": 60,
+    "minuteNumber": 13,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean -> Press",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": "Push press is the written scale option."
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "4 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Adjust reps to match the kettlebell weight and finish with time to reset.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 2 - Left Side",
+    "durationSeconds": 60,
+    "minuteNumber": 14,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "clean-to-press",
+        "name": "Clean -> Press",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": "Push press is the written scale option."
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "4 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Keep the clean smooth and the squat upright.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Minute 3 - Swings",
+    "durationSeconds": 60,
+    "minuteNumber": 15,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-swing",
+        "name": "Kettlebell Swing",
+        "repetitions": "20 total",
+        "side": "bilateral",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Aim for consistent sets of 20 across all five cycles.",
+      "Five cycles of strength work on each side plus a dedicated swing minute."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-1"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kneeling-get-up",
+    "name": "Kneeling Get-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kneeling-get-up",
+    "name": "Kneeling Get-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Crush Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kneeling-get-up",
+    "name": "Kneeling Get-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kneeling-get-up",
+    "name": "Kneeling Get-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Crush Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kneeling-get-up",
+    "name": "Kneeling Get-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kneeling-get-up",
+    "name": "Kneeling Get-Up",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "round": 3
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "crush-chest-press",
+    "name": "Crush Press",
+    "durationSeconds": 40,
+    "round": 3,
+    "blockId": "summer-shred-2026-week-5-6-day-1-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "side": "bilateral"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "summer-shred-2026-week-5-6-day-1",
+    "notes": [
+      "Daily stretch and mobility.",
+      "Focus on hip flexors, glutes, hamstrings, chest, shoulders, and upper back."
+    ]
+  }
+]
