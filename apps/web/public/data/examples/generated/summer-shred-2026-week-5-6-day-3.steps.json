@@ -1,0 +1,791 @@
+[
+  {
+    "type": "warmup",
+    "label": "Warm-Up",
+    "durationSeconds": 360,
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "notes": [
+      "Warm-up and mobility.",
+      "Focus on hips, glutes, hamstrings, ankles, shoulders, and core activation."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-deadlift",
+        "name": "Deadlift",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Dead Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Scale between 3 and 5 reps per exercise if recovery gets too short.",
+      "The same lower-body strength complex returns with a heavier conditioning follow-up."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-deadlift",
+        "name": "Deadlift",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Dead Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Maintain a strong rack position before squatting.",
+      "The same lower-body strength complex returns with a heavier conditioning follow-up."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 3,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-deadlift",
+        "name": "Deadlift",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Dead Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Scale between 3 and 5 reps per exercise if recovery gets too short.",
+      "The same lower-body strength complex returns with a heavier conditioning follow-up."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 4,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-deadlift",
+        "name": "Deadlift",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Dead Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Maintain a strong rack position before squatting.",
+      "The same lower-body strength complex returns with a heavier conditioning follow-up."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 5,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-deadlift",
+        "name": "Deadlift",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Dead Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Scale between 3 and 5 reps per exercise if recovery gets too short.",
+      "The same lower-body strength complex returns with a heavier conditioning follow-up."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 6,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-deadlift",
+        "name": "Deadlift",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Dead Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Maintain a strong rack position before squatting.",
+      "The same lower-body strength complex returns with a heavier conditioning follow-up."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 7,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-deadlift",
+        "name": "Deadlift",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Dead Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Scale between 3 and 5 reps per exercise if recovery gets too short.",
+      "The same lower-body strength complex returns with a heavier conditioning follow-up."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 8,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-deadlift",
+        "name": "Deadlift",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Dead Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Maintain a strong rack position before squatting.",
+      "The same lower-body strength complex returns with a heavier conditioning follow-up."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Right Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 9,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-deadlift",
+        "name": "Deadlift",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Dead Clean",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "5 total",
+        "side": "right",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Scale between 3 and 5 reps per exercise if recovery gets too short.",
+      "The same lower-body strength complex returns with a heavier conditioning follow-up."
+    ]
+  },
+  {
+    "type": "emomMinute",
+    "label": "Left Side Complex",
+    "durationSeconds": 60,
+    "minuteNumber": 10,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "targets": [
+      {
+        "exerciseId": "kettlebell-deadlift",
+        "name": "Deadlift",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "single-arm-clean",
+        "name": "Dead Clean",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      },
+      {
+        "exerciseId": "rack-squat",
+        "name": "Squat",
+        "repetitions": "5 total",
+        "side": "left",
+        "notes": null
+      }
+    ],
+    "restStrategy": "remainderOfMinute",
+    "notes": [
+      "Maintain a strong rack position before squatting.",
+      "The same lower-body strength complex returns with a heavier conditioning follow-up."
+    ]
+  },
+  {
+    "type": "rest",
+    "label": "Rest Before Next Block",
+    "durationSeconds": 90,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-1",
+    "blockType": "emom",
+    "dayId": "summer-shred-2026-week-5-6-day-3"
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "back-lunge",
+    "name": "Back Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "back-lunge",
+    "name": "Back Lunge",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 1,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "alternating"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 1
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "kettlebell-swing",
+    "name": "Kettlebell Swing",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "back-lunge",
+    "name": "Back Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "back-lunge",
+    "name": "Back Lunge",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "dead-clean-to-push-press",
+    "name": "Clean -> Push Press",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "goblet-squat",
+    "name": "Goblet Squat",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "right"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "split-stance-row",
+    "name": "Split-Stance Row",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "left"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "push-up",
+    "name": "Push-Up",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "bilateral"
+  },
+  {
+    "type": "rest",
+    "label": "Rest",
+    "durationSeconds": 20,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "round": 2
+  },
+  {
+    "type": "exercise",
+    "exerciseId": "bike-crunch-controlled",
+    "name": "Bike Crunch",
+    "durationSeconds": 40,
+    "round": 2,
+    "blockId": "summer-shred-2026-week-5-6-day-3-part-2",
+    "blockType": "circuit",
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "side": "alternating"
+  },
+  {
+    "type": "cooldown",
+    "label": "Cool Down",
+    "durationSeconds": 420,
+    "dayId": "summer-shred-2026-week-5-6-day-3",
+    "notes": [
+      "Daily stretch and mobility.",
+      "Focus on hip flexors, quads, glutes, hamstrings, chest, shoulders, and upper back."
+    ]
+  }
+]
