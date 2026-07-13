@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'kettlebell-v1';
+const CACHE_VERSION = 'kettlebell-v2';
 const APP_CACHE = `${CACHE_VERSION}-app`;
 const DATA_CACHE = `${CACHE_VERSION}-data`;
 const STATIC_CACHE = `${CACHE_VERSION}-static`;
@@ -49,7 +49,7 @@ self.addEventListener('fetch', (event) => {
   }
 
   if (url.pathname.startsWith('/data/')) {
-    event.respondWith(cacheFirst(request, DATA_CACHE));
+    event.respondWith(networkFirstData(request, DATA_CACHE));
     return;
   }
 
@@ -71,18 +71,22 @@ async function networkFirstNavigation(request) {
   }
 }
 
-async function cacheFirst(request, cacheName) {
+async function networkFirstData(request, cacheName) {
   const cache = await caches.open(cacheName);
-  const cached = await cache.match(request);
-  if (cached) {
-    return cached;
-  }
+  try {
+    const response = await fetch(request);
+    if (response.ok) {
+      await cache.put(request, response.clone());
+    }
+    return response;
+  } catch {
+    const cached = await cache.match(request);
+    if (cached) {
+      return cached;
+    }
 
-  const response = await fetch(request);
-  if (response.ok) {
-    await cache.put(request, response.clone());
+    return Response.error();
   }
-  return response;
 }
 
 async function staleWhileRevalidate(request, cacheName) {
